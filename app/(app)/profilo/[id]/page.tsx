@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { cache } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AvatarLightbox } from "@/components/avatar-lightbox";
 import { CoinBadge } from "@/components/coin-badge";
 import { MatchList } from "@/components/match-list";
 import { SectionTitle } from "@/components/page-header";
@@ -57,7 +58,9 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
   return (
     <>
       <div className="mb-8 flex flex-col items-center gap-4 text-center sm:flex-row sm:items-end sm:text-left">
-        <PlayerAvatar player={player} size="lg" className="mt-6" />
+        <AvatarLightbox src={publicImageUrl("avatars", player.avatar_url)} name={player.display_name} className="mt-6">
+          <PlayerAvatar player={player} size="lg" />
+        </AvatarLightbox>
         <div className="min-w-0 flex-1">
           <h1 className="font-heading text-3xl font-bold tracking-tight">{player.display_name}</h1>
           {player.title && (
