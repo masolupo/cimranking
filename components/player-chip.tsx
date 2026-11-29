@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PlayerAvatar } from "@/components/player-avatar";
+import { TitlePlate } from "@/components/title-plate";
 import { cn } from "@/lib/utils";
 
 export type ChipPlayer = {
@@ -33,11 +34,7 @@ export function PlayerChip({
           {player.display_name}
           {suffix}
         </span>
-        {player.title && (
-          <span className="truncate text-xs font-semibold text-amber-700 dark:text-gold">
-            {player.title}
-          </span>
-        )}
+        {player.title && <TitlePlate title={player.title} className="mt-1 w-fit text-[0.6rem]" />}
       </span>
     </Link>
   );

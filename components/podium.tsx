@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PlayerAvatar } from "@/components/player-avatar";
+import { TitlePlate } from "@/components/title-plate";
 import type { LeaderboardRow } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -101,8 +102,11 @@ function Step({ place, group, small }: { place: Place; group: LeaderboardRow[]; 
                 >
                   {row.display_name}
                 </span>
-                {row.title && !small && !shared && (
-                  <span className="block truncate text-[11px] font-semibold text-gold">{row.title}</span>
+                {row.title && (
+                  <TitlePlate
+                    title={row.title}
+                    className={cn("mt-1", small || shared ? "text-[0.55rem]" : "text-[0.62rem] sm:text-[0.68rem]")}
+                  />
                 )}
               </span>
             </Link>

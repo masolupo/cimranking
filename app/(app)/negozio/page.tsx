@@ -6,6 +6,7 @@ import { ActionButton } from "@/components/action-button";
 import { CoinBadge, CoinIcon } from "@/components/coin-badge";
 import { PageHeader, SectionTitle } from "@/components/page-header";
 import { PlayerAvatar } from "@/components/player-avatar";
+import { TitlePlate } from "@/components/title-plate";
 import { requireProfile } from "@/lib/auth";
 import { sellPrice } from "@/lib/rules";
 import type { PlayerCard, ShopItem } from "@/lib/types";
@@ -61,7 +62,7 @@ export default async function NegozioPage() {
         return (
           <section key={section.type} className="mb-10">
             <SectionTitle>{section.title}</SectionTitle>
-            <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
               {list.map((item) => {
                 const isOwned = ownedMap.has(item.id);
                 const isEquipped = ownedMap.get(item.id) === true;
@@ -76,52 +77,67 @@ export default async function NegozioPage() {
                   <li
                     key={item.id}
                     className={cn(
-                      "flex items-center gap-4 rounded-xl border bg-card p-4",
+                      "flex flex-col overflow-hidden rounded-xl border bg-card",
                       isEquipped && "border-primary ring-1 ring-primary",
                     )}
                   >
-                    <div className={cn("flex w-16 shrink-0 justify-center pt-5", item.type === "aura" && "w-20 py-4")}>
-                      {item.type === "title" ? (
-                        <span className="rounded-md bg-gold/25 px-2 py-1 text-center text-xs font-semibold">
-                          {item.name}
+                    <div className="relative flex h-36 items-center justify-center bg-[radial-gradient(circle_at_50%_60%,color-mix(in_oklch,var(--primary)_22%,transparent),transparent_70%)] px-3">
+                      {isEquipped && (
+                        <span className="absolute top-2 right-2 rounded-full bg-primary px-2 py-0.5 text-[0.65rem] font-semibold text-primary-foreground">
+                          In uso
                         </span>
+                      )}
+                      {item.type === "title" ? (
+                        <div className="flex min-w-0 flex-col items-center gap-2">
+                          <PlayerAvatar player={card} size="md" />
+                          <TitlePlate title={item.name} />
+                        </div>
                       ) : (
-                        <PlayerAvatar player={preview} size="md" />
+                        <div className={cn(item.type === "aura" ? "pt-2" : "pt-6")}>
+                          <PlayerAvatar player={preview} size="mdl" />
+                        </div>
                       )}
                     </div>
-                    <div className="min-w-0 flex-1">
-                      <p className="font-heading font-semibold">{item.name}</p>
-                      <div className="mt-3 flex items-center justify-between gap-2">
-                        {isOwned ? (
-                          <span className="text-sm font-medium text-primary">
-                            {isEquipped ? "Equipaggiato" : "Tuo"}
-                          </span>
-                        ) : (
-                          <span className="inline-flex items-center gap-1 font-semibold tabular-nums">
+                    <div className="flex flex-1 flex-col gap-3 border-t p-3">
+                      <div className="flex items-start justify-between gap-2">
+                        <p className="min-w-0 font-heading text-sm font-semibold leading-tight">{item.name}</p>
+                        {!isOwned && (
+                          <span className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold tabular-nums">
                             <CoinIcon /> {item.price}
                           </span>
                         )}
+                      </div>
+                      <div className="mt-auto flex flex-col gap-1.5">
                         {isOwned ? (
-                          <div className="flex flex-wrap justify-end gap-1.5">
-                            {item.price > 0 && (
-                              <ActionButton
-                                variant="ghost"
-                                action={sellItem.bind(null, item.id)}
-                                confirmText={`Vendere "${item.name}" per ${sellPrice(item.price)} monete?${isEquipped ? " Verrà tolto dal tuo avatar." : ""}`}
-                              >
-                                Vendi +{sellPrice(item.price)}
-                              </ActionButton>
-                            )}
+                          <>
                             {isEquipped ? (
-                              <ActionButton variant="outline" action={unequipItem.bind(null, item.type)}>
+                              <ActionButton
+                                variant="outline"
+                                className="w-full"
+                                action={unequipItem.bind(null, item.type)}
+                              >
                                 Togli
                               </ActionButton>
                             ) : (
-                              <ActionButton action={equipItem.bind(null, item.id)}>Equipaggia</ActionButton>
+                              <ActionButton className="w-full" action={equipItem.bind(null, item.id)}>
+                                Equipaggia
+                              </ActionButton>
                             )}
-                          </div>
+                            {item.price > 0 && (
+                              <ActionButton
+                                variant="ghost"
+                                size="sm"
+                                className="w-full text-muted-foreground"
+                                action={sellItem.bind(null, item.id)}
+                                confirmText={`Vendere "${item.name}" per ${sellPrice(item.price)} monete?${isEquipped ? " Verrà tolto dal tuo avatar." : ""}`}
+                              >
+                                Vendi per {sellPrice(item.price)}
+                              </ActionButton>
+                            )}
+                          </>
                         ) : (
                           <ActionButton
+                            className="w-full"
                             action={buyItem.bind(null, item.id)}
                             disabled={!affordable}
                             confirmText={`Comprare "${item.name}" per ${item.price} monete?`}

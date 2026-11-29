@@ -6,6 +6,7 @@ import { MatchList } from "@/components/match-list";
 import { SectionTitle } from "@/components/page-header";
 import { PlayerAvatar } from "@/components/player-avatar";
 import { Podium } from "@/components/podium";
+import { TitlePlate } from "@/components/title-plate";
 import { buttonVariants } from "@/components/ui/button";
 import { requireProfile } from "@/lib/auth";
 import { getEloDeltas, getMatches, getOverallLeaderboard, getPlayerCards, playersById } from "@/lib/data";
@@ -36,7 +37,7 @@ export default async function HomePage() {
           <h1 className="truncate font-heading text-3xl font-bold tracking-tight">
             {me.display_name}
           </h1>
-          {me.title && <p className="font-semibold text-gold">{me.title}</p>}
+          {me.title && <TitlePlate title={me.title} className="mt-1" />}
           <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-muted-foreground">
             {myRow ? (
               <>

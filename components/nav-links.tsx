@@ -5,13 +5,15 @@ import { usePathname } from "next/navigation";
 import { Dices, Home, Plus, Store, Trophy, Users } from "lucide-react";
 import { cn } from "@/lib/utils";
 
+// Barra in basso (telefono): 5 voci con "Registra" al centro. Il negozio si apre
+// dalle monete in alto a destra, quindi lì non c'è.
 const LINKS = [
   { href: "/", label: "Home", icon: Home },
   { href: "/classifica", label: "Classifica", icon: Trophy },
-  { href: "/giochi", label: "Giochi", icon: Dices },
   { href: "/partite/nuova", label: "Registra", icon: Plus, primary: true },
+  { href: "/giochi", label: "Giochi", icon: Dices },
   { href: "/profili", label: "Profili", icon: Users },
-  { href: "/negozio", label: "Negozio", icon: Store },
+  { href: "/negozio", label: "Negozio", icon: Store, topOnly: true },
 ];
 
 function isActive(pathname: string, href: string) {
@@ -47,8 +49,8 @@ export function NavLinks({ variant }: { variant: "top" | "bottom" }) {
       aria-label="Principale"
       className="fixed inset-x-0 bottom-0 z-40 border-t bg-background/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden"
     >
-      <ul className="mx-auto grid max-w-md grid-cols-6">
-        {LINKS.map((l) => {
+      <ul className="mx-auto grid max-w-md grid-cols-5">
+        {LINKS.filter((l) => !l.topOnly).map((l) => {
           const Icon = l.icon;
           const active = isActive(pathname, l.href);
           return (

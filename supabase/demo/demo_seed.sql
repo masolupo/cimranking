@@ -94,6 +94,6 @@ from (values
   ('d0000003-0000-4000-8000-00000000d003', 'corona-argento'),
   ('d0000003-0000-4000-8000-00000000d003', 'cornice-rubino'),
   ('d0000004-0000-4000-8000-00000000d004', 'aura-fulmini'),
-  ('d0000004-0000-4000-8000-00000000d004', 'titolo-fortunello')
+  ('d0000004-0000-4000-8000-00000000d004', 'titolo-re-dadi')
 ) as v(user_id, slug)
 join public.shop_items si on si.slug = v.slug;

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { AvatarLightbox } from "@/components/avatar-lightbox";
 import { PageHeader } from "@/components/page-header";
 import { PlayerAvatar } from "@/components/player-avatar";
+import { TitlePlate } from "@/components/title-plate";
 import { requireProfile } from "@/lib/auth";
 import { getOverallLeaderboard, getPlayerCards } from "@/lib/data";
 import { publicImageUrl } from "@/lib/storage";
@@ -25,9 +26,9 @@ export default async function ProfiliPage() {
               <AvatarLightbox src={publicImageUrl("avatars", p.avatar_url)} name={p.display_name}>
                 <PlayerAvatar player={p} size="lg" />
               </AvatarLightbox>
-              <Link href={`/profilo/${p.id}`} className="w-full min-w-0 hover:underline">
-                <span className="block truncate font-heading font-semibold">{p.display_name}</span>
-                {p.title && <span className="block truncate text-xs font-semibold text-gold">{p.title}</span>}
+              <Link href={`/profilo/${p.id}`} className="flex w-full min-w-0 flex-col items-center gap-1.5">
+                <span className="block w-full truncate font-heading font-semibold hover:underline">{p.display_name}</span>
+                {p.title && <TitlePlate title={p.title} className="text-[0.6rem]" />}
               </Link>
               <span className="text-sm text-muted-foreground tabular-nums">
                 {row ? (

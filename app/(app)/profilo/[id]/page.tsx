@@ -8,6 +8,7 @@ import { MatchList } from "@/components/match-list";
 import { SectionTitle } from "@/components/page-header";
 import { PlayerAvatar } from "@/components/player-avatar";
 import { ProfileForm } from "@/components/profile-form";
+import { TitlePlate } from "@/components/title-plate";
 import { requireProfile } from "@/lib/auth";
 import { getEloDeltas, getMatches, getPlayerCards, getPlayerStandings, playersById } from "@/lib/data";
 import { publicImageUrl } from "@/lib/storage";
@@ -63,9 +64,7 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
         </AvatarLightbox>
         <div className="min-w-0 flex-1">
           <h1 className="font-heading text-3xl font-bold tracking-tight">{player.display_name}</h1>
-          {player.title && (
-            <p className="mt-1 font-semibold text-amber-700 dark:text-gold">{player.title}</p>
-          )}
+          {player.title && <TitlePlate title={player.title} className="mt-2 text-xs" />}
         </div>
         <CoinBadge amount={player.coins} className="px-4 py-2 text-base" />
       </div>
