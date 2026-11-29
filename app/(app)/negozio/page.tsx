@@ -36,7 +36,6 @@ export default async function NegozioPage() {
     <>
       <PageHeader
         title="Negozio"
-        description="Vinci partite, guadagna monete, fatti notare."
         action={<CoinBadge amount={profile.coins} className="px-4 py-2 text-base" />}
       />
 

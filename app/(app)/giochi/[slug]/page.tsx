@@ -50,7 +50,6 @@ export default async function GamePage({ params }: PageProps<"/giochi/[slug]">) 
           </div>
         )}
         <div>
-          <p className="text-sm font-medium text-muted-foreground">Classifica di</p>
           <h1 className="font-heading text-4xl font-bold tracking-tight text-balance">{game.name}</h1>
           <p className="mt-2 text-muted-foreground">
             {matches.length === 1 ? "1 partita giocata" : `${matches.length} partite giocate`}

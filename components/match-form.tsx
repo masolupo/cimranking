@@ -5,20 +5,13 @@ import { useRouter } from "next/navigation";
 import { Check, Trophy } from "lucide-react";
 import { toast } from "sonner";
 import { recordMatch } from "@/app/actions";
-import { CoinIcon } from "@/components/coin-badge";
 import { PlayerAvatar } from "@/components/player-avatar";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { RULES } from "@/lib/rules";
 import type { Game, PlayerCard } from "@/lib/types";
 import { cn } from "@/lib/utils";
-
-/** "Marco", "Marco e Giulia", "Marco, Giulia e Luca" */
-function formatNames(names: string[]) {
-  return names.length <= 1 ? (names[0] ?? "") : `${names.slice(0, -1).join(", ")} e ${names.at(-1)}`;
-}
 
 function today() {
   const d = new Date();
@@ -58,8 +51,6 @@ export function MatchForm({
   }
 
   const selectedPlayers = players.filter((p) => selected.includes(p.id));
-  const winnerNames = players.filter((p) => winnerIds.includes(p.id)).map((p) => p.display_name);
-  const everyoneWon = winnerIds.length === selected.length;
   const canSubmit = gameId && selected.length >= 2 && winnerIds.length > 0 && !pending;
 
   function submit(e: React.FormEvent) {
@@ -184,20 +175,6 @@ export function MatchForm({
       </div>
 
       <div className="sticky bottom-20 z-10 flex flex-col gap-2 rounded-xl border bg-background/95 p-3 backdrop-blur md:static md:border-0 md:bg-transparent md:p-0">
-        {winnerIds.length > 0 && (
-          <p className="flex flex-wrap items-center gap-1 text-sm text-muted-foreground">
-            {formatNames(winnerNames)} {winnerIds.length === 1 ? "riceve" : "ricevono"} +{RULES.win.coins}{" "}
-            <CoinIcon />
-            {winnerIds.length > 1 && " a testa"}
-            {everyoneWon ? (
-              ". Hanno vinto tutti: la classifica non cambia"
-            ) : (
-              <>
-                , gli altri +{RULES.participation.coins} <CoinIcon />
-              </>
-            )}
-          </p>
-        )}
         <Button type="submit" size="lg" className="h-12 text-base" disabled={!canSubmit}>
           {pending ? "Salvataggio…" : "Registra partita"}
         </Button>

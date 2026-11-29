@@ -18,7 +18,7 @@ export default async function NuovaPartitaPage({ searchParams }: PageProps<"/par
 
   return (
     <div className="mx-auto max-w-xl">
-      <PageHeader title="Registra partita" description="Chi ha giocato e chi ha vinto?" />
+      <PageHeader title="Registra partita" />
       {!games || games.length === 0 ? (
         <p className="rounded-xl border border-dashed p-6 text-center text-muted-foreground">
           Prima aggiungi un gioco nella pagina{" "}

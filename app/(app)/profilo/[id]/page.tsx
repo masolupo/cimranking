@@ -45,7 +45,7 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
   const isMe = player.id === profile.id;
   const stats = [
     {
-      label: overall?.rank ? `Punti · ${overall.rank}° posto` : "Punti · in valutazione",
+      label: overall?.rank ? `Elo · ${overall.rank}° posto` : "Elo · in valutazione",
       value: overall?.points ?? 1000,
     },
     { label: "Vittorie", value: overall?.wins ?? 0 },
@@ -92,7 +92,7 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
                     {game?.name}
                   </Link>
                   <span className="shrink-0 text-sm text-muted-foreground tabular-nums">
-                    {g.rank ? `${g.rank}°` : "in valutazione"} · <span className="font-semibold text-foreground">{g.points} pt</span> · {g.wins}/{g.played}{" "}
+                    {g.rank ? `${g.rank}°` : "in valutazione"} · <span className="font-semibold text-foreground">{g.points} Elo</span> · {g.wins}/{g.played}{" "}
                     vinte
                   </span>
                 </li>

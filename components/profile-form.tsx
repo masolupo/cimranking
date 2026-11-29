@@ -49,9 +49,7 @@ export function ProfileForm({
   return (
     <form onSubmit={submit} className="grid gap-5">
       <div className="flex items-center gap-4">
-        <ImagePicker file={file} onChange={setFile} currentUrl={avatarUrl} label="Foto" shape="circle" />
-        <p className="text-sm text-muted-foreground">Tocca per scegliere una foto profilo (max 2 MB).</p>
-      </div>
+        <ImagePicker file={file} onChange={setFile} currentUrl={avatarUrl} label="Foto" shape="circle" />      </div>
       <div className="grid gap-2">
         <Label htmlFor="display-name">Nome</Label>
         <Input

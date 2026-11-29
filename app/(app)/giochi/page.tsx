@@ -22,11 +22,7 @@ export default async function GiochiPage() {
 
   return (
     <>
-      <PageHeader
-        title="Giochi"
-        description="Ogni gioco ha la sua classifica."
-        action={<AddGameDialog />}
-      />
+      <PageHeader title="Giochi" action={<AddGameDialog />} />
       {!games || games.length === 0 ? (
         <div className="flex flex-col items-center gap-3 rounded-xl border border-dashed p-10 text-center text-muted-foreground">
           <Dices className="size-10" aria-hidden="true" />

@@ -71,12 +71,11 @@ function Segmented<T extends string>({
   );
 }
 
-function Panel({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) {
+function Panel({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="rounded-xl border bg-card/90 p-5 backdrop-blur">
       <h3 className="font-heading text-lg font-semibold">{title}</h3>
-      {hint && <p className="mb-4 text-sm text-muted-foreground">{hint}</p>}
-      <div className={cn(!hint && "mt-3")}>{children}</div>
+      <div className="mt-3">{children}</div>
     </section>
   );
 }
@@ -307,7 +306,7 @@ export function PersonalizeForm({
       </section>
 
       <div className="grid gap-4 lg:grid-cols-2">
-        <Panel title="Effetti del tema" hint="Animazioni che seguono il mouse o il dito (solo nei temi speciali).">
+        <Panel title="Effetti del tema">
           <Segmented
             label="Effetti del tema"
             value={prefs.effects ? "on" : "off"}
@@ -319,7 +318,7 @@ export function PersonalizeForm({
           />
         </Panel>
 
-        <Panel title="Sfondo animato" hint="Le bolle stile lava lamp dietro le pagine.">
+        <Panel title="Sfondo animato">
           <div className="grid gap-4">
             <Segmented
               label="Sfondo animato"
@@ -372,7 +371,7 @@ export function PersonalizeForm({
           />
         </Panel>
 
-        <Panel title="Angoli" hint="Quanto arrotondati sono pulsanti e riquadri.">
+        <Panel title="Angoli">
           <Segmented
             label="Angoli"
             value={prefs.radius}

@@ -72,7 +72,6 @@ export default async function HomePage() {
       </section>
 
       <div className="mb-8 flex flex-wrap gap-3 rounded-xl border bg-accent/60 p-4 text-sm">
-        <span>In classifica si sale solo vincendo: battere chi è più forte vale di più.</span>
         <span className="inline-flex items-center gap-1">
           vittoria = {RULES.win.coins} <CoinIcon />
         </span>

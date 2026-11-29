@@ -15,9 +15,7 @@ export default async function BenvenutoPage() {
       <div className="w-full max-w-sm">
         <div className="mb-8 flex flex-col items-center gap-3 text-center">
           <LogoMark />
-          <h1 className="font-heading text-3xl font-bold tracking-tight">Benvenuto al tavolo!</h1>
-          <p className="text-muted-foreground">Scegli come ti vedranno gli altri giocatori.</p>
-        </div>
+          <h1 className="font-heading text-3xl font-bold tracking-tight">Benvenuto al tavolo!</h1>        </div>
         <div className="rounded-xl border bg-card p-6">
           <ProfileForm
             displayName={profile.display_name}

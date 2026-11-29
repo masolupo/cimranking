@@ -30,7 +30,7 @@ export function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
       >
         <span>#</span>
         <span>Giocatore</span>
-        <span className="text-right">Punti</span>
+        <span className="text-right">Elo</span>
         <span className="hidden text-right sm:block">Vittorie</span>
         <span className="hidden text-right sm:block">Partite</span>
         <span className="hidden text-right sm:block">% vitt.</span>
@@ -44,8 +44,7 @@ export function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
             <li key={row.player_id}>
               {firstPending && (
                 <div className="border-b bg-muted/50 px-3 py-2 text-xs text-muted-foreground">
-                  <span className="font-medium uppercase tracking-wide">In valutazione</span> · servono almeno{" "}
-                  {RATING.minMatches} partite per entrare in classifica
+                  <span className="font-medium uppercase tracking-wide">In valutazione</span>
                 </div>
               )}
               <div className={cn(GRID, "items-center gap-x-2 px-3 py-3", pending && "text-muted-foreground")}>

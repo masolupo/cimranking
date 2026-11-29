@@ -16,9 +16,7 @@ export default async function LoginPage() {
       <div className="w-full max-w-sm">
         <div className="mb-8 flex flex-col items-center gap-3 text-center">
           <LogoMark />
-          <h1 className="font-heading text-3xl font-bold tracking-tight">Cim Ranking</h1>
-          <p className="text-muted-foreground">Segna le vittorie, scala la classifica, conquista la corona.</p>
-        </div>
+          <h1 className="font-heading text-3xl font-bold tracking-tight">Cim Ranking</h1>        </div>
         <LoginForm />
       </div>
     </main>

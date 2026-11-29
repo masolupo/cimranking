@@ -109,7 +109,7 @@ function Step({ place, group, small }: { place: Place; group: LeaderboardRow[]; 
           ))}
         </div>
         <span className={cn("podium-player tabular-nums text-muted-foreground", small ? "text-xs" : "text-sm")}>
-          <span className="font-bold text-foreground">{group[0].points}</span> pt
+          <span className="font-bold text-foreground">{group[0].points}</span> Elo
           {shared && !small && <span className="ml-1">· pari merito</span>}
         </span>
       </div>
