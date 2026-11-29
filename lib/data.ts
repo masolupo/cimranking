@@ -65,6 +65,7 @@ async function toLeaderboard(supabase: SupabaseClient, table: Map<string, Player
         frame: card.frame,
         title: card.title,
         aura: card.aura,
+        title_style: card.title_style,
       },
     ];
   });

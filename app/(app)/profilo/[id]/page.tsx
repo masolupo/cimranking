@@ -64,7 +64,7 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
         </AvatarLightbox>
         <div className="min-w-0 flex-1">
           <h1 className="font-heading text-3xl font-bold tracking-tight">{player.display_name}</h1>
-          {player.title && <TitlePlate title={player.title} className="mt-2 text-xs" />}
+          {player.title && <TitlePlate title={player.title} variant={player.title_style} className="mt-2 text-xs" />}
         </div>
         <CoinBadge amount={player.coins} className="px-4 py-2 text-base" />
       </div>

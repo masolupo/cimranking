@@ -10,6 +10,7 @@ export type ChipPlayer = {
   crown?: string | null;
   frame?: string | null;
   title?: string | null;
+  title_style?: string | null;
 };
 
 export function PlayerChip({
@@ -34,7 +35,7 @@ export function PlayerChip({
           {player.display_name}
           {suffix}
         </span>
-        {player.title && <TitlePlate title={player.title} className="mt-1 w-fit text-[0.6rem]" />}
+        {player.title && <TitlePlate title={player.title} variant={player.title_style} className="mt-1 w-fit text-[0.6rem]" />}
       </span>
     </Link>
   );

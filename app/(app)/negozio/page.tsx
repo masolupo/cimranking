@@ -90,7 +90,7 @@ export default async function NegozioPage() {
                       {item.type === "title" ? (
                         <div className="flex min-w-0 flex-col items-center gap-2">
                           <PlayerAvatar player={card} size="md" />
-                          <TitlePlate title={item.name} />
+                          <TitlePlate title={item.name} variant={item.asset_key} />
                         </div>
                       ) : (
                         <div className={cn(item.type === "aura" ? "pt-2" : "pt-6")}>

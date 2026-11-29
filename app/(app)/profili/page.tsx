@@ -28,7 +28,7 @@ export default async function ProfiliPage() {
               </AvatarLightbox>
               <Link href={`/profilo/${p.id}`} className="flex w-full min-w-0 flex-col items-center gap-1.5">
                 <span className="block w-full truncate font-heading font-semibold hover:underline">{p.display_name}</span>
-                {p.title && <TitlePlate title={p.title} className="text-[0.6rem]" />}
+                {p.title && <TitlePlate title={p.title} variant={p.title_style} className="text-[0.6rem]" />}
               </Link>
               <span className="text-sm text-muted-foreground tabular-nums">
                 {row ? (

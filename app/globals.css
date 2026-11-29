@@ -512,8 +512,46 @@
     animation: theme-shine 5s 2s ease-in-out infinite;
     pointer-events: none;
   }
+  /* Variante arcobaleno (Direttore del CIM): placca scura, scritta e bordo arcobaleno che scorrono */
+  .title-plate--rainbow {
+    background:
+      linear-gradient(180deg, #23182f, #0d0a14) padding-box,
+      linear-gradient(90deg, #ff4d6d, #ffb703, #c6f432, #2ee6d6, #4d7cff, #c04dff, #ff4d6d) border-box;
+    background-size: 100% 100%, 300% 100%;
+    border: 1.5px solid transparent;
+    text-shadow: none;
+    box-shadow:
+      0 0 10px -2px rgb(192 77 255 / 0.6),
+      0 2px 6px -1px rgb(0 0 0 / 0.4);
+    animation: title-rainbow-border 4s linear infinite;
+  }
+  .title-plate--rainbow::before,
+  .title-plate--rainbow::after {
+    background: radial-gradient(circle at 35% 35%, #ffffff, #6b6480 70%);
+  }
+  .title-plate--rainbow .title-plate-text {
+    background: linear-gradient(90deg, #ff4d6d, #ffb703, #c6f432, #2ee6d6, #4d7cff, #c04dff, #ff4d6d);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: title-rainbow-text 3s linear infinite;
+  }
+  .title-plate--rainbow .title-plate-shine {
+    background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.25) 50%, transparent 65%);
+  }
+  @keyframes title-rainbow-text {
+    from { background-position: 0% 50%; }
+    to { background-position: 150% 50%; }
+  }
+  @keyframes title-rainbow-border {
+    from { background-position: 0 0, 0% 50%; }
+    to { background-position: 0 0, 150% 50%; }
+  }
   @media (prefers-reduced-motion: reduce) {
     .title-plate-shine { display: none; }
+    .title-plate--rainbow,
+    .title-plate--rainbow .title-plate-text { animation: none; }
   }
 }
 

@@ -37,7 +37,7 @@ export default async function HomePage() {
           <h1 className="truncate font-heading text-3xl font-bold tracking-tight">
             {me.display_name}
           </h1>
-          {me.title && <TitlePlate title={me.title} className="mt-1" />}
+          {me.title && <TitlePlate title={me.title} variant={me.title_style} className="mt-1" />}
           <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-muted-foreground">
             {myRow ? (
               <>

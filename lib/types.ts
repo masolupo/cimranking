@@ -3,6 +3,8 @@ export type Cosmetics = {
   frame: string | null;
   title: string | null;
   aura?: string | null;
+  /** stile della targhetta del titolo (asset_key): "rainbow" o "title" (dorata) */
+  title_style?: string | null;
 };
 
 export type PlayerCard = Cosmetics & {
