@@ -34,9 +34,14 @@ export type Standing = {
   win_rate: number;
 };
 
+/** Quanto Elo ha preso o perso un giocatore in una partita, nella generale e nel gioco. */
+export type EloDelta = { overall: number; game: number };
+
 export type Ratings = {
   overall: Map<string, PlayerRating>;
   byGame: Map<string, Map<string, PlayerRating>>;
+  /** id partita → id giocatore → variazione */
+  deltas: Map<string, Map<string, EloDelta>>;
 };
 
 export function points(r: Rating) {
@@ -138,16 +143,32 @@ export function applyMatch(table: Map<string, PlayerRating>, match: RatedMatch) 
 export function computeRatings(matches: RatedMatch[]): Ratings {
   const overall = new Map<string, PlayerRating>();
   const byGame = new Map<string, Map<string, PlayerRating>>();
+  const deltas = new Map<string, Map<string, EloDelta>>();
+  const shown = (table: Map<string, PlayerRating>, id: string) => {
+    const r = table.get(id);
+    return r ? points(r) : points(rating());
+  };
   for (const match of [...matches].sort(chronological)) {
-    applyMatch(overall, match);
     let game = byGame.get(match.game_id);
     if (!game) {
       game = new Map();
       byGame.set(match.game_id, game);
     }
+    const players = [...new Set(match.players)];
+    const before = players.map((id) => [shown(overall, id), shown(game, id)]);
+    applyMatch(overall, match);
     applyMatch(game, match);
+    deltas.set(
+      match.id,
+      new Map(
+        players.map((id, i) => [
+          id,
+          { overall: shown(overall, id) - before[i][0], game: shown(game, id) - before[i][1] },
+        ]),
+      ),
+    );
   }
-  return { overall, byGame };
+  return { overall, byGame, deltas };
 }
 
 /**

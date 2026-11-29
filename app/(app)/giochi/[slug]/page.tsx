@@ -10,7 +10,7 @@ import { MatchList } from "@/components/match-list";
 import { SectionTitle } from "@/components/page-header";
 import { buttonVariants } from "@/components/ui/button";
 import { requireProfile } from "@/lib/auth";
-import { getGameLeaderboard, getMatches, getPlayerCards, playersById } from "@/lib/data";
+import { getEloDeltas, getGameLeaderboard, getMatches, getPlayerCards, playersById } from "@/lib/data";
 import { publicImageUrl } from "@/lib/storage";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -27,10 +27,11 @@ export default async function GamePage({ params }: PageProps<"/giochi/[slug]">) 
   const { data: game } = await supabase.from("games").select("*").eq("slug", slug).maybeSingle<Game>();
   if (!game) notFound();
 
-  const [rows, matches, players] = await Promise.all([
+  const [rows, matches, players, deltas] = await Promise.all([
     getGameLeaderboard(supabase, game.id),
     getMatches(supabase, { gameId: game.id, limit: 30 }),
     getPlayerCards(supabase),
+    getEloDeltas(supabase),
   ]);
 
   const cover = publicImageUrl("game-covers", game.cover_path);
@@ -79,7 +80,14 @@ export default async function GamePage({ params }: PageProps<"/giochi/[slug]">) 
         </section>
         <section>
           <SectionTitle>Storico partite</SectionTitle>
-          <MatchList matches={matches} players={playersById(players)} canDelete={profile.is_admin} showGame={false} />
+          <MatchList
+            matches={matches}
+            players={playersById(players)}
+            canDelete={profile.is_admin}
+            showGame={false}
+            deltas={deltas}
+            eloScope="game"
+          />
         </section>
       </div>
     </>

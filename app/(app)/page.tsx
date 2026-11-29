@@ -8,17 +8,18 @@ import { PlayerAvatar } from "@/components/player-avatar";
 import { Podium } from "@/components/podium";
 import { buttonVariants } from "@/components/ui/button";
 import { requireProfile } from "@/lib/auth";
-import { getMatches, getOverallLeaderboard, getPlayerCards, playersById } from "@/lib/data";
+import { getEloDeltas, getMatches, getOverallLeaderboard, getPlayerCards, playersById } from "@/lib/data";
 import { RATING } from "@/lib/rating";
 import { RULES } from "@/lib/rules";
 import { cn } from "@/lib/utils";
 
 export default async function HomePage() {
   const { supabase, profile } = await requireProfile();
-  const [leaderboard, matches, players] = await Promise.all([
+  const [leaderboard, matches, players, deltas] = await Promise.all([
     getOverallLeaderboard(supabase),
     getMatches(supabase, { limit: 8 }),
     getPlayerCards(supabase),
+    getEloDeltas(supabase),
   ]);
 
   const me = players.find((p) => p.id === profile.id) ?? { ...profile, crown: null, frame: null, title: null };
@@ -99,7 +100,7 @@ export default async function HomePage() {
         </section>
         <section>
           <SectionTitle>Ultime partite</SectionTitle>
-          <MatchList matches={matches} players={playersById(players)} canDelete={profile.is_admin} />
+          <MatchList matches={matches} players={playersById(players)} canDelete={profile.is_admin} deltas={deltas} />
         </section>
       </div>
     </>

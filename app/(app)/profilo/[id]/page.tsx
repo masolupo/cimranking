@@ -8,7 +8,7 @@ import { SectionTitle } from "@/components/page-header";
 import { PlayerAvatar } from "@/components/player-avatar";
 import { ProfileForm } from "@/components/profile-form";
 import { requireProfile } from "@/lib/auth";
-import { getMatches, getPlayerCards, getPlayerStandings, playersById } from "@/lib/data";
+import { getEloDeltas, getMatches, getPlayerCards, getPlayerStandings, playersById } from "@/lib/data";
 import { publicImageUrl } from "@/lib/storage";
 import type { PlayerCard } from "@/lib/types";
 
@@ -34,11 +34,12 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
   const player = await getPlayer(id);
   if (!player) notFound();
 
-  const [{ overall, perGame }, matches, players, { data: games }] = await Promise.all([
+  const [{ overall, perGame }, matches, players, { data: games }, deltas] = await Promise.all([
     getPlayerStandings(supabase, player.id),
     getMatches(supabase, { playerId: player.id, limit: 15 }),
     getPlayerCards(supabase),
     supabase.from("games").select("id, name, slug"),
+    getEloDeltas(supabase),
   ]);
   const gameById = new Map((games ?? []).map((g) => [g.id as string, g as { name: string; slug: string }]));
 
@@ -103,7 +104,7 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
         </section>
         <section>
           <SectionTitle>Ultime partite</SectionTitle>
-          <MatchList matches={matches} players={playersById(players)} canDelete={profile.is_admin} />
+          <MatchList matches={matches} players={playersById(players)} canDelete={profile.is_admin} deltas={deltas} />
         </section>
       </div>
 

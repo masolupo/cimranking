@@ -81,6 +81,11 @@ export async function getGameLeaderboard(supabase: SupabaseClient, gameId: strin
   return toLeaderboard(supabase, byGame.get(gameId));
 }
 
+/** Variazione di Elo di ogni giocatore in ogni partita (id partita → id giocatore → variazione). */
+export async function getEloDeltas(supabase: SupabaseClient) {
+  return (await getRatings(supabase)).deltas;
+}
+
 /** Riga del giocatore nella classifica generale e in quella di ogni gioco giocato. */
 export async function getPlayerStandings(supabase: SupabaseClient, playerId: string) {
   const { overall, byGame } = await getRatings(supabase);
