@@ -35,7 +35,7 @@ export default async function GamePage({ params }: PageProps<"/giochi/[slug]">) 
 
   const cover = publicImageUrl("game-covers", game.cover_path);
   const isOwner = game.created_by === profile.id;
-  const champion = rows[0];
+  const champion = rows[0]?.rank === 1 ? rows[0] : null;
 
   return (
     <>

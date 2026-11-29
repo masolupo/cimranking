@@ -9,6 +9,7 @@ import { Podium } from "@/components/podium";
 import { buttonVariants } from "@/components/ui/button";
 import { requireProfile } from "@/lib/auth";
 import { getMatches, getOverallLeaderboard, getPlayerCards, playersById } from "@/lib/data";
+import { RATING } from "@/lib/rating";
 import { RULES } from "@/lib/rules";
 import { cn } from "@/lib/utils";
 
@@ -22,7 +23,7 @@ export default async function HomePage() {
 
   const me = players.find((p) => p.id === profile.id) ?? { ...profile, crown: null, frame: null, title: null };
   const myRow = leaderboard.find((r) => r.player_id === profile.id) ?? null;
-  const tiedWith = myRow ? leaderboard.filter((r) => r.rank === myRow.rank).length - 1 : 0;
+  const tiedWith = myRow?.rank ? leaderboard.filter((r) => r.rank === myRow.rank).length - 1 : 0;
 
   return (
     <>
@@ -38,10 +39,16 @@ export default async function HomePage() {
           <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-muted-foreground">
             {myRow ? (
               <>
-                <span>
-                  <strong className="text-foreground">{myRow.rank}°</strong> in classifica
-                  {tiedWith > 0 && " (pari merito)"}
-                </span>
+                {myRow.rank ? (
+                  <span>
+                    <strong className="text-foreground">{myRow.rank}°</strong> in classifica
+                    {tiedWith > 0 && " (pari merito)"}
+                  </span>
+                ) : (
+                  <span>
+                    In valutazione ({myRow.played}/{RATING.minMatches} partite)
+                  </span>
+                )}
                 <span aria-hidden="true">·</span>
                 <span>
                   {myRow.wins} {myRow.wins === 1 ? "vittoria" : "vittorie"}
@@ -65,11 +72,12 @@ export default async function HomePage() {
       </section>
 
       <div className="mb-8 flex flex-wrap gap-3 rounded-xl border bg-accent/60 p-4 text-sm">
+        <span>In classifica si sale solo vincendo: battere chi è più forte vale di più.</span>
         <span className="inline-flex items-center gap-1">
-          vittoria = {RULES.win.points} punti + {RULES.win.coins} <CoinIcon />
+          vittoria = {RULES.win.coins} <CoinIcon />
         </span>
         <span className="inline-flex items-center gap-1">
-          partecipazione = {RULES.participation.points} punto + {RULES.participation.coins} <CoinIcon />
+          partecipazione = {RULES.participation.coins} <CoinIcon />
         </span>
         <Link href="/negozio" className="font-medium text-primary underline-offset-4 hover:underline">
           Spendi le monete nel negozio

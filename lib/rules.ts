@@ -1,6 +1,7 @@
+/** Monete date da record_match (SQL) a ogni partita. */
 export const RULES = {
-  win: { points: 5, coins: 10 },
-  participation: { points: 1, coins: 1 },
+  win: { coins: 15 },
+  participation: { coins: 5 },
   /** percentuale del prezzo restituita quando si rivende un oggetto (vedi sell_item in SQL) */
   sellPercent: 70,
 } as const;

@@ -8,9 +8,9 @@ import { SectionTitle } from "@/components/page-header";
 import { PlayerAvatar } from "@/components/player-avatar";
 import { ProfileForm } from "@/components/profile-form";
 import { requireProfile } from "@/lib/auth";
-import { getMatches, getPlayerCards, playersById } from "@/lib/data";
+import { getMatches, getPlayerCards, getPlayerStandings, playersById } from "@/lib/data";
 import { publicImageUrl } from "@/lib/storage";
-import type { LeaderboardRow, PlayerCard } from "@/lib/types";
+import type { PlayerCard } from "@/lib/types";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
@@ -27,8 +27,6 @@ export async function generateMetadata({ params }: PageProps<"/profilo/[id]">): 
   return { title: player?.display_name ?? "Profilo" };
 }
 
-type GameStat = LeaderboardRow & { game_id: string };
-
 export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">) {
   const { id } = await params;
   const { supabase, profile } = await requireProfile();
@@ -36,14 +34,8 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
   const player = await getPlayer(id);
   if (!player) notFound();
 
-  const [{ data: overall }, { data: perGame }, matches, players, { data: games }] = await Promise.all([
-    supabase.from("overall_standings").select("*").eq("player_id", player.id).maybeSingle<LeaderboardRow>(),
-    supabase
-      .from("game_standings")
-      .select("*")
-      .eq("player_id", player.id)
-      .order("points", { ascending: false })
-      .returns<GameStat[]>(),
+  const [{ overall, perGame }, matches, players, { data: games }] = await Promise.all([
+    getPlayerStandings(supabase, player.id),
     getMatches(supabase, { playerId: player.id, limit: 15 }),
     getPlayerCards(supabase),
     supabase.from("games").select("id, name, slug"),
@@ -52,7 +44,10 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
 
   const isMe = player.id === profile.id;
   const stats = [
-    { label: "Punti", value: overall?.points ?? 0 },
+    {
+      label: overall?.rank ? `Punti · ${overall.rank}° posto` : "Punti · in valutazione",
+      value: overall?.points ?? 1000,
+    },
     { label: "Vittorie", value: overall?.wins ?? 0 },
     { label: "Partite", value: overall?.played ?? 0 },
     { label: "% vittorie", value: `${overall?.win_rate ?? 0}%` },
@@ -83,7 +78,7 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
       <div className="grid gap-8 lg:grid-cols-2">
         <section>
           <SectionTitle>Per gioco</SectionTitle>
-          {!perGame || perGame.length === 0 ? (
+          {perGame.length === 0 ? (
             <p className="rounded-xl border border-dashed p-6 text-center text-sm text-muted-foreground">
               Nessuna partita ancora.
             </p>
@@ -97,7 +92,7 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
                     {game?.name}
                   </Link>
                   <span className="shrink-0 text-sm text-muted-foreground tabular-nums">
-                    {g.rank}° · <span className="font-semibold text-foreground">{g.points} pt</span> · {g.wins}/{g.played}{" "}
+                    {g.rank ? `${g.rank}°` : "in valutazione"} · <span className="font-semibold text-foreground">{g.points} pt</span> · {g.wins}/{g.played}{" "}
                     vinte
                   </span>
                 </li>

@@ -14,8 +14,11 @@ export type PlayerCard = Cosmetics & {
 
 export type LeaderboardRow = Cosmetics & {
   player_id: string;
-  /** posizione con pari merito: stessi punti = stessa posizione (1, 1, 2, ...) */
-  rank: number;
+  /**
+   * posizione con pari merito: stessi punti = stessa posizione (1, 1, 2, ...).
+   * null = "in valutazione": meno di RATING.minMatches partite.
+   */
+  rank: number | null;
   played: number;
   wins: number;
   points: number;

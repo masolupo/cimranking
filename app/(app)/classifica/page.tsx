@@ -6,7 +6,7 @@ import { PageHeader, SectionTitle } from "@/components/page-header";
 import { Podium } from "@/components/podium";
 import { requireProfile } from "@/lib/auth";
 import { getOverallLeaderboard } from "@/lib/data";
-import { RULES } from "@/lib/rules";
+import { RATING } from "@/lib/rating";
 import { publicImageUrl } from "@/lib/storage";
 import type { Game } from "@/lib/types";
 
@@ -23,7 +23,7 @@ export default async function ClassificaPage() {
     <>
       <PageHeader
         title="Classifica generale"
-        description={`Tutti i giochi insieme: ${RULES.win.points} punti per vittoria, ${RULES.participation.points} per partecipazione.`}
+        description={`Tutti i giochi insieme. Si sale solo vincendo e battere chi è più forte vale di più; si parte da 1000 ed entra in classifica chi ha giocato almeno ${RATING.minMatches} partite.`}
       />
       <Podium rows={rows} />
       <LeaderboardTable rows={rows} />

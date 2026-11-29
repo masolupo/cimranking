@@ -1,35 +1,98 @@
 import "server-only";
+import { cache } from "react";
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { computeRatings, standings, type PlayerRating, type RatedMatch } from "@/lib/rating";
 import type { LeaderboardRow, MatchRow, PlayerCard } from "@/lib/types";
 
 const MATCH_SELECT =
   "id, played_at, created_at, created_by, notes, game:games(name, slug, cover_path), match_players(player_id), match_winners(player_id)";
 
-/** Ordine: posizione (pari merito sui punti), poi più vittorie, meno partite, nome. */
-export async function getOverallLeaderboard(supabase: SupabaseClient, limit?: number) {
-  let q = supabase
-    .from("overall_standings")
-    .select("*")
-    .order("rank", { ascending: true })
-    .order("wins", { ascending: false })
-    .order("played", { ascending: true })
-    .order("display_name", { ascending: true });
-  if (limit) q = q.limit(limit);
-  const { data } = await q.returns<LeaderboardRow[]>();
-  return data ?? [];
+/** Supabase restituisce al massimo 1000 righe per richiesta: si legge a pagine. */
+const PAGE = 1000;
+
+type MatchResultRow = {
+  id: string;
+  game_id: string;
+  played_at: string;
+  created_at: string;
+  match_players: { player_id: string }[];
+  match_winners: { player_id: string }[];
+};
+
+/**
+ * Punteggi OpenSkill di tutti, rigiocando tutte le partite (vedi lib/rating.ts).
+ * Calcolati una volta per richiesta anche se più parti della pagina li usano.
+ */
+const getRatings = cache(async (supabase: SupabaseClient) => {
+  const matches: RatedMatch[] = [];
+  for (let from = 0; ; from += PAGE) {
+    const { data, error } = await supabase
+      .from("matches")
+      .select("id, game_id, played_at, created_at, match_players(player_id), match_winners(player_id)")
+      .order("played_at")
+      .order("created_at")
+      .order("id")
+      .range(from, from + PAGE - 1)
+      .returns<MatchResultRow[]>();
+    if (error) throw new Error(`Impossibile leggere le partite: ${error.message}`);
+    for (const m of data) {
+      matches.push({
+        id: m.id,
+        game_id: m.game_id,
+        played_at: m.played_at,
+        created_at: m.created_at,
+        players: m.match_players.map((p) => p.player_id),
+        winners: m.match_winners.map((p) => p.player_id),
+      });
+    }
+    if (data.length < PAGE) break;
+  }
+  return computeRatings(matches);
+});
+
+/** Unisce la classifica ai dati dei giocatori (nome, avatar, cosmetici). */
+async function toLeaderboard(supabase: SupabaseClient, table: Map<string, PlayerRating> | undefined) {
+  const cards = playersById(await getPlayerCards(supabase));
+  return standings(table).flatMap((row): LeaderboardRow[] => {
+    const card = cards.get(row.player_id);
+    if (!card) return [];
+    return [
+      {
+        ...row,
+        display_name: card.display_name,
+        avatar_url: card.avatar_url,
+        crown: card.crown,
+        frame: card.frame,
+        title: card.title,
+        aura: card.aura,
+      },
+    ];
+  });
+}
+
+/** Ordine: posizione (pari merito sui punti), poi più vittorie, meno partite; in fondo chi è in valutazione. */
+export async function getOverallLeaderboard(supabase: SupabaseClient) {
+  const { overall } = await getRatings(supabase);
+  return toLeaderboard(supabase, overall);
 }
 
 export async function getGameLeaderboard(supabase: SupabaseClient, gameId: string) {
-  const { data } = await supabase
-    .from("game_standings")
-    .select("*")
-    .eq("game_id", gameId)
-    .order("rank", { ascending: true })
-    .order("wins", { ascending: false })
-    .order("played", { ascending: true })
-    .order("display_name", { ascending: true })
-    .returns<LeaderboardRow[]>();
-  return data ?? [];
+  const { byGame } = await getRatings(supabase);
+  return toLeaderboard(supabase, byGame.get(gameId));
+}
+
+/** Riga del giocatore nella classifica generale e in quella di ogni gioco giocato. */
+export async function getPlayerStandings(supabase: SupabaseClient, playerId: string) {
+  const { overall, byGame } = await getRatings(supabase);
+  const overallRow = (await toLeaderboard(supabase, overall)).find((r) => r.player_id === playerId) ?? null;
+  const perGame: (LeaderboardRow & { game_id: string })[] = [];
+  for (const [gameId, table] of byGame) {
+    if (!table.has(playerId)) continue;
+    const row = (await toLeaderboard(supabase, table)).find((r) => r.player_id === playerId);
+    if (row) perGame.push({ ...row, game_id: gameId });
+  }
+  perGame.sort((a, b) => b.points - a.points);
+  return { overall: overallRow, perGame };
 }
 
 export async function getMatches(
@@ -59,14 +122,15 @@ export async function getMatches(
   return data ?? [];
 }
 
-export async function getPlayerCards(supabase: SupabaseClient) {
+/** Giocatori con il profilo completato. Una sola lettura per richiesta. */
+export const getPlayerCards = cache(async (supabase: SupabaseClient) => {
   const { data } = await supabase
     .from("player_cards")
     .select("*")
     .order("display_name")
     .returns<PlayerCard[]>();
   return data ?? [];
-}
+});
 
 export function playersById(players: PlayerCard[]) {
   return new Map(players.map((p) => [p.id, p]));

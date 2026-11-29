@@ -38,7 +38,7 @@ insert into public.games (name, slug, created_by) values
   ('Dixit',          'dixit-demo',          'd0000001-0000-4000-8000-00000000d001'),
   ('Uno',            'uno-demo',            'd0000001-0000-4000-8000-00000000d001');
 
--- 3) Partite (monete come record_match: +10 a chi vince, +1 agli altri)
+-- 3) Partite (monete come record_match: +15 a chi vince, +5 agli altri)
 do $$
 declare
   p uuid[] := array[
@@ -71,11 +71,11 @@ begin
       insert into public.match_players (match_id, player_id) values (m, pl);
       if pl = p[winners[i]] then
         insert into public.match_winners (match_id, player_id) values (m, pl);
-        update public.profiles set coins = coins + 10 where id = pl;
-        insert into public.coin_transactions (user_id, amount, reason, match_id) values (pl, 10, 'win', m);
+        update public.profiles set coins = coins + 15 where id = pl;
+        insert into public.coin_transactions (user_id, amount, reason, match_id) values (pl, 15, 'win', m);
       else
-        update public.profiles set coins = coins + 1 where id = pl;
-        insert into public.coin_transactions (user_id, amount, reason, match_id) values (pl, 1, 'participation', m);
+        update public.profiles set coins = coins + 5 where id = pl;
+        insert into public.coin_transactions (user_id, amount, reason, match_id) values (pl, 5, 'participation', m);
       end if;
     end loop;
   end loop;

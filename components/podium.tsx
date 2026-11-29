@@ -48,7 +48,8 @@ const SHRINK: Record<AvatarSize, AvatarSize> = { lg: "mdl", mdl: "md", md: "sm",
  */
 export function Podium({ rows, size = "default" }: { rows: LeaderboardRow[]; size?: "default" | "sm" }) {
   const small = size === "sm";
-  if (rows.length < 2) return null;
+  // sul podio solo chi è in classifica (non chi è ancora in valutazione)
+  if (rows.filter((r) => r.rank !== null).length < 2) return null;
 
   const places = ([1, 2, 3] as const)
     .map((place) => ({ place, group: rows.filter((r) => r.rank === place) }))

@@ -186,12 +186,14 @@ export function MatchForm({
       <div className="sticky bottom-20 z-10 flex flex-col gap-2 rounded-xl border bg-background/95 p-3 backdrop-blur md:static md:border-0 md:bg-transparent md:p-0">
         {winnerIds.length > 0 && (
           <p className="flex flex-wrap items-center gap-1 text-sm text-muted-foreground">
-            {formatNames(winnerNames)} {winnerIds.length === 1 ? "riceve" : "ricevono"} +{RULES.win.points} punti e +
-            {RULES.win.coins} <CoinIcon />
+            {formatNames(winnerNames)} {winnerIds.length === 1 ? "riceve" : "ricevono"} +{RULES.win.coins}{" "}
+            <CoinIcon />
             {winnerIds.length > 1 && " a testa"}
-            {!everyoneWon && (
+            {everyoneWon ? (
+              ". Hanno vinto tutti: la classifica non cambia"
+            ) : (
               <>
-                , gli altri +{RULES.participation.points} punto e +{RULES.participation.coins} <CoinIcon />
+                , gli altri +{RULES.participation.coins} <CoinIcon />
               </>
             )}
           </p>
