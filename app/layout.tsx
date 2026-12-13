@@ -35,6 +35,7 @@ const fontVars = [geistSans, geistMono, bricolage, fredoka, fraunces, pixelify, 
 export const metadata: Metadata = {
   title: { default: "Cim Ranking", template: "%s · Cim Ranking" },
   description: "Classifiche, vittorie e corone per le serate di giochi da tavolo.",
+  appleWebApp: { title: "Cim Ranking" },
 };
 
 export const viewport: Viewport = {

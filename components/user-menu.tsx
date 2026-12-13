@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { LogOut, Palette, User } from "lucide-react";
+import { InstallAppItem } from "@/components/install-app-item";
 import { PlayerAvatar } from "@/components/player-avatar";
 import {
   DropdownMenu,
@@ -37,6 +38,7 @@ export function UserMenu({ me }: { me: PlayerCard }) {
         <DropdownMenuItem render={<Link href="/personalizza" />}>
           <Palette /> Personalizza
         </DropdownMenuItem>
+        <InstallAppItem />
         <DropdownMenuSeparator />
         <DropdownMenuItem variant="destructive" onClick={() => signOut()}>
           <LogOut /> Esci
