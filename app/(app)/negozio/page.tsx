@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Palette } from "lucide-react";
-import { buyItem, equipItem, sellItem, unequipItem } from "@/app/actions";
+import { ArrowRight, Handshake, Palette } from "lucide-react";
+import { buyItem, cancelOffer, equipItem, sellItem, unequipItem } from "@/app/actions";
 import { ActionButton } from "@/components/action-button";
 import { CoinBadge, CoinIcon } from "@/components/coin-badge";
+import { OfferForm } from "@/components/offer-form";
 import { PageHeader, SectionTitle } from "@/components/page-header";
 import { PlayerAvatar } from "@/components/player-avatar";
 import { TitlePlate } from "@/components/title-plate";
 import { requireProfile } from "@/lib/auth";
 import { sellPrice } from "@/lib/rules";
-import type { PlayerCard, ShopItem } from "@/lib/types";
+import type { ItemOffer, PlayerCard, ShopItem } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "Negozio" };
@@ -23,14 +24,31 @@ const SECTIONS: { type: ShopItem["type"]; title: string }[] = [
 
 export default async function NegozioPage() {
   const { supabase, profile } = await requireProfile();
-  const [{ data: items }, { data: owned }, { data: me }] = await Promise.all([
+  const [{ data: items }, { data: owned }, { data: me }, { data: owners }, { data: offers }, { data: names }] =
+    await Promise.all([
     supabase.from("shop_items").select("*").eq("active", true).order("sort").returns<ShopItem[]>(),
     supabase.from("user_items").select("item_id, equipped").eq("user_id", profile.id),
     supabase.from("player_cards").select("*").eq("id", profile.id).single<PlayerCard>(),
+    // proprietari degli oggetti esclusivi (tutto tranne i temi)
+    supabase.from("user_items").select("item_id, user_id").neq("item_type", "theme"),
+    // offerte in attesa che mi riguardano (le vede solo chi le fa o le riceve)
+    supabase
+      .from("item_offers")
+      .select("id, item_id, buyer_id, seller_id, amount")
+      .eq("status", "pending")
+      .returns<Pick<ItemOffer, "id" | "item_id" | "buyer_id" | "seller_id" | "amount">[]>(),
+    supabase.from("player_cards").select("id, display_name"),
   ]);
 
   const ownedMap = new Map((owned ?? []).map((o) => [o.item_id as string, o.equipped as boolean]));
   const card = me ?? { ...profile, crown: null, frame: null, title: null };
+  const ownerByItem = new Map((owners ?? []).map((o) => [o.item_id as string, o.user_id as string]));
+  const nameById = new Map((names ?? []).map((n) => [n.id as string, n.display_name as string]));
+  const myOfferByItem = new Map(
+    (offers ?? []).filter((o) => o.buyer_id === profile.id).map((o) => [o.item_id, o]),
+  );
+  const receivedCount = (offers ?? []).filter((o) => o.seller_id === profile.id).length;
+  const sentCount = myOfferByItem.size;
   const themeCount = (items ?? []).filter((i) => i.type === "theme").length;
 
   return (
@@ -56,6 +74,30 @@ export default async function NegozioPage() {
         <ArrowRight className="size-5 text-muted-foreground" aria-hidden="true" />
       </Link>
 
+      <Link
+        href="/offerte"
+        className="mb-10 flex items-center gap-4 rounded-xl border bg-card p-4 transition-colors hover:bg-muted"
+      >
+        <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-secondary">
+          <Handshake className="size-6" aria-hidden="true" />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-heading font-semibold">
+            Offerte
+            {receivedCount > 0 && (
+              <span className="ml-2 rounded-full bg-primary px-2 py-0.5 text-xs font-semibold text-primary-foreground">
+                {receivedCount} da valutare
+              </span>
+            )}
+          </span>
+          <span className="block text-sm text-muted-foreground">
+            Gli oggetti sono esclusivi: se qualcuno ha già quello che vuoi, fagli un&apos;offerta.
+            {sentCount > 0 && ` Ne hai ${sentCount} in attesa.`}
+          </span>
+        </span>
+        <ArrowRight className="size-5 text-muted-foreground" aria-hidden="true" />
+      </Link>
+
       {SECTIONS.map((section) => {
         const list = (items ?? []).filter((i) => i.type === section.type);
         if (list.length === 0) return null;
@@ -67,6 +109,9 @@ export default async function NegozioPage() {
                 const isOwned = ownedMap.has(item.id);
                 const isEquipped = ownedMap.get(item.id) === true;
                 const affordable = profile.coins >= item.price;
+                const ownerId = ownerByItem.get(item.id);
+                const takenByOther = item.type !== "theme" && !isOwned && !!ownerId && ownerId !== profile.id;
+                const myOffer = myOfferByItem.get(item.id);
                 const preview = {
                   ...card,
                   crown: item.type === "crown" ? item.asset_key : card.crown,
@@ -133,6 +178,27 @@ export default async function NegozioPage() {
                               >
                                 Vendi per {sellPrice(item.price)}
                               </ActionButton>
+                            )}
+                          </>
+                        ) : takenByOther ? (
+                          <>
+                            <p className="text-xs text-muted-foreground">
+                              Posseduto da{" "}
+                              <span className="font-semibold text-foreground">
+                                {nameById.get(ownerId) ?? "un altro giocatore"}
+                              </span>
+                            </p>
+                            {myOffer ? (
+                              <ActionButton
+                                variant="outline"
+                                className="w-full"
+                                action={cancelOffer.bind(null, myOffer.id)}
+                                confirmText={`Ritirare la tua offerta di ${myOffer.amount} monete?`}
+                              >
+                                Ritira offerta ({myOffer.amount})
+                              </ActionButton>
+                            ) : (
+                              <OfferForm itemId={item.id} minAmount={item.price} maxAmount={profile.coins} />
                             )}
                           </>
                         ) : (

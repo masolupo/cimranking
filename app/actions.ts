@@ -123,6 +123,40 @@ export async function unequipItem(type: string): Promise<Result> {
   return {};
 }
 
+// ---------- Offerte tra giocatori ----------
+
+export async function makeOffer(itemId: string, amount: number): Promise<Result> {
+  const { supabase } = await authed();
+  const { error } = await supabase.rpc("make_offer", { p_item_id: itemId, p_amount: amount });
+  if (error) return { error: error.message };
+  revalidatePath("/", "layout");
+  return { success: "Offerta inviata al proprietario." };
+}
+
+export async function acceptOffer(offerId: string): Promise<Result> {
+  const { supabase } = await authed();
+  const { error } = await supabase.rpc("accept_offer", { p_offer_id: offerId });
+  if (error) return { error: error.message };
+  revalidatePath("/", "layout");
+  return { success: "Offerta accettata: oggetto venduto!" };
+}
+
+export async function rejectOffer(offerId: string): Promise<Result> {
+  const { supabase } = await authed();
+  const { error } = await supabase.rpc("reject_offer", { p_offer_id: offerId });
+  if (error) return { error: error.message };
+  revalidatePath("/", "layout");
+  return { success: "Offerta rifiutata." };
+}
+
+export async function cancelOffer(offerId: string): Promise<Result> {
+  const { supabase } = await authed();
+  const { error } = await supabase.rpc("cancel_offer", { p_offer_id: offerId });
+  if (error) return { error: error.message };
+  revalidatePath("/", "layout");
+  return { success: "Offerta ritirata." };
+}
+
 // ---------- Personalizzazione ----------
 
 export async function savePreferences(input: StoredPreferences): Promise<Result> {

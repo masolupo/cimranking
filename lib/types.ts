@@ -49,6 +49,16 @@ export type ShopItem = {
   sort: number;
 };
 
+export type ItemOffer = {
+  id: string;
+  item_id: string;
+  buyer_id: string;
+  seller_id: string;
+  amount: number;
+  status: "pending" | "accepted" | "rejected" | "cancelled";
+  created_at: string;
+};
+
 export type MatchRow = {
   id: string;
   played_at: string;
