@@ -3,8 +3,10 @@ import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { ImpostorSetup } from "@/components/impostor-setup";
 import { PageHeader, SectionTitle } from "@/components/page-header";
+import { buttonVariants } from "@/components/ui/button";
 import { requireProfile } from "@/lib/auth";
 import { getPlayerCards } from "@/lib/data";
+import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "L'impostore" };
 
@@ -21,7 +23,14 @@ export default async function ImpostorePage() {
 
   return (
     <div className="mx-auto max-w-xl">
-      <PageHeader title="L'impostore" />
+      <PageHeader
+        title="L'impostore"
+        action={
+          <Link href="/giochi/impostore" className={cn(buttonVariants({ variant: "outline", size: "lg" }), "h-10 px-4")}>
+            Classifica
+          </Link>
+        }
+      />
       {active && active.length > 0 && (
         <section className="mb-8">
           <SectionTitle>In corso</SectionTitle>
