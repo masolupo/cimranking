@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Plus } from "lucide-react";
+import { Play, Plus } from "lucide-react";
 import { GameCoverEditor } from "@/components/game-cover-editor";
 import { LeaderboardTable } from "@/components/leaderboard-table";
 import { Podium } from "@/components/podium";
@@ -69,6 +69,11 @@ export default async function GamePage({ params }: PageProps<"/giochi/[slug]">) 
           >
             <Plus /> Registra una partita
           </Link>
+          {game.slug === "impostore" && (
+            <Link href="/impostore" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "mt-4 ml-2 h-11 px-4")}>
+              <Play /> Gioca
+            </Link>
+          )}
         </div>
       </div>
 

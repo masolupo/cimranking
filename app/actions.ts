@@ -203,3 +203,62 @@ export async function signOut() {
   await supabase.auth.signOut({ scope: "local" });
   redirect("/login");
 }
+
+// ---------- L'impostore ----------
+
+export async function createImpostorRoom(input: {
+  playerIds: string[];
+  impostors: number;
+  useHint: boolean;
+  trackWords: boolean;
+  secretVote: boolean;
+}): Promise<Result & { id?: string }> {
+  const { supabase } = await authed();
+  const { data, error } = await supabase.rpc("impostor_create_room", {
+    p_player_ids: input.playerIds,
+    p_impostors: input.impostors,
+    p_use_hint: input.useHint,
+    p_track_words: input.trackWords,
+    p_secret_vote: input.secretVote,
+  });
+  if (error) return { error: error.message };
+  revalidatePath("/impostore");
+  return { id: data as string };
+}
+
+export async function submitImpostorClue(roomId: string, text: string | null): Promise<Result> {
+  const { supabase } = await authed();
+  const { error } = await supabase.rpc("impostor_submit_clue", { p_room: roomId, p_text: text });
+  return error ? { error: error.message } : {};
+}
+
+export async function voteImpostor(roomId: string, targetId: string): Promise<Result> {
+  const { supabase } = await authed();
+  const { error } = await supabase.rpc("impostor_vote", { p_room: roomId, p_target: targetId });
+  return error ? { error: error.message } : {};
+}
+
+export async function endImpostorRoom(roomId: string): Promise<Result> {
+  const { supabase } = await authed();
+  const { error } = await supabase.rpc("impostor_end", { p_room: roomId });
+  return error ? { error: error.message } : {};
+}
+
+export async function finishImpostorRoom(roomId: string, impostorsWon: boolean): Promise<Result> {
+  const { supabase } = await authed();
+  const { error } = await supabase.rpc("impostor_finish", {
+    p_room: roomId,
+    p_impostors_won: impostorsWon,
+  });
+  if (error) return { error: error.message };
+  revalidatePath("/", "layout");
+  return { success: "Partita registrata!" };
+}
+
+export async function cancelImpostorRoom(roomId: string): Promise<Result> {
+  const { supabase } = await authed();
+  const { error } = await supabase.rpc("impostor_cancel", { p_room: roomId });
+  if (error) return { error: error.message };
+  revalidatePath("/impostore");
+  return {};
+}

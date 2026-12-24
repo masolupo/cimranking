@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { Dices } from "lucide-react";
+import { ChevronRight, Dices } from "lucide-react";
 import { AddGameDialog } from "@/components/add-game-dialog";
 import { PageHeader } from "@/components/page-header";
 import { requireProfile } from "@/lib/auth";
@@ -12,9 +12,10 @@ export const metadata: Metadata = { title: "Giochi" };
 
 export default async function GiochiPage() {
   const { supabase } = await requireProfile();
-  const [{ data: games }, { data: counts }] = await Promise.all([
+  const [{ data: games }, { data: counts }, { count: openImpostor }] = await Promise.all([
     supabase.from("games").select("*").order("name").returns<Game[]>(),
     supabase.from("matches").select("game_id"),
+    supabase.from("impostor_rooms").select("id", { count: "exact", head: true }).neq("status", "done"),
   ]);
 
   const matchCount = new Map<string, number>();
@@ -23,6 +24,15 @@ export default async function GiochiPage() {
   return (
     <>
       <PageHeader title="Giochi" action={<AddGameDialog />} />
+      {!!openImpostor && (
+        <Link
+          href="/impostore"
+          className="mb-6 flex min-h-12 items-center justify-between rounded-xl border border-primary bg-primary/10 px-4 font-medium"
+        >
+          L&apos;impostore in corso
+          <ChevronRight className="size-4" aria-hidden="true" />
+        </Link>
+      )}
       {!games || games.length === 0 ? (
         <div className="flex flex-col items-center gap-3 rounded-xl border border-dashed p-10 text-center text-muted-foreground">
           <Dices className="size-10" aria-hidden="true" />

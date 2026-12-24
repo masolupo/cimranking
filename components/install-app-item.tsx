@@ -56,7 +56,7 @@ export function InstallAppItem() {
 
   return (
     <DropdownMenuItem onClick={install}>
-      <Download /> Installa app
+      <Download /> Crea collegamento
     </DropdownMenuItem>
   );
 }
