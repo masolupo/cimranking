@@ -1,0 +1,404 @@
+Volante|auto|guida|cerchio|sterzo
+Cambio|auto|marce|leva|frizione
+Frizione|auto|pedale|marcia|sinistra
+Acceleratore|auto|pedale|velocità|destra
+Freno a mano|auto|leva|sosta|salita
+Cruscotto|auto|spie|contachilometri|davanti
+Contachilometri|auto|cruscotto|distanza|numeri
+Tachimetro|auto|velocità|lancetta|cruscotto
+Parabrezza|auto|vetro|tergicristalli|davanti
+Tergicristalli|auto|pioggia|spazzole|vetro
+Specchietto retrovisore|auto|guardare dietro|vetro|interno
+Cintura di sicurezza|auto|clic|protezione|obbligo
+Airbag|auto|scoppio|urto|protezione
+Clacson|auto|suono|rumore|volante
+Frecce|auto|lampeggiano|svolta|destra sinistra
+Fari|auto|luce|notte|abbaglianti
+Targa|auto|numeri|lettere|posteriore
+Cofano|auto|motore|davanti|apertura
+Bagagliaio|auto|valigie|dietro|spazio
+Marmitta|auto|scarico|fumo|dietro
+Batteria auto|auto|avviamento|carica|cofano
+Candela|auto|motore|scintilla|accensione
+Radiatore|auto|motore|acqua|raffreddamento
+Pneumatico|ruota|gomma|battistrada|strada
+Cerchione|ruota|metallo|lega|pneumatico
+Ruota di scorta|auto|bagagliaio|foratura|emergenza
+Cric|auto|sollevare|ruota|attrezzo
+Pastiglie dei freni|auto|attrito|dischi|usura
+Ammortizzatori|auto|buche|sospensioni|comfort
+Carburatore|motore|miscela|vecchio|benzina
+Turbo|motore|potenza|aria|compressore
+Olio motore|auto|lubrifica|tagliando|giallo
+Tagliando|auto|controllo|officina|chilometri
+Revisione|auto|controllo|bollino|biennale
+Bollo auto|tassa|annuale|pagare|veicolo
+Assicurazione auto|polizza|incidente|rca|premio
+Patente|guida|esame|tessera|punti
+Libretto|auto|documenti|immatricolazione|proprietario
+Pedale|bici|piede|giro|catena
+Catena bici|ingranaggi|pedali|olio|ruota
+Sella|bici|sedersi|altezza|comoda
+Manubrio|bici|freni|campanello|sterzo
+Campanello bici|dlin dlin|manubrio|avviso|bici
+Cavalletto bici|sosta|appoggio|metallo|bici
+Parafango|bici|fango|ruota|plastica
+Camera d'aria|ruota|gonfiare|foratura|gomma
+Pompa della bici|gonfiare|ruote|aria|manico
+Cestino bici|manubrio|spesa|vimini|anteriore
+Bici da corsa|veloce|manubrio basso|sottile|ciclista
+Mountain bike|montagna|sterrato|tassellate|sospensioni
+Bici elettrica|motore|batteria|pedalata assistita|città
+Monopattino elettrico|città|pedana|batteria|manubrio
+Hoverboard|equilibrio|ruote|elettrico|piedi
+Skateboard|tavola|ruote|trick|rampa
+Rollerblade|pattini|ruote in linea|strada|casco
+Ancora|nave|catena|fondale|mare
+Timone|barca|direzione|ruota|poppa
+Prua|barca|davanti|punta|mare
+Poppa|barca|dietro|timone|mare
+Scafo|barca|legno|galleggia|mare
+Albero maestro|nave|vela|alto|legno
+Vela|barca|vento|tela|bianca
+Boa|mare|galleggia|segnale|porto
+Salvagente|mare|anello|salvare|galleggiare
+Gommone|mare|gonfiabile|motore|veloce
+Canoa|pagaia|fiume|stretta|sport
+Kayak|pagaia|stretto|mare|inuit
+Zattera|tronchi|fiume|legno|galleggia
+Traghetto|auto|mare|isole|passaggio
+Aliscafo|veloce|mare|isole|ali
+Sottomarino|immersione|periscopio|mare|siluro
+Periscopio|sottomarino|vedere|tubo|mare
+Elica|nave|aereo|giro|pale
+Ala|aereo|volo|portanza|metallo
+Fusoliera|aereo|corpo|passeggeri|lunga
+Carrello d'atterraggio|aereo|ruote|pista|atterraggio
+Cabina di pilotaggio|aereo|piloti|comandi|davanti
+Scatola nera|aereo|registratore|incidente|arancione
+Elicottero|rotore|volo|eliporto|pale
+Mongolfiera|palloncino|fuoco|cesta|cielo
+Deltaplano|ala|volo|montagna|vento
+Razzo|spazio|lancio|fuoco|nasa
+Navetta spaziale|spazio|shuttle|astronauti|nasa
+Locomotiva|treno|testa|motore|binari
+Vagone|treno|passeggeri|carrozza|binari
+Scompartimento|treno|sedili|porta|sei posti
+Carrozza ristorante|treno|pasti|viaggio|tavoli
+Cuccetta|treno|dormire|notte|viaggio
+Tram|binari|città|fermate|elettrico
+Metropolitana|sotto|città|linee|tornelli
+Tornello|metropolitana|biglietto|ingresso|girevole
+Funivia|montagna|cabina|cavi|neve
+Seggiovia|montagna|sci|seggiolini|salita
+Skilift|montagna|sci|ancora|neve
+Cabinovia|montagna|cabine|impianti|sci
+Ascensore panoramico|vetro|vista|salita|grattacielo
+Scala mobile|gradini|centro commerciale|salita|movimento
+Tapis roulant|palestra|corsa|nastro|aeroporto
+Granito|roccia|duro|grigio|cucina
+Marmo|roccia|statue|bianco|pavimento
+Travertino|roccia|roma|colosseo|beige
+Ardesia|roccia|nera|tetto|lavagna
+Tufo|roccia|tenera|napoli|edilizia
+Pietra lavica|roccia|vulcano|nera|porosa
+Gesso minerale|roccia|bianco|lavagna|cristalli
+Quarzo|minerale|cristallo|duro|sabbia
+Diamante|gioiello|duro|carbonio|brillante
+Rubino|gemma|rosso|prezioso|anello
+Smeraldo|gemma|verde|prezioso|anello
+Zaffiro|gemma|blu|prezioso|anello
+Ametista|gemma|viola|quarzo|cristallo
+Topazio|gemma|giallo|prezioso|cristallo
+Opale|gemma|iridescente|prezioso|australia
+Giada|gemma|verde|cina|scultura
+Perla|gemma|ostrica|bianca|collana
+Ambra|resina|fossile|gialla|baltico
+Corallo|gioiello|rosso|mare|collana
+Oro|metallo|prezioso|giallo|lingotto
+Argento metallo|prezioso|grigio|posate|luna
+Platino|metallo|prezioso|bianco|gioiello
+Bronzo|metallo|lega|statue|medaglia
+Ottone|metallo|lega|giallo|strumenti
+Acciaio|metallo|lega|forte|inox
+Ghisa|metallo|pesante|pentole|nera
+Stagno metallo|lega|bronzo|saldatura|grigio
+Zinco|metallo|zincatura|grigio|batterie
+Titanio|metallo|leggero|resistente|protesi
+Uranio|metallo|radioattivo|nucleare|pesante
+Cotone|tessuto|pianta|maglietta|morbido
+Lino|tessuto|estate|fresco|pieghe
+Seta|tessuto|baco|lucida|cravatta
+Lana|tessuto|pecora|caldo|maglione
+Cachemire|tessuto|capra|morbido|costoso
+Velluto|tessuto|morbido|pelo|teatro
+Raso|tessuto|lucido|liscio|abito
+Jeans|tessuto|denim|blu|resistente
+Pelle|materiale|animale|giacca|scarpe
+Pelle scamosciata|materiale|morbida|scarpe|velluto
+Gomma|materiale|elastico|palla|ruote
+Vetro|materiale|trasparente|bottiglia|finestra
+Ceramica|materiale|argilla|piatti|forno
+Porcellana|materiale|bianca|tazze|fragile
+Terracotta|materiale|argilla|vasi|arancione
+Cristallo|materiale|vetro|lampadario|calici
+Plastica|materiale|bottiglie|riciclo|leggera
+Polistirolo|materiale|bianco|imballo|leggero
+Alluminio da cucina|foglio|argento|carta|avvolgere
+Cartone|materiale|scatole|ondulato|marrone
+Sughero materiale|tappo|leggero|corteccia|isolante
+Bambù|pianta|canna|cina|panda
+Rattan|pianta|mobili|intreccio|giardino
+Stile gotico|architettura|guglie|archi a punta|cattedrali
+Stile barocco|architettura|ricco|curve|decorazioni
+Stile romanico|architettura|archi tondi|medioevo|massiccio
+Stile liberty|architettura|floreale|ferro battuto|primi novecento
+Rinascimento|periodo|firenze|arte|quattrocento
+Neoclassico|stile|colonne|ottocento|canova
+Art déco|stile|geometrico|anni venti|lusso
+Brutalismo|stile|cemento|grigio|edifici
+Cupola|chiesa|tonda|brunelleschi|sopra
+Guglia|chiesa|punta|gotico|alta
+Rosone|chiesa|finestra|tondo|facciata
+Pinnacolo|chiesa|punta|gotico|tetto
+Arco a sesto acuto|gotico|punta|cattedrale|finestre
+Colonnato|colonne|piazza|bernini|vaticano
+Loggia|portico|aperta|rinascimento|piano
+Balaustra|ringhiera|colonnine|terrazza|palazzo
+Cornicione|tetto|bordo|palazzo|sporgente
+Frontone|tempio|triangolo|facciata|greco
+Capitello ionico|colonna|volute|greco|architettura
+Capitello corinzio|colonna|foglie d'acanto|greco|architettura
+Torre campanaria|campane|chiesa|alta|paese
+Bastione|mura|castello|difesa|fortezza
+Ponte levatoio|castello|catene|fossato|medioevo
+Fossato|castello|acqua|difesa|mura
+Merlatura|castello|mura|difesa|cima
+Torre di guardia|castello|alta|vedetta|soldati
+Feritoia|castello|fessura|frecce|mura
+Prigione|castello|sbarre|buio|detenuti
+Segrete|castello|prigione|sotterranee|buio
+Donjon|castello|torre|centrale|medioevo
+Pantheon|roma|cupola|tempio|oculo
+Foro Romano|roma|rovine|antico|colonne
+Colosseo|roma|anfiteatro|arena|gladiatori
+Circo Massimo|roma|corse|carri|antico
+Torre di Pisa|pendente|toscana|campanile|miracoli
+Ponte di Rialto|venezia|canal grande|mercato|ponte
+Ponte dei Sospiri|venezia|prigione|ponte|doge
+Duomo di Milano|guglie|madonnina|gotico|piazza
+Cappella Sistina|vaticano|michelangelo|affreschi|conclave
+Fontana di Trevi|roma|monete|barocca|neptuno
+Piazza San Marco|venezia|piccioni|basilica|campanile
+Piazza di Spagna|roma|scalinata|barcaccia|fiori
+Arena di Verona|anfiteatro|opera|romana|estate
+Reggia di Caserta|palazzo|giardini|campania|borbone
+Castel Sant'Angelo|roma|tevere|angelo|mausoleo
+Basilica di San Pietro|vaticano|cupola|piazza|papa
+Sagrada Familia|barcellona|gaudì|guglie|incompiuta
+Alhambra|granada|palazzo|moresca|spagna
+Torre Eiffel|parigi|ferro|ottobre|1889
+Louvre|parigi|museo|piramide|gioconda
+Notre-Dame|parigi|cattedrale|gotica|gargoyle
+Arco di Trionfo parigino|parigi|champs élysées|napoleone|monumento
+Versailles|reggia|francia|specchi|re sole
+Big Ben|londra|orologio|torre|parlamento
+Buckingham Palace|londra|regina|guardie|reale
+Tower Bridge londinese|ponte|londra|tamigi|torri
+Stonehenge|pietre|inghilterra|cerchio|misterioso
+Colosseo di Roma|anfiteatro|arena|romano|rovina
+Acropoli|atene|partenone|colline|grecia
+Partenone|atene|tempio|marmo|grecia
+Piramidi di Giza|egitto|cheope|sabbia|faraoni
+Sfinge di Giza|egitto|leone|volto|deserto
+Taj Mahal|india|marmo|amore|tomba
+Muraglia cinese|cina|lunga|difesa|visibile
+Città Proibita|pechino|imperatore|palazzi|rosso
+Angkor Wat|cambogia|templi|giungla|khmer
+Machu Picchu|perù|inca|montagne|rovine
+Chichén Itzá|messico|piramide|maya|yucatán
+Cristo Redentore|rio|braccia aperte|montagna|statua
+Statua della Libertà|new york|torcia|isola|dono
+Empire State Building|new york|grattacielo|king kong|alto
+Golden Gate|san francisco|ponte|rosso|baia
+Monte Rushmore|presidenti|america|scolpito|dakota
+Grand Canyon|america|gola|colorado|arizona
+Cascate del Niagara|canada|america|acqua|salto
+Opera House|sydney|vele|porto|teatro
+Burj Khalifa|dubai|alto|grattacielo|deserto
+Alta pressione|meteo|sole|bel tempo|anticiclone
+Bassa pressione|meteo|pioggia|brutto tempo|ciclone
+Fulmine|temporale|luce|tuono|cielo
+Tuono|temporale|boato|fulmine|spavento
+Grandine|palline di ghiaccio|temporale|danni|estate
+Nebbia|visibilità|pianura|grigia|autunno
+Brina|inverno|mattina|ghiaccio|vetri
+Rugiada|mattina|gocce|erba|alba
+Tornado|vento|vortice|imbuto|america
+Uragano|vento|caraibi|distruzione|oceano
+Tsunami|onda|terremoto|giappone|distruzione
+Terremoto|scossa|crepe|magnitudo|paura
+Eruzione|vulcano|lava|cenere|fuoco
+Alluvione|acqua|fiume|danni|pioggia
+Valanga|neve|montagna|pericolo|distacco
+Siccità|senza pioggia|secca|estate|raccolti
+Incendio boschivo|fuoco|bosco|estate|canadair
+Eclissi|sole|luna|ombra|buio
+Aurora boreale|luci|cielo|nord|verde
+Arcobaleno cielo|pioggia|sole|sette colori|archi
+Stella polare|nord|cielo|navigazione|fissa
+Costellazione|stelle|disegno|cielo|orsa
+Orsa Maggiore|costellazione|carro|stelle|nord
+Via Lattea|galassia|stelle|cielo|notte
+Cintura di Orione|stelle|tre|cielo|inverno
+Luna piena|notte|tonda|lupi|luce
+Luna nuova|notte|buio|ciclo|invisibile
+Mezzaluna|luna|quarto|curva|simbolo
+Marea|mare|alta|bassa|luna
+Onda|mare|surf|schiuma|spiaggia
+Corrente|mare|acqua|fiume|forza
+Risacca|mare|riva|onda|rumore
+Gorgo|acqua|mulinello|fiume|pericolo
+Mulinello d'acqua|vortice|scarico|giro|fiume
+Zolla|terra|prato|campo|erba
+Solco|aratro|campo|terra|trattore
+Aratro|trattore|solchi|campo|contadino
+Trattore|campagna|ruote grandi|agricoltore|fattoria
+Mietitrebbia|grano|campo|raccolto|estate
+Falce|taglio|erba|mietitura|curva
+Zappa|attrezzo|orto|terra|contadino
+Vanga|attrezzo|scavare|orto|terra
+Rastrello|attrezzo|foglie|giardino|denti
+Forca|attrezzo|fieno|contadino|denti
+Carriola|attrezzo|trasporto|una ruota|giardino
+Annaffiatoio|giardino|piante|acqua|beccuccio
+Tubo da giardino|acqua|irrigare|verde|rubinetto
+Tosaerba|giardino|erba|rumore|taglia
+Sega a motore|bosco|legna|rumore|catena
+Ascia|attrezzo|legna|taglio|boscaiolo
+Spaventapasseri|campo|paglia|uccelli|cappello
+Scarecrow|campo|paglia|vestiti|uccelli
+Pennello da barba|rasatura|schiuma|setole|barbiere
+Rasoio|barba|lama|bagno|mattina
+Schiuma da barba|rasatura|bomboletta|bianca|bagno
+Dopobarba|profumo|barba|bruciore|bagno
+Dentifricio|denti|tubetto|menta|spazzolino
+Spazzolino|denti|setole|bagno|mattina
+Filo interdentale|denti|pulizia|dentista|sottile
+Collutorio|bocca|fresco|menta|risciacquo
+Sapone|mani|schiuma|bagno|profumo
+Shampoo|capelli|schiuma|doccia|flacone
+Balsamo|capelli|morbidi|doccia|flacone
+Bagnoschiuma|doccia|schiuma|profumo|flacone
+Deodorante|ascelle|sudore|spray|profumo
+Crema solare|spiaggia|protezione|pelle|estate
+Crema idratante|pelle|viso|morbida|vasetto
+Rossetto|labbra|trucco|colore|tubetto
+Mascara|ciglia|trucco|nero|spazzolino
+Fondotinta|viso|trucco|pelle|colore
+Cipria|viso|polvere|trucco|pennello
+Eyeliner|occhi|linea|trucco|nero
+Ombretto|occhi|trucco|colori|palpebre
+Smalto|unghie|colore|trucco|boccetta
+Acetone|unghie|solvente|smalto|odore
+Lima per unghie|unghie|manicure|cartone|raspa
+Tagliaunghie|unghie|taglio|clic|piccolo
+Pinzette|sopracciglia|peli|piccole|metallo
+Spazzola|capelli|setole|districare|bagno
+Pettine|capelli|denti|ordine|tasca
+Fermaglio|capelli|clip|piccolo|forcina
+Elastico per capelli|coda|capelli|polso|gomma
+Forcina|capelli|piegata|chignon|metallo
+Gel per capelli|capelli|fissare|ciuffo|vasetto
+Lacca|capelli|spray|fissare|bomboletta
+Piastra|capelli|lisci|calore|elettrica
+Arricciacapelli|capelli|ricci|calore|ferro
+Phon|capelli|aria calda|asciugare|bagno
+Tintura|capelli|colore|bigodino|parrucchiere
+Parrucca|capelli finti|testa|teatro|carnevale
+Toupet|capelli finti|calvo|testa|parrucchino
+Rughe|pelle|età|viso|anni
+Cellulite|pelle|cosce|crema|estate
+Smagliature|pelle|pancia|crema|segni
+Tatuaggio|pelle|disegno|inchiostro|ago
+Piercing|orecchio|foro|anello|gioiello
+Orecchini|gioiello|orecchie|pendenti|donna
+Collana|gioiello|collo|catenina|donna
+Bracciale|gioiello|polso|catenina|braccio
+Anello|gioiello|dito|matrimonio|oro
+Fede nuziale|anello|matrimonio|dito|oro
+Spilla|gioiello|giacca|cappotto|spillo
+Orologio da polso|ore|cinturino|quadrante|lancette
+Cinturino|orologio|polso|pelle|metallo
+Lancette|orologio|ore|minuti|quadrante
+Quadrante|orologio|numeri|lancette|vetro
+Sveglia|mattina|suono|orologio|comodino
+Cronometro|tempo|sport|secondi|scatto
+Clessidra|sabbia|tempo|vetro|ore
+Meridiana|sole|ore|ombra|giardino
+Calendario perpetuo|date|scrivania|giorni|mesi
+Orologio a cucù|svizzera|uccellino|ore|pendolo
+Pendolo|orologio|oscilla|nonno|ticchettio
+Campana d'allarme|suono|allarme|pericolo|rumore
+Sirena|allarme|ambulanza|suono|forte
+Allarme antincendio|suono|fumo|edificio|sprinkler
+Estintore|fuoco|rosso|schiuma|parete
+Idrante|acqua|pompieri|strada|rosso
+Autopompa|pompieri|rossa|sirena|acqua
+Ambulanza|sirena|ospedale|soccorso|bianca
+Volante della polizia|sirena|blu|auto|inseguimento
+Manette|polizia|polsi|arresto|ferro
+Manganello|polizia|bastone|ordine|nero
+Distintivo|polizia|metallo|sceriffo|stella
+Fischietto vigile|vigile|incrocio|suono|traffico
+Paletta|vigile|stop|incrocio|rossa
+Cono stradale|lavori|arancione|segnale|strada
+Guardrail|strada|barriera|metallo|curve
+Cartello stradale|segnale|divieto|pericolo|strada
+Strisce pedonali|attraversamento|bianche|strada|pedoni
+Marciapiede|pedoni|strada|cordolo|città
+Cordolo|marciapiede|bordo|strada|pietra
+Tombino|strada|acqua|ferro|sotto
+Lampione|strada|luce|notte|palo
+Cestino stradale|rifiuti|strada|metallo|città
+Cassonetto|rifiuti|verde|strada|spazzatura
+Isola ecologica|rifiuti|raccolta|differenziata|comune
+Raccolta differenziata|rifiuti|bidoni|riciclo|colori
+Compostaggio|rifiuti organici|terra|giardino|orto
+Spazzino|strade|scopa|città|rifiuti
+Camion della spazzatura|rifiuti|mattina|rumore|compattatore
+Discarica|rifiuti|montagna|puzza|gabbiani
+Inceneritore|rifiuti|bruciare|fumo|energia
+Depuratore|acqua|fogna|impianto|pulire
+Acquedotto moderno|acqua|tubi|città|serbatoio
+Diga|acqua|lago artificiale|cemento|energia
+Centrale idroelettrica|acqua|turbine|energia|diga
+Pannello solare|tetto|energia|sole|blu
+Turbina eolica|vento|pale|energia|collina
+Pale eoliche|vento|energia|colline|bianche
+Traliccio|corrente|alta tensione|cavi|metallo
+Cabina elettrica|corrente|trasformatore|quartiere|grigia
+Contatore|luce|consumo|bolletta|numeri
+Bolletta|luce|gas|pagamento|mese
+Salvavita|corrente|quadro|scatta|sicurezza
+Prolunga|corrente|cavo|presa|lunga
+Ciabatta elettrica|prese|corrente|cavo|multipresa
+Adattatore|presa|spina|viaggio|estero
+Spina|corrente|presa|due poli|cavo
+Presa elettrica|muro|corrente|buchi|spina
+Interruttore luce|muro|click|lampadina|casa
+Dimmer|luce|intensità|manopola|regolare
+Lampadina a incandescenza|filamento|calda|vecchia|luce
+Led|luce|risparmio|lampadina|piccolo
+Neon|luce|tubo|bianca|negozi
+Faretto|luce|soffitto|incasso|punto
+Abat-jour|lampada|comodino|paralume|luce soffusa
+Paralume|lampada|stoffa|copre|luce
+Candeliere|candela|metallo|tavola|base
+Lanterna|luce|portatile|campeggio|olio
+Torcia elettrica|luce|buio|batterie|campeggio
+Lampada frontale|luce|testa|campeggio|speleologo
+Fiammifero|fuoco|scatola|zolfo|accendere
+Accendino|fuoco|fumatore|scintilla|gas
+Pietra focaia|fuoco|scintilla|preistoria|selce
+Zolfanello|fuoco|fiammifero|antico|zolfo

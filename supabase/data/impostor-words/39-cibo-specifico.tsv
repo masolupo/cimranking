@@ -1,0 +1,302 @@
+Gorgonzola|formaggio|erborinato|lombardia|blu
+Taleggio|formaggio|quadrato|crosta|lombardia
+Asiago|formaggio|veneto|stagionato|altopiano
+Fontina|formaggio|valle d'aosta|fonduta|latte
+Provolone|formaggio|appeso|piccante|forma
+Scamorza|formaggio|affumicata|pera|filante
+Caciocavallo|formaggio|appeso|sud|forma
+Ricotta|formaggio|siero|cannoli|fresca
+Mascarpone|formaggio|tiramisù|crema|lombardia
+Stracchino|formaggio|morbido|focaccia|fresco
+Burrata|formaggio|cuore di panna|puglia|bianco
+Pecorino romano|formaggio|pecora|salato|grattugiato
+Grana Padano|formaggio|scaglie|stagionato|pianura
+Emmental|formaggio|buchi|svizzero|giallo
+Gruviera|formaggio|svizzero|fonduta|stagionato
+Brie|formaggio|francese|muffa bianca|morbido
+Camembert|formaggio|francese|normandia|crosta bianca
+Roquefort|formaggio|francese|muffa blu|pecora
+Feta|formaggio|greco|insalata|pecora
+Halloumi|formaggio|cipro|grigliato|cigolante
+Cheddar|formaggio|inglese|arancione|hamburger
+Gouda|formaggio|olandese|ruota|giallo
+Parmigiano grattugiato|formaggio|pasta|polvere|piatto
+Prosciutto cotto|salume|rosa|panino|affettato
+Prosciutto crudo|salume|stagionato|parma|dolce
+Speck|salume|affumicato|alto adige|affettato
+Mortadella|salume|rosa|pistacchi|bologna
+Salame|salume|stagionato|fette|panino
+Salame piccante|salume|ventricina|diavola|peperoncino
+Coppa|salume|stagionata|maiale|affettato
+Pancetta|salume|bacon|rotolo|carbonara
+Guanciale|salume|maiale|carbonara|amatriciana
+Lardo|salume|grasso|colonnata|bianco
+Bresaola|salume|manzo|rossa|valtellina
+Salsiccia|salume|maiale|griglia|insaccato
+Wurstel|salsiccia|hot dog|germania|bollito
+Cotechino modenese|salume|bollito|lenticchie|natale
+Nduja|salume|spalmabile|calabria|piccante
+Capocollo|salume|affettato|maiale|stagionato
+Soppressata|salume|calabria|sud|piccante
+Finocchiona|salume|toscana|finocchio|salame
+Lonza|salume|maiale|magro|stagionata
+Spaghetti|pasta|lunghi|sugo|italiani
+Penne|pasta|tubetti|rigate|sugo
+Fusilli|pasta|spirale|corta|sugo
+Rigatoni|pasta|rigati|grandi|forno
+Farfalle|pasta|nodo|papillon|corte
+Tagliatelle|pasta|nastri|uova|emilia
+Fettuccine|pasta|nastri|roma|uova
+Pappardelle|pasta|larghe|ragù|toscana
+Linguine|pasta|piatta|pesto|pesce
+Bucatini|pasta|buco|amatriciana|lunghi
+Tortiglioni|pasta|rigati|corti|sugo
+Conchiglie|pasta|ripiene|forno|corte
+Orecchiette|pasta|puglia|cime di rapa|forma
+Gnocchetti sardi|pasta|sardegna|ridotti|malloreddus
+Paccheri|pasta|grandi|napoli|ripieni
+Ditalini|pasta|piccola|minestra|corta
+Stelline|pasta|brodo|bambini|piccole
+Anellini|pasta|brodo|piccoli|anelli
+Cannelloni|pasta|ripieni|forno|besciamella
+Ravioli|pasta|ripieni|burro|ricotta
+Tortelloni|pasta|ripieni|ricotta|spinaci
+Agnolotti piemontesi|pasta|ripieni|arrosto|piemonte
+Lasagne|pasta|strati|forno|ragù
+Spaghetti alla chitarra|pasta|quadrati|abruzzo|ragù
+Pasta all'uovo|fresca|gialla|nonna|sfoglia
+Pasta integrale|dieta|scura|fibre|salute
+Pasta senza glutine|celiaci|riso|mais|dieta
+Riso Carnaroli|chicco|risotto|pregiato|lombardia
+Riso Basmati|profumato|india|lungo|chicco
+Riso nero|venere|scuro|asia|chicco
+Cous cous|semola|granelli|africa|pesce
+Bulgur|grano|spezzato|medio oriente|insalata
+Quinoa|cereale|andes|proteine|sana
+Farro|cereale|antico|zuppa|toscana
+Orzo|cereale|caffè|zuppa|birra
+Avena|cereale|fiocchi|colazione|porridge
+Segale|cereale|pane scuro|nord|campo
+Miglio|cereale|uccelli|piccolo|chicchi
+Polenta bianca|mais|veneto|cremosa|piatto
+Farina di mais|polenta|gialla|macinata|cucina
+Farina 00|bianca|cucina|dolci|pizza
+Farina integrale|scura|fibre|pane|salute
+Farina di castagne|dolce|autunno|castagnaccio|bruna
+Semola|pasta|grano duro|gialla|farina
+Lievito di birra|pane|funghi|impasto|cubetto
+Lievito madre|pane|pasta acida|nonna|fermento
+Bicarbonato|dolci|pulizia|bianco|polvere
+Zucchero a velo|dolci|polvere|bianco|torta
+Zucchero di canna|dolce|scuro|caffè|grezzo
+Miele millefiori|dolce|api|vasetto|fiori
+Miele d'acacia|dolce|chiaro|liquido|api
+Marmellata di fragole|colazione|vasetto|dolce|frutta
+Marmellata d'arance|colazione|amara|vasetto|scorze
+Confettura di albicocche|colazione|vasetto|frutta|dolce
+Crema di nocciole|colazione|dolce|spalmabile|vasetto
+Burro di arachidi|spalmabile|america|colazione|dolce
+Burro|latte|panetto|colazione|giallo
+Margarina|vegetale|panetto|dolci|burro
+Olio extravergine|olive|oliva|condimento|verde
+Olio di semi|cucina|fritto|giallo|girasole
+Olio di cocco|tropicale|solido|cosmetici|dieta
+Aceto di vino|condimento|acido|insalata|bottiglia
+Aceto balsamico|condimento|dolce|modena|scuro
+Sale grosso|pasta|cucina|acqua|cristalli
+Sale marino|mare|saline|cucina|bianco
+Pepe nero|spezia|macinapepe|piccante|grani
+Peperoncino|spezia|piccante|calabria|rosso
+Paprika|spezia|ungherese|rossa|dolce
+Curcuma|spezia|gialla|india|radice
+Zenzero|spezia|radice|piccante|tisana
+Cannella|spezia|dolci|stecca|marrone
+Chiodi di garofano|spezia|profumo|brasati|piccoli
+Noce moscata|spezia|béchamel|grattugiare|profumo
+Zafferano|spezia|rosso|risotto|costoso
+Vaniglia|spezia|baccello|dolci|profumo
+Cumino|spezia|semi|medio oriente|curry
+Coriandolo|erba|semi|asia|profumo
+Origano|erba|pizza|secco|sud
+Basilico|erba|pesto|pomodoro|foglie
+Prezzemolo|erba|tritato|verde|sugo
+Rosmarino|erba|aghi|arrosto|patate
+Salvia|erba|burro|foglie|arrosto
+Timo|erba|piccolo|profumo|arrosti
+Menta|erba|fresca|tè|mojito
+Maggiorana|erba|profumo|ripieni|secca
+Alloro|erba|foglia|arrosto|corona
+Erba cipollina|erba|tubolare|verde|frittate
+Aneto|erba|salmone|profumo|nord
+Finocchietto|erba|selvatico|sicilia|profumo
+Tè nero|infuso|tazza|inglese|bustina
+Tè verde|infuso|giappone|matcha|salutare
+Tè al limone|bibita|freddo|estate|bottiglia
+Tisana|infuso|camomilla|sera|erbe
+Camomilla|tisana|fiori|sera|relax
+Caffè espresso|bar|tazzina|crema|italiano
+Caffè macchiato|latte|tazzina|bar|schiuma
+Cappuccino|latte|schiuma|colazione|cacao
+Caffè americano|lungo|acqua|tazza|usa
+Caffè corretto|grappa|bar|tazzina|forte
+Ginseng|caffè|dolce|bar|erba
+Orzata|sciroppo|mandorle|bevanda|estate
+Sciroppo di menta|verde|acqua|estate|bevanda
+Gazzosa|bibita|bolle|limone|bottiglietta
+Chinotto|bibita|amara|scura|italiana
+Aranciata amara|bibita|aperitivo|arancia|bolle
+Cedrata|bibita|agrumi|bottiglietta|estate
+Birra chiara|bionda|schiuma|boccale|estate
+Birra rossa|ambrata|maltata|boccale|pub
+Birra scura|stout|tostata|boccale|irlanda
+Birra artigianale|luppolo|piccolo birrificio|craft|bottiglia
+Vino rosso|uva|calice|tannini|cena
+Vino bianco|uva|fresco|calice|pesce
+Vino rosato|chiaro|estate|calice|rosé
+Prosecco|bollicine|veneto|aperitivo|calice
+Spumante|bollicine|brindisi|capodanno|tappo
+Champagne|bollicine|francia|lusso|festa
+Chianti|vino|toscana|fiasco|rosso
+Barolo|vino|piemonte|nebbiolo|pregiato
+Brunello|vino|montalcino|toscana|pregiato
+Lambrusco|vino|frizzante|emilia|rosso
+Montepulciano|vino|abruzzo|rosso|uva
+Primitivo|vino|puglia|rosso|corposo
+Nero d'Avola|vino|sicilia|rosso|uva
+Vermentino|vino|bianco|sardegna|liguria
+Frascati|vino|bianco|roma|castelli
+Soave|vino|bianco|veneto|verona
+Pinot grigio|vino|bianco|fresco|nord
+Moscato|vino|dolce|piemonte|frizzante
+Marsala|vino|sicilia|dolce|liquoroso
+Vin santo|vino|dolce|toscana|cantucci
+Grappa|distillato|vinacce|forte|trentino
+Amaro|liquore|digestivo|erbe|dopo cena
+Limoncello|liquore|giallo|limoni|digestivo
+Sambuca|liquore|anice|mosca|bianco
+Nocino|liquore|noci|scuro|natale
+Mirto|liquore|sardegna|bacche|digestivo
+Rum|distillato|caraibi|mojito|canna
+Whisky|distillato|scozia|ghiaccio|botte
+Vodka|distillato|russia|trasparente|ghiaccio
+Gin|distillato|ginepro|tonica|inglese
+Tequila|distillato|messico|sale|limone
+Cognac|distillato|francia|brandy|invecchiato
+Brandy|distillato|uva|digestivo|scuro
+Mojito|cocktail|menta|rum|lime
+Margarita|cocktail|tequila|sale|bicchiere
+Spritz|cocktail|aperol|prosecco|arancia
+Negroni|cocktail|campari|gin|vermouth
+Americano|cocktail|campari|vermouth|soda
+Bellini|cocktail|pesca|prosecco|venezia
+Cosmopolitan|cocktail|vodka|rosa|mirtillo
+Piña Colada|cocktail|cocco|ananas|rum
+Caipirinha|cocktail|brasile|lime|cachaça
+Daiquiri|cocktail|rum|lime|ghiaccio
+Long Island|cocktail|tanti alcolici|iced tea|forte
+Gin Tonic|cocktail|ginepro|tonica|ghiaccio
+Cuba Libre|cocktail|rum|cola|lime
+Bloody Mary|cocktail|vodka|pomodoro|sedano
+Mimosa|cocktail|champagne|arancia|brunch
+Sangria|bevanda|vino|frutta|spagna
+Aperol|aperitivo|arancione|spritz|amaro
+Campari|aperitivo|rosso|amaro|milano
+Crodino|aperitivo|analcolico|arancione|bar
+Cola|bibita|nera|bolle|zucchero
+Succo d'arancia|colazione|spremuta|vitamine|bicchiere
+Succo di mela|bibita|bambini|dolce|bicchiere
+Spremuta|arancia|fresca|vitamine|bicchiere
+Frullato di frutta|frutta|frullatore|fresco|cannuccia
+Smoothie|frutta|denso|salute|frullato
+Latte|mucca|bianco|colazione|bicchiere
+Latte di soia|vegetale|soia|dieta|vegano
+Latte di mandorla|vegetale|dolce|dieta|mandorle
+Latte intero|mucca|brick|grasso|colazione
+Yogurt greco|denso|colazione|bianco|dieta
+Yogurt alla frutta|vasetto|colazione|dolce|fragola
+Panna montata|dolci|soffice|bianca|frusta
+Panna da cucina|cucina|liquida|sugo|carbonara
+Besciamella|salsa|lasagne|latte|bianca
+Pesto|salsa|basilico|genova|pasta
+Ragù|salsa|carne|pomodoro|lungo
+Sugo|salsa|pomodoro|pasta|domenica
+Maionese|salsa|uova|panini|bianca
+Ketchup|salsa|pomodoro|patatine|rosso
+Senape|salsa|gialla|hot dog|piccante
+Salsa barbecue|salsa|affumicata|costine|america
+Salsa di soia|salsa|scura|sushi|asia
+Salsa tartara|salsa|capperi|pesce|maionese
+Tahina|salsa|sesamo|hummus|medio oriente
+Hummus|crema|ceci|medio oriente|pita
+Guacamole|crema|avocado|nachos|messico
+Tzatziki|salsa|yogurt|cetriolo|grecia
+Pita|pane|piatto|medio oriente|kebab
+Tortilla|pane|mais|messico|tacos
+Naan|pane|india|curry|forno
+Baguette|pane|francia|lungo|croccante
+Ciabatta|pane|italiana|bassa|panino
+Michetta|pane|milano|vuota|panino
+Rosetta|pane|roma|vuota|panino
+Pane carasau|pane|sardegna|sottile|croccante
+Pane integrale|pane|scuro|fibre|salute
+Pane in cassetta|pane|toast|morbido|quadrato
+Pane di segale|pane|scuro|nord|speck
+Pane nero|pane|scuro|rustico|montagna
+Panino al latte|pane|dolce|morbido|merenda
+Cornetto|colazione|bar|cappuccino|sfoglia
+Brioche|colazione|dolce|siciliana|gelato
+Krapfen|dolce|fritto|crema|carnevale
+Bombolone|dolce|fritto|zucchero|crema
+Ciambella|dolce|buco|colazione|zucchero
+Muffin|dolce|tazza|america|cioccolato
+Plumcake|dolce|merenda|colazione|panetto
+Crostata|dolce|marmellata|frolla|forno
+Torta della nonna|dolce|crema|pinoli|frolla
+Torta Sacher|dolce|cioccolato|vienna|marmellata
+Torta caprese|dolce|cioccolato|mandorle|capri
+Millefoglie|dolce|sfoglia|crema|strati
+Profiterole|dolce|bignè|cioccolato|crema
+Bignè|dolce|sfoglia|crema|piccolo
+Éclair|dolce|francese|crema|glassa
+Cheesecake|dolce|americana|formaggio|biscotto
+Tiramisù|dolce|caffè|mascarpone|savoiardi
+Panna cotta|dolce|latte|piemonte|cucchiaio
+Crème brûlée|dolce|francese|caramello|crosta
+Budino|dolce|stampo|cioccolato|cucchiaio
+Zabaione|dolce|uova|marsala|crema
+Gelato|dolce|coppetta|freddo|estate
+Sorbetto|dolce|frutta|freddo|senza latte
+Granita|dolce|ghiaccio|sicilia|limone
+Cono gelato|dolce|cialda|estate|palline
+Ghiacciolo|dolce|ghiaccio|stecco|estate
+Cassata gelato|dolce|siciliana|frutta|fetta
+Affogato|dolce|gelato|caffè|bicchiere
+Waffle|dolce|belgio|griglia|colazione
+Pancake|dolce|sciroppo|colazione|america
+Crepe|dolce|sottile|nutella|francese
+Cioccolato fondente|dolce|amaro|cacao|tavoletta
+Cioccolato al latte|dolce|tavoletta|bambini|cacao
+Cioccolato bianco|dolce|tavoletta|burro di cacao|dolce
+Cioccolatino|dolce|ripieno|cartina|regalo
+Praline|cioccolatini|ripieni|belgio|regalo
+Caramella|dolce|zucchero|carta|bambini
+Gommosa|dolce|gelatina|colorata|bambini
+Lecca lecca|dolce|stecco|bambini|zucchero
+Zucchero filato|dolce|fiera|rosa|nuvola
+Popcorn|cinema|mais|burro|sacchetto
+Patatine in sacchetto|snack|sale|aperitivo|croccanti
+Noccioline|snack|aperitivo|bar|sale
+Pistacchi|snack|guscio|verdi|sicilia
+Mandorle|frutta secca|dolci|guscio|puglia
+Noci|frutta secca|natale|guscio|cervello
+Nocciole|frutta secca|piemonte|cioccolato|guscio
+Arachidi|frutta secca|america|burro|guscio
+Anacardi|frutta secca|curvi|india|snack
+Pinoli|frutta secca|pesto|pigne|piccoli
+Castagne|frutta|autunno|caldarroste|riccio
+Caldarroste|castagne|autunno|strada|fumo
+Datteri|frutta|deserto|dolci|palma
+Fichi secchi|frutta|natale|dolci|secchi
+Uvetta|frutta secca|panettone|dolci|piccola
+Prugne secche|frutta|intestino|scure|dolci
+Albicocche secche|frutta|arancioni|dolci|secche

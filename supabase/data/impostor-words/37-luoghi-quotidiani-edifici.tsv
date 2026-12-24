@@ -1,0 +1,225 @@
+Casa|abitare|famiglia|tetto|porta
+Appartamento|condominio|piano|affitto|vicini
+Villa|giardino|grande|ricchi|piscina
+Baita|montagna|legno|rifugio|camino
+Capanna|legno|bosco|piccola|rifugio
+Igloo|ghiaccio|eschimesi|cupola|freddo
+Tenda|campeggio|cerniera|notte|telo
+Roulotte|campeggio|vacanza|ruote|piccola casa
+Casa sull'albero|bambini|rami|segreto|scala
+Soffitta|vecchie cose|tetto|polvere|scale
+Cantina|vino|buio|sotto|scale
+Garage|auto|attrezzi|basculante|casa
+Scantinato|sotto|cantina|buio|casa
+Ripostiglio|scope|sgabuzzino|casa|disordine
+Corridoio|porte|lungo|casa|passaggio
+Ingresso|porta|casa|scarpe|appendiabiti
+Salotto|divano|tv|ospiti|casa
+Soggiorno|divano|tv|famiglia|casa
+Cucina|fornelli|frigo|pentole|pranzo
+Sala da pranzo|tavolo|ospiti|sedie|cena
+Camera da letto|letto|armadio|comodino|riposo
+Cameretta|bambini|giochi|letto|casa
+Bagno|doccia|lavandino|specchio|water
+Terrazza|vista|piante|sole|casa
+Balcone|ringhiera|fiori|panni|casa
+Giardino|prato|fiori|alberi|casa
+Veranda|porticato|sedie|casa|estate
+Cortile|condominio|bambini|giochi|palazzo
+Portineria|portiere|condominio|posta|ingresso
+Ascensore|piani|pulsanti|specchio|condominio
+Scala|gradini|piani|ringhiera|casa
+Cantiere|operai|gru|caschi|edilizia
+Gru da cantiere|alta|edilizia|cavi|sollevare
+Fabbrica|operai|macchine|produzione|ciminiere
+Officina|meccanico|auto|attrezzi|olio
+Falegnameria|legno|sega|mobili|truciolo
+Panificio|pane|forno|mattina|profumo
+Pasticceria|dolci|vetrina|torte|cornetti
+Macelleria|carne|bancone|coltelli|banco
+Pescheria|pesce|ghiaccio|banco|mercato
+Fruttivendolo|frutta|verdura|cassette|bancarella
+Salumeria|affettati|prosciutto|bancone|panini
+Gastronomia|piatti pronti|bancone|pranzo|vaschette
+Enoteca|vino|bottiglie|scaffali|degustazione
+Gelateria|gelato|coni|gusti|estate
+Bar|caffè|bancone|cornetto|mattina
+Pub|birra|serata|musica|inglese
+Osteria|vino|piatti semplici|tavolate|tradizione
+Trattoria|cucina casalinga|famiglia|piatti|pranzo
+Pizzeria|forno|pizze|tavoli|serata
+Ristorante|menù|camerieri|tavoli|cena
+Tavola calda|piatti pronti|self service|pranzo|veloce
+Paninoteca|panini|ragazzi|pranzo|veloce
+Kebab|giro|carne|pita|serata
+Sushi bar|giappone|nastro|crudo|bacchette
+Pasticceria siciliana|cannoli|vetrina|dolci|sud
+Cioccolateria|cioccolato|praline|vetrina|dolci
+Erboristeria|erbe|tisane|profumo|natura
+Profumeria|profumi|boccette|commessa|specchi
+Parrucchiere|forbici|specchio|asciugacapelli|taglio
+Barbiere|rasoio|barba|poltrona|schiuma
+Estetista|unghie|trattamenti|lettino|bellezza
+Centro benessere|spa|massaggi|relax|sauna
+Palestra|pesi|tapis roulant|sudore|spogliatoi
+Piscina comunale|vasche|nuotatori|cuffia|cloro
+Campo sportivo|erba|pubblico|squadra|domenica
+Palazzetto dello sport|basket|pallavolo|gradinate|parquet
+Stadio|tifosi|campo|gradinate|partita
+Ippodromo|cavalli|scommesse|corsa|pista
+Autodromo|piste|motori|curve|gare
+Velodromo|ciclismo|pista|curve|bici
+Maneggio|cavalli|sella|scuderia|equitazione
+Pista di pattinaggio|ghiaccio|pattini|musica|inverno
+Pista da sci|neve|discesa|impianti|inverno
+Rifugio alpino|montagna|escursionisti|polenta|notte
+Baita di montagna|legno|camino|neve|vacanza
+Lido|spiaggia|ombrelloni|stabilimento|estate
+Stabilimento balneare|sdraio|bar|cabine|estate
+Molo|mare|barche|passerella|porto
+Porto|navi|banchina|marinai|mare
+Faro|luce|costa|navi|torre
+Darsena|barche|porto|ormeggio|canale
+Marina|barche|yacht|porto|lusso
+Cantiere navale|navi|scafi|operai|mare
+Stazione ferroviaria|binari|treni|biglietti|banchina
+Binario|treno|ferro|stazione|numero
+Banchina|stazione|attesa|treno|linea gialla
+Biglietteria|biglietti|sportello|stazione|fila
+Sottopassaggio|stazione|sotto|binari|scale
+Capolinea|ultimo|autobus|fine|fermata
+Fermata dell'autobus|pensilina|attesa|bus|orari
+Aeroporto|aerei|gate|valigie|partenze
+Gate|aeroporto|imbarco|numero|volo
+Hangar|aerei|grande|capannone|ricovero
+Torre di controllo|aeroporto|radar|piste|vetri
+Pista di atterraggio|aerei|asfalto|aeroporto|luci
+Stazione di servizio|benzina|pompe|auto|autostrada
+Autostrada|pedaggio|corsie|velocità|auto
+Casello|autostrada|pedaggio|biglietto|barriera
+Area di sosta|autostrada|panini|riposo|bagni
+Rotonda|strade|giro|auto|precedenza
+Incrocio|semaforo|strade|auto|precedenza
+Semaforo|rosso|verde|giallo|incrocio
+Passaggio a livello|treno|sbarre|auto|attesa
+Galleria|buio|auto|montagna|luci
+Ponte|fiume|attraversare|arco|auto
+Viadotto|autostrada|alto|valle|ponte
+Sentiero|bosco|passi|escursione|terra
+Mulattiera|montagna|sentiero|asini|antica
+Tratturo|pastori|greggi|campagna|sud
+Pozzo|acqua|profondo|secchio|corda
+Fontana|acqua|piazza|zampilli|monete
+Fontanella|acqua|bere|parco|piccola
+Panchina|parco|sedersi|piazza|legno
+Piazza|centro|fontana|gente|palazzi
+Piazzetta|piccola|bar|centro|paese
+Vicolo|stretto|città|antico|buio
+Portico|colonne|passeggio|riparo|bologna
+Galleria commerciale|negozi|vetrine|passeggio|milano
+Mercato coperto|bancarelle|cibo|tettoia|centro
+Edicola di quartiere|giornali|chiosco|mattina|riviste
+Chiosco|piccolo|panini|spiaggia|bevande
+Tabacchi|sigarette|francobolli|lotto|bancone
+Farmacia|medicine|croce verde|camice|banco
+Ambulatorio|medico|visita|sala d'attesa|lettino
+Ospedale|medici|reparti|ambulanza|letti
+Pronto soccorso|urgenza|codici|ambulanza|attesa
+Sala d'attesa|sedie|riviste|visita|numero
+Sala operatoria|chirurgo|bisturi|luci|ospedale
+Obitorio|morti|ospedale|freddo|camici
+Casa di riposo|anziani|assistenza|nonni|tranquillità
+Asilo nido|bambini|culle|educatrici|piccolissimi
+Scuola materna|bambini|giochi|merenda|maestre
+Scuola elementare|grembiule|maestra|quaderni|bambini
+Scuola media|ragazzi|prof|verifiche|zaino
+Liceo|studenti|latino|esame|superiori
+Aula magna|conferenze|grande|università|cattedra
+Aula|banchi|lavagna|studenti|lezione
+Corridoio scolastico|armadietti|ricreazione|bidelli|scuola
+Palestra scolastica|ginnastica|corda|palloni|scuola
+Mensa scolastica|vassoio|pranzo|bambini|scuola
+Cortile della scuola|ricreazione|pallone|bambini|scuola
+Biblioteca comunale|libri|silenzio|prestiti|tessera
+Ludoteca|giochi|bambini|educatori|pomeriggio
+Oratorio|campetto|parrocchia|ragazzi|domenica
+Canonica|prete|parrocchia|casa|chiesa
+Sacrestia|chiesa|paramenti|prete|armadi
+Cimitero monumentale|tombe|statue|silenzio|viali
+Mausoleo|tomba|grande|antico|imperatore
+Obelisco|egitto|punta|piazza|pietra
+Arco di trionfo|vittoria|monumento|parigi|roma
+Colonna trionfale|roma|bassorilievi|monumento|alta
+Teatro dell'opera|palchi|lirica|velluto|sipario
+Cinema all'aperto|estate|telo|sedie|serata
+Cinema multisala|film|sale|popcorn|biglietti
+Drive-in|auto|schermo|film|parcheggio
+Teatro di posa|cinema|set|riprese|luci
+Studio televisivo|telecamere|conduttore|luci|pubblico
+Studio di registrazione|musica|microfoni|cuffie|vetro
+Sala prove|band|strumenti|musica|garage
+Sala giochi|flipper|gettoni|ragazzi|luci
+Bowling|birilli|piste|palla|scarpe
+Luna park|giostre|zucchero filato|luci|bambini
+Ruota panoramica|alta|vista|cabine|luna park
+Montagne russe|brivido|vagoncini|giostra|urla
+Casa degli specchi|luna park|labirinto|riflessi|giostra
+Tiro a segno|luna park|premio|fucile|bersaglio
+Parco divertimenti|attrazioni|code|famiglie|giostre
+Zoo|animali|gabbie|visitatori|bambini
+Acquario|pesci|vasche|visita|squali
+Planetario|stelle|cupola|spiegazione|buio
+Osservatorio astronomico|telescopio|cupola|stelle|notte
+Orto botanico|piante|serre|passeggiata|studio
+Serra|piante|vetro|caldo|coltivare
+Vivaio|piante|alberi|giardinaggio|vasi
+Fattoria|animali|campagna|stalla|trattore
+Stalla|mucche|fieno|fattoria|latte
+Porcile|maiali|fango|fattoria|puzza
+Pollaio|galline|uova|fattoria|gallo
+Fienile|fieno|fattoria|paglia|alto
+Granaio|grano|raccolto|fattoria|deposito
+Mulino|farina|macina|acqua|vento
+Frantoio|olio|olive|macina|autunno
+Cantina vinicola|botti|vino|vendemmia|degustazione
+Vigneto|uva|filari|vendemmia|collina
+Uliveto|olive|ulivi|olio|campagna
+Frutteto|alberi|frutta|raccolta|primavera
+Oliveta|olivi|olio|campagna|raccolta
+Risaia|riso|acqua|pianura|mondine
+Campo di grano|spighe|giallo|estate|vento
+Campo di girasoli|giallo|estate|sole|campagna
+Campo di lavanda|viola|profumo|provenza|estate
+Prato fiorito|fiori|primavera|api|verde
+Radura|bosco|sole|spazio|erba
+Sottobosco|funghi|felci|foglie|ombra
+Caverna|roccia|buio|stalattiti|grotta
+Grotta|roccia|buio|stalattiti|esplorare
+Miniera|carbone|minatori|gallerie|buio
+Cava|pietre|marmo|scavo|montagna
+Cascata|acqua|salto|rumore|roccia
+Torrente|acqua|sassi|montagna|rapide
+Ruscello|acqua|piccolo|prato|sassi
+Stagno|rane|acqua ferma|ninfee|papere
+Palude|fango|canne|zanzare|nebbia
+Laguna|acque basse|venezia|barene|mare
+Delta|fiume|foce|rami|mare
+Estuario|fiume|mare|foce|acque
+Insenatura|baia|mare|riparo|costa
+Scogliera|rocce|mare|onde|alta
+Barriera corallina|mare|pesci|colori|tropici
+Atollo|isola|corallo|laguna|oceano
+Isola deserta|naufrago|palma|sabbia|mare
+Oasi|deserto|palme|acqua|cammelli
+Duna|deserto|sabbia|vento|cammelli
+Ghiacciaio|ghiaccio|montagna|crepacci|bianco
+Vulcano|lava|cratere|eruzione|fumo
+Geyser|acqua calda|zampillo|islanda|vapore
+Terme|acqua calda|relax|vapore|benessere
+Cratere|vulcano|buco|lava|roccia
+Canyon|gola|roccia|fiume|colorado
+Altopiano|piatto|alto|montagna|erba
+Pianura|piatta|campi|nebbia|padana
+Collina verde|dolce|vigne|panorama|campagna
+Valico|passo|montagna|strada|neve
+Cima|vetta|montagna|alpinista|bandiera

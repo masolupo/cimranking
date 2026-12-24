@@ -1,0 +1,261 @@
+Medico|camice|ospedale|visita
+Infermiere|ospedale|siringa|turni
+Chirurgo|bisturi|sala operatoria|mascherina
+Dentista|denti|trapano|poltrona
+Pediatra|bambini|visita|vaccini
+Veterinario professione|animali|clinica|cura
+Farmacista|farmaci|banco|ricette
+Psicologo|terapia|divano|parlare
+Fisioterapista professione|massaggi|muscoli|riabilitazione
+Ostetrica|parto|nascita|mamma
+Oculista|occhi|vista|visita
+Cardiologo|cuore|ecg|visita
+Ortopedico|ossa|gesso|frattura
+Dermatologo|pelle|nei|visita
+Radiologo|raggi x|lastre|immagini
+Paramedico|ambulanza|emergenza|soccorso
+Insegnante|scuola|lavagna|alunni
+Professore|università|lezione|cattedra
+Maestra|elementari|bambini|aula
+Preside|scuola|ufficio|direzione
+Bidello|scuola|campanella|pulizie
+Educatore|bambini|asilo|crescita
+Bibliotecario|libri|silenzio|prestito
+Ricercatore|laboratorio|studio|scoperte
+Scienziato|laboratorio|esperimenti|camice
+Biologo|vita|laboratorio|microscopio
+Chimico|provette|laboratorio|formule
+Fisico|particelle|laboratorio|leggi
+Matematico|numeri|teoremi|lavagna
+Astronomo|stelle|telescopio|notte
+Geologo|rocce|terra|terremoti
+Archeologo|scavi|reperti|passato
+Storico|passato|libri|archivi
+Filosofo professione|pensiero|domande|libri
+Avvocato|processo|toga|difesa
+Giudice|sentenza|martelletto|tribunale
+Notaio|atti|firma|rogito
+Procuratore|accusa|tribunale|indagini
+Magistrato|giustizia|tribunale|toga
+Poliziotto|divisa|manette|pattuglia
+Carabiniere|divisa|caserma|arma
+Vigile|multe|traffico|fischietto
+Guardia di finanza|tasse|controlli|divisa
+Detective professione|indagini|lente|indizi
+Investigatore|indagini|pedinare|prove
+Pompiere|sirena|idrante|fuoco
+Soldato|esercito|divisa|arma
+Generale|esercito|stellette|comando
+Marinaio|nave|mare|ancora
+Capitano|nave|comando|ponte
+Pilota di aerei|cabina|volo|aeroporto
+Hostess|aereo|cabina|annunci
+Steward|aereo|cabina|passeggeri
+Controllore di volo|torre|aerei|radar
+Autista|guida|bus|patente
+Tassista|taxi|corsa|tassametro
+Camionista|camion|strada|lunghe distanze
+Corriere|pacchi|furgone|consegna
+Postino|lettere|bicicletta|cassetta
+Fattorino|consegne|moto|cibo
+Rider|consegne|bici|zaino
+Macchinista|treno|locomotiva|binari
+Controllore|treno|biglietto|multe
+Ferroviere|treno|binari|stazione
+Meccanico|officina|motore|chiave
+Gommista|pneumatici|auto|cambio
+Carrozziere|auto|ammaccature|vernice
+Elettricista|fili|corrente|cacciavite
+Idraulico|tubi|perdita|rubinetti
+Muratore|mattoni|cemento|cantiere
+Carpentiere|legno|tetto|martello
+Falegname|legno|sega|mobili
+Imbianchino|pittura|pennello|pareti
+Piastrellista|piastrelle|bagno|colla
+Fabbro|ferro|fucina|cancelli
+Vetraio|vetri|finestre|taglio
+Tappezziere|divani|stoffa|restauro
+Giardiniere professione|piante|potatura|prato
+Agricoltore|campi|trattore|raccolto
+Allevatore|animali|stalla|fattoria
+Pescatore|rete|barca|mare
+Cacciatore|bosco|fucile|selvaggina
+Boscaiolo|ascia|alberi|legna
+Minatore|miniera|casco|sotterraneo
+Operaio|fabbrica|turno|catena
+Ingegnere|progetti|calcoli|cantieri
+Architetto|progetti|disegni|case
+Geometra|rilievi|catasto|edilizia
+Designer|progetta|creativo|oggetti
+Grafico|loghi|computer|immagini
+Fotografo|macchina fotografica|scatti|luce
+Cameraman|telecamera|riprese|set
+Giornalista|articoli|notizie|intervista
+Reporter|inviato|notizie|microfono
+Scrittore|libri|romanzi|penna
+Poeta|versi|rime|ispirazione
+Editore|libri|stampa|case editrici
+Traduttore|lingue|testi|dizionari
+Interprete|lingue|simultanea|conferenze
+Speaker|radio|voce|microfono
+Presentatore|tv|conduce|studio
+Attrice|cinema|set|ruolo
+Cantante professione|voce|palco|concerti
+Musicista|strumenti|concerti|prove
+Ballerino|danza|palco|coreografia
+Pittore|tela|pennelli|colori
+Scultore|scalpello|marmo|statue
+Tatuatore|aghi|inchiostro|pelle
+Ceramista|argilla|forno|vasi
+Orafo|oro|gioielli|bottega
+Orologiaio|orologi|ingranaggi|lente
+Calzolaio|scarpe|suole|riparare
+Sarto|abiti|taglio|misure
+Stilista professione|moda|disegni|collezione
+Parrucchiere professione|capelli|forbici|salone
+Estetista professione|bellezza|unghie|trattamenti
+Cuoco|cucina|pentole|menu
+Chef|cucina|stelle|cappello alto
+Pizzaiolo|forno|impasto|pala
+Pasticcere|dolci|crema|forno
+Panettiere|pane|forno|mattina
+Barista|caffè|bancone|cappuccino
+Cameriere|tavoli|vassoio|ordine
+Sommelier|vino|degustazione|cantina
+Macellaio|carne|coltelli|banco
+Pescivendolo|pesce|ghiaccio|banco
+Cassiere|cassa|scontrino|supermercato
+Commesso|negozio|clienti|scaffali
+Magazziniere|magazzino|scatoloni|muletto
+Facchino|bagagli|stazione|carrello
+Portiere d'albergo|hotel|chiavi|reception
+Receptionist|hotel|prenotazioni|banco
+Concierge|hotel|consigli|lusso
+Guida turistica|gruppi|visite|ombrello
+Animatore|villaggio|giochi|turisti
+Bagnino professione|spiaggia|salvataggio|fischietto
+Istruttore|insegna|palestra|sport
+Allenatore professione|squadra|campo|tattica
+Arbitro professione|partita|fischietto|regole
+Calciatore|campo|gol|squadra
+Atleta|gare|allenamento|medaglie
+Ballerina|danza|punte|palco
+Trapezista professione|circo|aria|rete
+Clown professione|naso rosso|circo|risate
+Mago professione|trucchi|cappello|spettacolo
+Imprenditore|azienda|rischio|idee
+Manager|azienda|riunioni|obiettivi
+Dirigente|ufficio|comando|azienda
+Segretaria|ufficio|telefono|agenda
+Impiegato|ufficio|scrivania|computer
+Contabile|conti|numeri|bilancio
+Commercialista|tasse|conti|dichiarazione
+Banchiere|banca|soldi|prestiti
+Broker|borsa|azioni|compra vendi
+Assicuratore|polizza|contratti|rischi
+Agente immobiliare|case|vendita|affitti
+Venditore|vende|clienti|negozio
+Rappresentante|campionari|clienti|viaggi
+Pubblicitario|spot|campagne|idee
+Programmatore professione|codice|computer|software
+Informatico|computer|reti|assistenza
+Hacker professione|sicurezza|sistemi|codici
+Youtuber|video|canale|iscritti
+Influencer professione|social|sponsor|follower
+Streamer|diretta|gioco|chat
+Gamer|videogiochi|console|ore
+Politico|elezioni|parlamento|voti
+Sindaco|comune|fascia tricolore|città
+Ministro|governo|ministero|decisioni
+Presidente|stato|palazzo|elezioni
+Ambasciatore|estero|diplomazia|ambasciata
+Diplomatico|trattati|estero|negoziati
+Deputato|parlamento|leggi|voto
+Senatore|senato|leggi|voto
+Prete|chiesa|messa|abito
+Suora|convento|velo|preghiera
+Monaco|monastero|silenzio|preghiera
+Vescovo|diocesi|mitra|chiesa
+Papa|vaticano|bianco|cattolici
+Sacrestano|chiesa|campana|sagrestia
+Becchino|cimitero|bara|tombe
+Spazzacamino|camino|fuliggine|scala
+Netturbino|rifiuti|strada|camion
+Spazzino|strada|scopa|pulizia
+Giardiniere comunale|parchi|piante|pubblico
+Portiere condominio|palazzo|chiavi|posta
+Colf|casa|pulizie|stiro
+Babysitter|bambini|sera|giochi
+Badante|anziani|assistenza|casa
+Tata|bambini|casa|educare
+Autista di bus|passeggeri|linee|fermate
+Gondoliere|venezia|remo|canale
+Cavallerizzo|cavalli|sella|maneggio
+Domatore professione|leoni|circo|frusta
+Pastore professione|gregge|montagna|bastone
+Casaro|formaggio|latte|caseificio
+Vignaiolo|vino|vigna|vendemmia
+Birraio|birra|luppolo|fermentazione
+Distillatore|grappa|alambicco|alcol
+Cantiniere|vino|botti|cantina
+Panettiere notturno|notte|forno|alba
+Lattaio|latte|consegna|mattina
+Arrotino|coltelli|fischio|ruota
+Ombrellaio|ombrelli|riparazioni|pioggia
+Stagnino|pentole|stagno|riparazioni
+Spazzacamino mestiere|tetto|fuliggine|cilindro
+Maniscalco|cavalli|ferri|zoccoli
+Cestaio|cesti|vimini|intreccio
+Cartaio|carta|stampa|mulino
+Tipografo|stampa|caratteri|inchiostro
+Rilegatore|libri|copertine|colla
+Antiquario|oggetti antichi|negozio|polvere
+Restauratore|opere|antiche|pennelli
+Perito|esperto|valutazione|stima
+Notaio studio|atti|firme|casa
+Astronauta professione|spazio|tuta|nasa
+Palombaro|mare|tuta|profondità
+Sommozzatore|immersione|bombole|mare
+Speleologo|grotte|torcia|corda
+Alpinista professione|montagna|corda|picozza
+Guida alpina|montagna|cordata|turisti
+Maestro di sci|neve|lezioni|piste
+Soccorritore|emergenze|aiuto|squadra
+Protezione civile|emergenze|volontari|giubbotto
+Volontario|aiuto|gratis|associazione
+Missionario|africa|fede|aiuto
+Medico di base|ambulatorio|ricette|mutua
+Anestesista|sala operatoria|sonno|dolore
+Ginecologo|donne|visita|ecografia
+Urologo|visita|specialista|reni
+Neurologo|cervello|nervi|specialista
+Psichiatra|mente|farmaci|visita
+Cuoco di bordo|nave|cucina|mare
+Barman|cocktail|shaker|bancone
+Croupier|casinò|carte|tavolo verde
+Buttafuori|discoteca|ingresso|muscoli
+Portiere di notte|hotel|silenzio|reception
+Guardiano|custodia|notte|chiavi
+Custode|chiavi|edificio|sorveglianza
+Vigilante|sorveglianza|divisa|notte
+Spia|segreti|007|infiltrato
+Agente segreto|007|missioni|spia
+Pirata professione|nave|tesori|bandiera
+Cavaliere professione|armatura|spada|castello
+Gladiatore|arena|spada|roma
+Samurai|katana|giappone|onore
+Ninja|nero|silenzio|giapponese
+Cowboy professione|cavallo|mandrie|west
+Sceriffo|stella|west|legge
+Minatore d'oro|pepite|fiume|west
+Boscaiolo canadese|camicia a quadri|ascia|canada
+Pastore sardo|pecore|formaggio|sardegna
+Gaucho|argentina|cavallo|pampa
+Torero|toro|arena|spagna
+Matador|toro|spada|arena
+Toreador|spagna|toro|cappa
+Sherpa|himalaya|portatore|montagna
+Beduino|deserto|tenda|cammello
+Eschimese|ghiaccio|igloo|nord
+Lappone|renne|nord|slitta
+Vichingo|nave|barbaro|nord

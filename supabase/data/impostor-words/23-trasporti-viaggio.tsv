@@ -1,0 +1,255 @@
+Automobile|quattro ruote|motore|volante
+Utilitaria|piccola|economica|città
+Berlina|auto|comoda|famiglia
+Station wagon|bagagliaio|famiglia|lunga
+Suv|grande|alta|fuoristrada
+Fuoristrada|sterrato|montagna|4x4
+Cabriolet|tetto|aperto|estate
+Spider|auto|aperta|sportiva
+Coupé|sportiva|due porte|elegante
+Monovolume|famiglia|sette posti|spaziosa
+Furgone|carico|traslochi|grande
+Camion|carico|autostrada|rimorchio
+Autobus|linea|fermata|passeggeri
+Pullman|gita|turisti|viaggio
+Tram|binari|città|campanello
+Metropolitana|sottoterra|treni|città
+Treno|binari|stazione|vagoni
+Frecciarossa|alta velocità|rosso|treno
+Locomotiva|treno|motore|vagoni
+Vagone|treno|carico|carrozza
+Binario|treno|rotaie|stazione
+Stazione|treni|biglietti|binari
+Biglietto del treno|viaggio|timbro|controllore
+Abbonamento|mensile|pendolari|treno
+Pendolare|treno|ogni giorno|lavoro
+Aereo|ali|volare|aeroporto
+Jet|aereo|velocissimo|reazione
+Elicottero|pale|volare|atterra
+Aliante|volo|senza motore|vento
+Mongolfiera trasporto|pallone|fuoco|cesto
+Dirigibile|zeppelin|aria|enorme
+Razzo|spazio|lancio|fiamme
+Navetta|spazio|shuttle|orbita
+Nave|mare|porto|ponte
+Traghetto|isole|auto|mare
+Crociera|nave|vacanza|cabina
+Transatlantico|nave|enorme|crociera
+Barca a vela|vento|vele|mare
+Yacht|lusso|barca|ricchi
+Gommone|gomma|mare|motore
+Canotto|gomma|remi|fiume
+Zattera|legno|galleggia|fiume
+Sottomarino|mare|periscopio|profondità
+Motoscafo|veloce|mare|schiuma
+Vaporetto|venezia|canali|trasporto
+Gondola|venezia|gondoliere|remo
+Pedalò|mare|pedali|spiaggia
+Bicicletta da corsa|veloce|strada|sottile
+Tandem|due posti|due pedali|bici
+Triciclo|tre ruote|bambini|pedali
+Monociclo|una ruota|circo|equilibrio
+Motocicletta|casco|due ruote|motore
+Scooter|città|vespa|casco
+Vespa|italiana|scooter|piaggio
+Lambretta|scooter|italiana|anni sessanta
+Quad|quattro ruote|fuoristrada|moto
+Risciò|asia|pedalare|trasporto
+Tuk tuk|thailandia|tre ruote|taxi
+Carrozza a cavalli|romantica|passeggiata|cocchiere
+Calesse|cavallo|due ruote|vecchio
+Diligenza|west|cavalli|banditi
+Slitta con cani|neve|nord|husky
+Ambulanza veicolo|sirena|bianca|emergenza
+Camion dei pompieri|rosso|sirena|scala
+Volante|polizia|sirena|auto
+Betoniera|cemento|gira|cantiere
+Gru|cantiere|alta|sollevare
+Ruspa|scava|cantiere|pala
+Escavatore|scava|cantiere|braccio
+Trattore agricolo|campi|ruote grandi|agricoltore
+Carro armato|guerra|cingoli|cannone
+Spazzaneve|inverno|strada|neve
+Spazzatrice|strada|pulizia|spazzole
+Camion della spazzatura|rifiuti|mattina|compattatore
+Rimorchio|traino|auto|carico
+Roulotte vacanza|campeggio|traino|piccola casa
+Volante dell'auto|guida|cerchio|mani
+Pedale|piede|acceleratore|freno
+Freno|fermare|pedale|auto
+Acceleratore|velocità|pedale|auto
+Frizione|cambio|pedale|marce
+Cambio|marce|leva|auto
+Retromarcia|indietro|parcheggio|auto
+Parcheggio|sosta|auto|posto
+Garage auto|box|parcheggio|chiuso
+Benzina|carburante|pompa|auto
+Gasolio|diesel|carburante|camion
+Distributore|benzina|pompa|rifornimento
+Pieno|serbatoio|benzina|stazione
+Serbatoio|benzina|auto|tappo
+Motore|cilindri|auto|olio
+Olio motore|lubrificante|auto|meccanico
+Candela auto|motore|scintilla|accensione
+Batteria auto|avviamento|morsetti|auto
+Cinghia|motore|rottura|auto
+Freni|auto|dischi|pastiglie
+Ammortizzatori|auto|buche|sospensioni
+Pneumatico|ruota|gomma|aria
+Cerchione|ruota|metallo|auto
+Ruota di scorta|bagagliaio|forato|auto
+Cric|sollevare|auto|ruota
+Triangolo di emergenza|auto|sicurezza|rosso
+Tergicristallo|pioggia|vetro|auto
+Parabrezza|vetro|auto|davanti
+Specchietto|auto|retrovisore|guida
+Clacson|suono|auto|beep
+Frecce|auto|sinistra|lampeggiano
+Fari|auto|luce|notte
+Cintura di sicurezza|auto|allacciare|sicurezza
+Airbag|auto|incidente|sicurezza
+Seggiolino|bambini|auto|sicurezza
+Autoradio|musica|auto|stazione
+Navigatore satellitare|auto|voce|strada
+Targa|auto|numero|lettere
+Patente|guida|documento|esame
+Libretto|auto|documenti|bollo
+Bollo|auto|tassa|pagare
+Assicurazione auto|polizza|incidenti|premio
+Revisione|auto|controllo|biennale
+Multa|vigile|pagare|infrazione
+Autovelox|velocità|strada|foto
+Tutor|autostrada|velocità|controllo
+Semaforo|rosso|verde|incrocio
+Rotatoria|incrocio|cerchio|strada
+Incrocio|strade|semaforo|precedenza
+Strisce pedonali|attraversare|bianche|strada
+Marciapiede|pedoni|strada|bordo
+Cartello stradale|segnale|strada|simbolo
+Stop|fermarsi|ottagono|rosso
+Precedenza|dare|triangolo|incrocio
+Senso unico|direzione|strada|freccia
+Autostrada|pedaggio|veloce|corsie
+Casello|autostrada|pagare|sbarra
+Telepass|autostrada|automatico|pagamento
+Tangenziale|città|circonvallazione|traffico
+Superstrada|veloce|strada|extraurbana
+Strada statale|numero|extraurbana|connessione
+Vicolo|stretto|città|antico
+Viale|alberi|largo|città
+Piazza|centro|fontana|incontro
+Via|strada|nome|numero civico
+Corso|strada principale|passeggio|città
+Lungomare|strada|mare|passeggiata
+Ponte stradale|fiume|attraversare|arco
+Cavalcavia|sopra|strada|ponte
+Sottopassaggio|sotto|strada|pedoni
+Galleria stradale|buio|montagna|tunnel
+Tunnel|sotto|montagna|buio
+Traffico|code|auto|ore di punta
+Ingorgo|code|fermo|auto
+Coda|auto|fila|autostrada
+Autostop|pollice|strada|passaggio
+Carpooling|condividere|auto|viaggio
+Taxi|tassametro|chiamare|giallo
+Uber auto|app|autista|corsa
+Noleggio|auto|prenotare|giorni
+Bike sharing|bici|app|città
+Monopattino sharing|app|sblocca|città
+Aeroporto|aerei|gate|check-in
+Check-in|aeroporto|valigie|banco
+Bagaglio|valigia|viaggio|peso
+Bagaglio a mano|cabina|aereo|piccolo
+Passaporto viaggio|documento|foto|timbri
+Carta d'imbarco|aereo|gate|posto
+Gate|aeroporto|imbarco|numero
+Dogana|confine|controlli|merci
+Controllo di sicurezza|aeroporto|metal detector|file
+Metal detector|bip|sicurezza|aeroporto
+Decollo|aereo|partenza|pista
+Atterraggio|aereo|arrivo|pista
+Turbolenza|aereo|scossoni|cielo
+Cabina|aereo|passeggeri|sedili
+Finestrino|vista|aereo|treno
+Corridoio aereo|sedile|passeggeri|aereo
+Cintura aereo|allacciare|turbolenza|sedile
+Ritardo|aspettare|aereo|treno
+Cancellato|volo|treno|annullato
+Scalo|volo|cambio aereo|attesa
+Volo diretto|senza scalo|aereo|veloce
+Fuso orario|ore|viaggio|jet lag
+Jet lag|fuso orario|stanchezza|viaggio
+Hotel|camera|reception|notte
+Albergo|camera|notte|colazione
+Ostello|giovani|economico|camerata
+Bed and breakfast|camera|colazione|famiglia
+Resort|vacanza|lusso|piscina
+Camera|letto|hotel|chiave
+Prenotazione|camera|data|conferma
+Minibar|camera|bottigliette|hotel
+Facchino hotel|bagagli|carrello|mancia
+Mancia|extra|cameriere|soldi
+Souvenir|ricordo|viaggio|negozio
+Cartolina|saluti|viaggio|francobollo
+Francobollo|lettera|posta|colla
+Mappa turistica|città|percorsi|carta
+Guida|libro|viaggio|consigli
+Turista|visita|macchina fotografica|cappello
+Escursione|gita|giornata|gruppo
+Tour|giro|guida|turisti
+Visita guidata|guida|gruppo|museo
+Zaino in spalla|viaggio|economico|avventura
+Interrail|treno|europa|giovani
+Campeggio|tenda|notte|natura
+Sacco a pelo|campeggio|notte|caldo
+Tenda igloo|campeggio|montagna|piccola
+Fornelletto|campeggio|gas|cucina
+Torcia|buio|luce|pile
+Lanterna campeggio|luce|notte|tenda
+Coltellino svizzero|multiuso|tasca|rosso
+Borraccia viaggio|acqua|escursione|zaino
+Bussola viaggio|nord|ago|orientarsi
+Binocolo|vedere lontano|lenti|birdwatching
+Cannocchiale|lente|vedere lontano|pirata
+Macchina fotografica turista|ricordi|obiettivo|vacanza
+Costume da bagno|mare|vacanza|estate
+Crema solare viaggio|spiaggia|protezione|estate
+Ombrellone viaggio|spiaggia|ombra|estate
+Telo mare|spiaggia|asciugamano|sabbia
+Pinne|nuoto|piedi|mare
+Maschera subacquea|mare|occhi|vetro
+Boccaglio|snorkeling|respirare|mare
+Bombola|subacqueo|aria|immersione
+Muta|nuoto|neoprene|mare
+Salvagente mare|galleggiare|mare|ciambella
+Paletta e secchiello|spiaggia|bambini|sabbia
+Castello di sabbia|spiaggia|bambini|secchiello
+Racchettoni|spiaggia|pallina|estate
+Gelato spiaggia|estate|cono|caldo
+Chiosco|spiaggia|bar|estate
+Stabilimento balneare|spiaggia|lettini|ombrelloni
+Lettino|spiaggia|sole|sdraio
+Cabina spiaggia|cambiarsi|stabilimento|legno
+Pontile|mare|passerella|barche
+Porto|navi|barche|banchina
+Molo|mare|passerella|barche
+Banchina|porto|navi|attracco
+Ancora|nave|ferma|catena
+Faro luce|costa|navi|notte
+Boa|mare|galleggia|segnale
+Timone|nave|guida|ruota
+Vela barca|vento|tela|nave
+Remo|barca|canottaggio|acqua
+Salvagente nave|rotondo|naufragio|bianco e rosso
+Naufragio|nave|affondare|isola
+Pirata nave|bandiera nera|teschio|tesoro
+Tesoro|oro|mappa|forziere
+Forziere|tesoro|cassa|pirati
+Mappa del tesoro|x|isola|pirati
+Bandiera pirata|teschio|nera|nave
+Pappagallo pirata|spalla|ripete|isola
+Gamba di legno|pirata|uncino|mare
+Benda sull'occhio|pirata|occhio|nave
+Uncino|pirata|mano|peter pan
+Rum pirata|bottiglia|nave|ubriaco
+Isola del tesoro|libro|pirati|stevenson

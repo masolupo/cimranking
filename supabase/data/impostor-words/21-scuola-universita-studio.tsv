@@ -1,0 +1,195 @@
+Scuola|aula|banchi|lezioni
+Aula|banchi|lavagna|classe
+Banco|studente|sedia|aula
+Lavagna|gesso|aula|cancellino
+Gesso|lavagna|bianco|scrivere
+Cancellino|lavagna|polvere|pulire
+Cattedra|professore|aula|scrivania
+Registro|presenze|voti|professore
+Campanella|suona|ricreazione|scuola
+Ricreazione|pausa|cortile|merenda
+Intervallo|pausa|scuola|cortile
+Palestra scuola|sport|ora|basket
+Mensa scolastica|pranzo|vassoio|scuola
+Bidello scuola|chiavi|corridoio|scuola
+Corridoio|scuola|armadietti|classi
+Armadietto scolastico|libri|chiave|corridoio
+Zaino scolastico|libri|spalle|quaderni
+Astuccio|penne|matite|zip
+Penna|inchiostro|scrivere|biro
+Matita|grafite|gomma|disegnare
+Gomma|cancellare|matita|errori
+Temperamatite|punta|matita|trucioli
+Righello|misure|centimetri|linea
+Squadra|triangolo|geometria|righello
+Compasso|cerchi|punta|geometria
+Goniometro|angoli|gradi|semicerchio
+Pastelli|colori|disegnare|legno
+Pennarelli|colori|inchiostro|cappuccio
+Evidenziatore|giallo|fluo|sottolineare
+Colla|incollare|stick|carta
+Forbici|tagliare|carta|lame
+Quaderno|pagine|righe|scrivere
+Quaderno a quadretti|matematica|pagine|quadri
+Diario|compiti|pagine|date
+Libro di testo|studio|pagine|materia
+Dizionario|parole|significato|libro
+Enciclopedia|volumi|sapere|libri
+Atlante geografico|mappe|libro|paesi
+Cartella|scuola|spalle|libri
+Compito|scritto|voto|verifica
+Compiti a casa|pomeriggio|studio|quaderno
+Verifica|scritta|voto|ansia
+Interrogazione|orale|voto|professore
+Esame|voto|ansia|commissione
+Maturità|esame|diploma|cinque anni
+Tesi|laurea|ricerca|università
+Laurea|corona|discorso|università
+Diploma|carta|fine scuola|maturità
+Pagella|voti|fine quadrimestre|genitori
+Voto|numero|dieci|scuola
+Insufficienza|rosso|sotto il sei|voto
+Debito|recupero|settembre|scuola
+Bocciatura|ripetere l'anno|scuola|fallimento
+Promozione|passare|anno|scuola
+Lode|dieci|massimo|laurea
+Ripetizioni|aiuto|studio|pomeriggio
+Gita scolastica|classe|museo|pullman
+Assemblea d'istituto|studenti|palestra|scuola
+Occupazione|scuola|studenti|protesta
+Sciopero|stop|lavoro|protesta
+Supplente|sostituisce|professore|ora
+Prof|insegnante|scuola|voti
+Compagno di banco|vicino|scuola|amico
+Secchione|studia|bravo|voti
+Somaro|asino|scarso|scuola
+Copiare|compito|vicino|trucco
+Bigiare|scuola|assenza|saltare
+Giustificazione|assenza|firma|genitori
+Nota|disciplinare|registro|professore
+Sospensione|scuola|punizione|casa
+Asilo|bambini|giochi|maestra
+Scuola materna|bambini|giochi|grembiule
+Scuola elementare|cinque anni|maestra|bambini
+Scuola media|tre anni|ragazzi|prof
+Liceo|cinque anni|studio|scuola
+Istituto tecnico|superiore|materie|scuola
+Università|laurea|aule|studenti
+Ateneo|università|studio|laurea
+Facoltà|università|corsi|laurea
+Dottorato|ricerca|università|titolo
+Erasmus|estero|studio|università
+Matricola|primo anno|università|studente
+Fuoricorso|laurea|ritardo|università
+Aula magna|università|grande|cerimonie
+Segreteria|iscrizioni|moduli|scuola
+Rettore|università|capo|ateneo
+Biblioteca universitaria|studio|libri|silenzio
+Appunti|lezione|scrivere|quaderno
+Fotocopie|appunti|copisteria|studenti
+Slide universitarie|presentazione|professore|lezione
+Seminario|incontro|università|esperto
+Conferenza|relatore|pubblico|tema
+Convegno|esperti|sala|incontro
+Corso|lezioni|iscritto|imparare
+Master|specializzazione|università|titolo
+Tirocinio|esperienza|lavoro|studente
+Stage|esperienza|azienda|giovane
+Curriculum|lavoro|esperienze|foglio
+Colloquio|lavoro|domande|assunzione
+Matematica|numeri|formule|calcoli
+Algebra|equazioni|incognite|x
+Geometria|figure|angoli|teoremi
+Aritmetica|operazioni|numeri|conti
+Equazione|incognita|uguale|algebra
+Frazione|numeratore|barra|parti
+Percentuale|cento|segno|sconto
+Radice quadrata|simbolo|numero|potenza
+Teorema di Pitagora|triangolo|cateti|ipotenusa
+Tabelline|moltiplicazione|memoria|elementari
+Moltiplicazione|per|tabelline|operazione
+Divisione|diviso|resto|operazione
+Addizione|più|somma|operazione
+Sottrazione|meno|differenza|operazione
+Triangolo|tre lati|angoli|figura
+Quadrato|quattro lati|uguali|figura
+Rettangolo|quattro lati|base|figura
+Cerchio|rotondo|raggio|figura
+Cubo|sei facce|dado|solido
+Sfera|palla|rotonda|solido
+Piramide|base|punta|egitto
+Cilindro|barattolo|rotolo|solido
+Angolo|gradi|retto|vertice
+Grammatica|regole|verbi|lingua
+Analisi logica|soggetto|frase|italiano
+Analisi grammaticale|parti del discorso|frase|italiano
+Verbo|azione|coniugare|grammatica
+Sostantivo|nome|cosa|grammatica
+Aggettivo|qualità|nome|grammatica
+Avverbio|modifica|verbo|grammatica
+Pronome|sostituisce|nome|grammatica
+Congiuntivo|modo|verbo|errore comune
+Punteggiatura|virgola|punto|testo
+Virgola|pausa|segno|testo
+Punto|fine|frase|segno
+Apostrofo|elisione|segno|lettera
+Accento|sillaba|segno|vocale
+Tema|scrittura|italiano|svolgimento
+Riassunto|breve|testo|sintesi
+Dettato|ascoltare|scrivere|maestra
+Poesia|versi|rime|memoria
+Letteratura|libri|autori|italiano
+Antologia|testi|raccolta|libro
+Inglese|lingua|londra|grammatica
+Francese|lingua|parigi|accenti
+Spagnolo|lingua|madrid|olé
+Tedesco|lingua|berlino|difficile
+Latino|lingua|antica|declinazioni
+Greco antico|lingua|alfabeto|liceo
+Cinese|lingua|caratteri|difficile
+Giapponese|lingua|kanji|sakura
+Storia|passato|date|guerre
+Geografia|mappe|paesi|capitali
+Scienze|natura|esperimenti|corpo umano
+Biologia|vita|cellule|corpo
+Chimica|elementi|formule|provette
+Fisica|leggi|forze|energia
+Educazione fisica|palestra|sport|ora
+Educazione artistica|disegno|colori|pennelli
+Musica scuola|flauto|note|canto
+Religione|ora|catechismo|scuola
+Informatica|computer|laboratorio|programmi
+Filosofia|pensiero|pensatori|liceo
+Diritto|leggi|codice|tribunale
+Economia|soldi|mercato|bilancio
+Psicologia|mente|comportamento|test
+Sociologia|società|gruppi|ricerca
+Medicina studio|facoltà|anni|camice
+Ingegneria|facoltà|calcoli|progetti
+Giurisprudenza|facoltà|leggi|avvocato
+Lettere|facoltà|libri|italiano
+Architettura|facoltà|progetti|disegno
+Lavagna luminosa|proiettore|lucidi|aula
+Proiettore scuola|schermo|lezione|aula
+Mappa concettuale|schema|frecce|studio
+Schema|riassunto|studio|disegno
+Memoria studio|ricordare|studio|imparare
+Concentrazione|attenzione|studio|silenzio
+Sessione d'esami|università|ansia|calendario
+Statino|esami|università|voti
+Libretto universitario|esami|voti|libretto
+Tassa universitaria|università|pagare|iscrizione
+Borsa di studio|aiuto|studente|merito
+Collegio|studenti|convitto|vitto
+Convitto|studenti|dormono|scuola
+Pensionato|studenti|stanza|università
+Fuori sede|studente|affitto|lontano
+Coinquilino|casa|studenti|spese
+Aula studio|silenzio|libri|università
+Post-it|appunti|adesivo|giallo
+Zainetto|bambini|scuola|spalle
+Lunch box|pranzo|scuola|contenitore
+Merendina|snack|scuola|ricreazione
+Bidello bell|campanella|scuola|corridoio
+Scuolabus|giallo|bambini|mattina
+Pedibus|bambini|a piedi|scuola

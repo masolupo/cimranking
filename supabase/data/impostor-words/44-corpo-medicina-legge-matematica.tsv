@@ -1,0 +1,388 @@
+Tibia|osso|gamba|stinco|calcio
+Perone|osso|gamba|sottile|caviglia
+Clavicola|osso|spalla|frattura|collo
+Scapola|osso|schiena|spalla|ala
+Sterno|osso|petto|costole|centro
+Costole|ossa|torace|gabbia|cuore
+Vertebre|ossa|colonna|schiena|spina dorsale
+Bacino|ossa|fianchi|anca|ossa
+Ulna|osso|avambraccio|gomito|braccio
+Mandibola|osso|bocca|mascella|masticare
+Coccige|osso|fondo schiena|fine|colonna
+Reni|organi|filtrano|urina|schiena
+Pancreas|organo|insulina|digestione|addome
+Milza|organo|sangue|sinistra|addome
+Vescica|organo|urina|pipì|bagno
+Cervelletto|cervello|equilibrio|dietro|nuca
+Tiroide|ghiandola|collo|ormoni|gola
+Esofago|tubo|gola|cibo|stomaco
+Trachea|tubo|aria|gola|polmoni
+Laringe|voce|corde vocali|gola|collo
+Faringe|gola|inghiottire|dietro la bocca|tubo
+Appendice|organo|addome|operazione|destra
+Aorta|arteria|cuore|sangue|grande
+Capillare|vaso|sottile|sangue|minuscolo
+Bicipite|muscolo|braccio|palestra|gonfio
+Tricipite|muscolo|braccio|dietro|palestra
+Quadricipite|muscolo|coscia|gamba|davanti
+Addominali|muscoli|pancia|tartaruga|palestra
+Pettorali|muscoli|petto|palestra|panca
+Glutei|muscoli|sedere|palestra|squat
+Tendine|collega|muscolo|osso|strappo
+Legamento|collega|ossa|ginocchio|strappo
+Cartilagine|morbida|orecchio|naso|articolazioni
+Menisco|ginocchio|cartilagine|operazione|calciatori
+Articolazione|snodo|ossa|ginocchio|gomito
+Nuca|collo|dietro|capelli|testa
+Tempia|testa|lato|occhi|capelli
+Iride|occhio|colorata|pupilla|blu
+Cornea|occhio|trasparente|davanti|lente
+Padiglione auricolare|orecchio|esterno|forma|ascoltare
+Setto nasale|naso|centro|storto|operazione
+Palato|bocca|tetto|gusto|lingua
+Incisivo|dente|davanti|taglia|bianco
+Dente del giudizio|dente|ultimo|dolore|dentista
+Tonsille|gola|infiammate|operazione|bambini
+Ugola|gola|penzola|fondo|bocca
+Avambraccio|braccio|gomito|polso|peli
+Nocca|mano|pugno|dita|pelle
+Falange|dito|ossicino|mano|segmento
+Mignolo|dito|piccolo|anello|mano
+Alluce|dito|piede|grosso|unghia
+Pianta del piede|sotto|solletico|calzino|cammino
+Arco plantare|piede|piatto|plantare|curva
+Mal di gola|raffreddore|deglutire|sciroppo|inverno
+Emicrania|testa|dolore|luce|pastiglia
+Febbre alta|termometro|brividi|letto|medicina
+Bronchite|tosse|polmoni|inverno|catarro
+Polmonite|polmoni|febbre|antibiotici|ospedale
+Orticaria|pelle|prurito|bolle|allergia
+Eczema|pelle|prurito|rossa|crema
+Psoriasi|pelle|squame|placche|cronica
+Acne|pelle|brufoli|adolescenti|viso
+Herpes|labbra|bolla|virus|crema
+Varicella|bambini|bollicine|prurito|contagiosa
+Morbillo|bambini|macchie|febbre|vaccino
+Rosolia|macchie|febbre|bambini|gravidanza
+Orecchioni|bambini|gonfiore|guance|virus
+Scarlattina|bambini|lingua|rosso|febbre
+Pertosse|tosse convulsa|bambini|vaccino|respiro
+Tubercolosi|polmoni|antica|tosse|contagio
+Malaria|zanzara|africa|febbre|tropici
+Colera|acqua|diarrea|epidemia|batterio
+Peste|medioevo|ratti|epidemia|manzoni
+Vaiolo|epidemia|vaccino|debellato|pustole
+Tifo|febbre|acqua|infezione|epidemia
+Epatite|fegato|virus|ingiallimento|infezione
+Ipertensione|pressione|alta|cuore|pastiglie
+Embolia|vaso|coagulo|blocco|ospedale
+Trombosi|coagulo|vena|gamba|sangue
+Anemia|sangue|ferro|stanchezza|pallore
+Leucemia|sangue|cellule|malattia|midollo
+Tumore|cellule|cura|massa|oncologo
+Artrite|articolazioni|dolore|infiammazione|mani
+Artrosi|articolazioni|usura|anziani|dolore
+Osteoporosi|ossa|fragili|calcio|anziani
+Sciatica|nervo|gamba|schiena|dolore
+Ernia|schiena|disco|dolore|operazione
+Gastrite|stomaco|bruciore|dolore|dieta
+Ulcera|stomaco|dolore|bruciore|stress
+Colite|intestino|dolore|dieta|infiammazione
+Appendicite|addome|dolore|operazione|appendice
+Calcoli renali|reni|dolore|sassolini|colica
+Cistite|vescica|bruciore|infezione|donne
+Otite|orecchio|dolore|bambini|antibiotico
+Sinusite|naso|dolore|faccia|raffreddore
+Congiuntivite|occhi|rossi|collirio|secrezioni
+Orzaiolo|occhio|palpebra|gonfio|rosso
+Miopia|occhi|vista|occhiali|lontano
+Astigmatismo|occhi|vista|occhiali|sfocata
+Cataratta|occhio|anziani|cristallino|operazione
+Glaucoma|occhio|pressione|vista|cecità
+Daltonismo|colori|verde|rosso|occhi
+Sordità|udito|orecchie|protesi|silenzio
+Sonnambulismo|notte|cammina|dormendo|letto
+Narcolessia|sonno|improvviso|giorno|malattia
+Vertigini|girare|altezza|nausea|equilibrio
+Svenimento|cadere|svenire|pressione|pallore
+Colpo di sole|caldo|testa|estate|spiaggia
+Colpo della strega|schiena|blocco|dolore|lombare
+Lussazione|spalla|osso|fuori posto|dolore
+Strappo muscolare|gamba|sport|dolore|calciatore
+Crampo|muscolo|dolore|polpaccio|nuoto
+Taglio|ferita|sangue|coltello|cerotto
+Scottatura|sole|fuoco|bolla|pelle
+Bolla|pelle|liquido|scarpa|piede
+Piaga|ferita|pelle|medicazione|letto
+Punto di sutura|ferita|filo|ago|medico
+Gesso ortopedico|frattura|braccio|firme|bianco
+Fasciatura|benda|ferita|garza|caviglia
+Tutore|ginocchio|sostegno|rigido|infortunio
+Bastone da passeggio|anziani|appoggio|legno|manico
+Deambulatore|anziani|aiuto|camminare|ruote
+Stent|cuore|arteria|tubicino|operazione
+Dialisi|reni|macchina|ospedale|sangue
+Trasfusione|sangue|sacca|ospedale|donatore
+Prelievo del sangue|ago|provetta|braccio|analisi
+Analisi del sangue|prelievo|laboratorio|valori|digiuno
+Risonanza magnetica|tubo|rumore|immagini|ospedale
+Sfigmomanometro|pressione|braccio|fascia|medico
+Fiala|medicina|vetro|iniezione|piccola
+Compressa|medicina|inghiottire|bianca|rotonda
+Capsula|medicina|inghiottire|gelatina|piccola
+Antidolorifico|medicina|dolore|pastiglia|farmacia
+Antipiretico|medicina|febbre|pastiglia|farmacia
+Cortisone|medicina|infiammazione|crema|farmaco
+Insulina|ormone|diabete|iniezione|zucchero
+Vitamina C|arance|raffreddore|agrumi|pastiglia
+Vitamina D|sole|ossa|latte|integratore
+Ferro integratore|anemia|compresse|sangue|spinaci
+Omega 3|pesce|integratore|cuore|olio
+Probiotici|intestino|fermenti|yogurt|integratore
+Cerotto medicato|ferita|dolore|schiena|farmacia
+Termoforo|caldo|schiena|elettrico|dolore
+Borsa del ghiaccio|botta|freddo|gonfiore|sollievo
+Inalatore|asma|respiro|spray|bocca
+Aerosol|bambini|raffreddore|nebulizzatore|maschera
+Ambulatorio medico|visita|attesa|lettino|dottore
+Cartella clinica|ospedale|paziente|storia|fogli
+Certificato medico|assenza|malattia|scuola|dottore
+Ticket sanitario|pagamento|visita|sanità|ricevuta
+Tessera sanitaria|codice fiscale|medico|italiana|plastica
+Nutrizionista|dieta|alimentazione|peso|dottore
+Oncologo|tumori|medico|cura|ospedale
+Infermiera|ospedale|siringa|cuffia|assistenza
+Barelliere|ambulanza|lettiga|ospedale|soccorso
+Podologo|piedi|calli|unghie|ambulatorio
+Logopedista|parlare|bambini|voce|terapia
+Osteopata|schiena|manipolazioni|dolore|terapia
+Chiropratico|schiena|colonna|scrocchio|terapia
+Agopuntura|aghi|cina|dolore|pelle
+Omeopatia|globuli|diluizioni|alternativa|cura
+Fisioterapia|esercizi|riabilitazione|lettino|dolore
+Riabilitazione|recupero|infortunio|esercizi|terapia
+Check-up|controllo|esami|medico|salute
+Richiamo vaccino|dose|ago|braccio|ambulatorio
+Quarantena|isolamento|casa|contagio|giorni
+Isolamento|da soli|stanza|contagio|distanza
+Pandemia|mondo|virus|contagio|lockdown
+Epidemia|contagio|città|virus|diffusione
+Contagio|malattia|passa|persone|virus
+Mascherina chirurgica|azzurra|viso|virus|protezione
+Gel igienizzante|mani|alcol|flacone|pandemia
+Green pass|qr code|vaccino|ingresso|pandemia
+Lockdown|chiusura|casa|pandemia|strade vuote
+Distanziamento|metro|persone|pandemia|lontani
+Codice civile|leggi|diritto|libro|privati
+Codice penale|reati|pene|legge|libro
+Costituzione|legge fondamentale|italia|articoli|repubblica
+Parlamento|deputati|senatori|leggi|roma
+Senato|senatori|palazzo madama|leggi|roma
+Camera dei deputati|montecitorio|leggi|roma|parlamento
+Governo|ministri|premier|leggi|palazzo chigi
+Presidente della Repubblica|quirinale|capo di stato|mattarella|garante
+Presidente del Consiglio|premier|palazzo chigi|governo|capo
+Sottosegretario|governo|ministero|aiutante|politico
+Consiglio comunale|comune|sindaco|assessori|città
+Assessore|comune|giunta|delega|sindaco
+Prefetto|stato|provincia|ordine pubblico|prefettura
+Questore|polizia|provincia|questura|capo
+Finanziere|guardia di finanza|fiamme gialle|tasse|divisa
+Guardia costiera|mare|soccorso|motovedetta|capitaneria
+Vigile del fuoco|pompiere|sirena|fuoco|casco
+Pubblico ministero|accusa|tribunale|indagini|magistrato
+Avvocato difensore|processo|difende|toga|imputato
+Cancelliere|tribunale|atti|verbale|ufficio
+Ufficiale giudiziario|notifica|sfratto|atti|tribunale
+Giudice di pace|cause piccole|multe|vicino|giudizio
+Tribunale|processo|giudice|aula|giustizia
+Corte d'appello|secondo grado|giudici|tribunale|ricorso
+Cassazione|ultimo grado|legittimità|roma|giudici
+Corte costituzionale|leggi|consulta|costituzione|giudici
+Udienza|tribunale|data|giudice|processo
+Sentenza|giudice|decisione|tribunale|verdetto
+Appello|ricorso|nuovo processo|sentenza|tribunale
+Ricorso|contestare|multa|sentenza|carta
+Testimonianza|racconto|tribunale|giuramento|prova
+Perizia|esperto|valutazione|danni|relazione
+Indagine|polizia|prove|detective|inchiesta
+Intercettazione|telefono|ascoltare|indagini|registrare
+Perquisizione|polizia|casa|ricerca|mandato
+Mandato di cattura|arresto|giudice|polizia|ordine
+Cauzione|soldi|libertà|processo|tribunale
+Libertà vigilata|controllo|condannato|prova|tribunale
+Ergastolo|carcere|vita|pena massima|condanna
+Contravvenzione|multa|vigile|auto|verbale
+Verbale|vigile|multa|polizia|foglio
+Denuncia|polizia|furto|reato|carta
+Querela|reato|giudice|denuncia|offeso
+Risarcimento|danno|soldi|assicurazione|tribunale
+Eredità|nonni|soldi|testamento|famiglia
+Testamento|notaio|eredità|ultime volontà|foglio
+Successione|eredità|famiglia|morto|beni
+Usufrutto|diritto|casa|uso|proprietà
+Ipoteca|mutuo|casa|banca|garanzia
+Pignoramento|debiti|tribunale|beni|ufficiale
+Fallimento|azienda|debiti|chiusura|tribunale
+Sfratto|casa|affitto|ufficiale|via
+Contratto d'affitto|casa|inquilino|firma|mensile
+Rogito|notaio|casa|compravendita|firma
+Catasto|case|mappe|rendita|ufficio
+Amministratore di condominio|palazzo|spese|assemblea|riunione
+Assemblea di condominio|riunione|palazzo|spese|vicini
+Spese condominiali|palazzo|ascensore|pulizie|mensili
+Passaporto|viaggio|estero|foto|libretto
+Carta d'identità|documento|foto|comune|tessera
+Codice fiscale|lettere|numeri|tessera|documento
+Partita iva|lavoratore|autonomo|fatture|tasse
+Visto|ambasciata|ingresso|estero|timbro
+Frontiera|confine|paesi|dogana|passaporto
+Cittadinanza|nazionalità|stato|diritti|passaporto
+Residenza|casa|comune|anagrafe|indirizzo
+Domicilio|casa|dove vivi|indirizzo|abitazione
+Anagrafe|comune|certificati|ufficio|nascite
+Stato civile|sposato|celibe|documento|comune
+Certificato di nascita|comune|neonato|documento|ufficio
+Matrimonio civile|comune|sindaco|fascia|sposi
+Separazione|coppia|avvocati|casa|figli
+Alimenti|ex coniuge|soldi|mensili|tribunale
+Adozione|bambino|famiglia|tribunale|amore
+Tutela|protezione|minori|diritti|legge
+Referendum|voto|sì o no|popolo|quesito
+Elezioni|voto|urne|candidati|governo
+Seggio elettorale|scuola|cabina|voto|urna
+Scrutatore|seggio|conta|schede|voto
+Scheda elettorale|matita|croce|voto|urna
+Ballottaggio|secondo turno|due candidati|sindaco|voto
+Maggioranza|più voti|governo|parlamento|partito
+Opposizione|minoranza|parlamento|critica|partito
+Coalizione|alleanza|partiti|governo|elezioni
+Partito|politica|simbolo|iscritti|elezioni
+Comizio|piazza|politico|discorso|folla
+Manifesto elettorale|muro|candidato|faccia|propaganda
+Propaganda|convincere|messaggi|politica|slogan
+Sondaggio|opinioni|percentuali|elezioni|domande
+Campagna elettorale|comizi|manifesti|candidati|voti
+Candidato|elezioni|voti|lista|politico
+Onorevole|deputato|politico|titolo|parlamento
+Capogruppo|partito|parlamento|guida|deputati
+Decreto|legge|governo|firma|urgente
+Legge di bilancio|manovra|soldi|parlamento|stato
+Manovra|economia|tasse|stato|governo
+Tassa|soldi|stato|pagare|comune
+Imposta|tasse|stato|reddito|pagare
+Dazio|merci|confine|tassa|import
+Accise|benzina|tasse|sigarette|stato
+Bonus|aiuto|soldi|sconto|governo
+Incentivo|aiuto|soldi|acquisto|stato
+Sussidio|aiuto|soldi|disoccupazione|stato
+Pensione sociale|anziani|aiuto|stato|assegno
+Reddito|guadagni|dichiarazione|soldi|anno
+Isee|indicatore|famiglia|bonus|ufficio
+Inps|pensioni|previdenza|ufficio|lavoratori
+Agenzia delle entrate|tasse|fisco|ufficio|controlli
+Cartella esattoriale|tasse|debito|fisco|busta
+Condono|sanatoria|tasse|perdono|stato
+Evasione fiscale|tasse|non pagare|nero|fisco
+Riciclaggio|soldi sporchi|pulire|banche|reato
+Corruzione|tangente|politici|reato|soldi
+Tangente|soldi|mazzetta|corruzione|appalto
+Appalto|lavori|gara|pubblico|azienda
+Gara d'appalto|offerte|lavori|comune|azienda
+Concorso pubblico|posto|esame|graduatoria|stato
+Graduatoria|punteggi|elenco|concorso|posizione
+Raccomandazione|spinta|amici|favore|lavoro
+Burocrazia|moduli|uffici|carte|lentezza
+Marca da bollo|tassa|carta|documento|tabaccheria
+Ufficio postale|lettere|pacchi|pensioni|sportello
+Raccomandata|lettera|ricevuta|posta|firma
+Pec|posta certificata|email|avvocati|legale
+Spid|identità digitale|accesso|online|servizi
+Firma digitale|documenti|computer|valore legale|online
+Timbro postale|francobollo|data|busta|lettera
+Esponente|potenza|numero piccolo|alto|matematica
+Logaritmo|matematica|base|scuola|calcolo
+Disequazione|matematica|maggiore|minore|scuola
+Incognita|matematica|x|equazione|scuola
+Variabile|matematica|cambia|lettera|funzione
+Asse cartesiano|grafico|x e y|linee|matematica
+Coordinate|punto|x y|mappa|numeri
+Piano cartesiano|grafico|assi|punti|matematica
+Parabola|curva|funzione|u|matematica
+Iperbole|curva|due rami|funzione|matematica
+Ellisse|ovale|curva|orbite|geometria
+Retta|linea|dritta|infinita|geometria
+Segmento|linea|estremi|misura|geometria
+Semiretta|linea|origine|infinita|geometria
+Angolo retto|novanta gradi|quadrato|squadra|geometria
+Angolo acuto|meno di novanta|stretto|punta|geometria
+Angolo ottuso|più di novanta|aperto|largo|geometria
+Triangolo equilatero|lati uguali|tre|simmetrico|geometria
+Triangolo isoscele|due lati uguali|tre|simmetrico|geometria
+Triangolo rettangolo|angolo retto|ipotenusa|pitagora|geometria
+Rombo|quattro lati|diagonali|forma|geometria
+Trapezio|quattro lati|basi|forma|geometria
+Parallelogramma|quattro lati|opposti paralleli|forma|geometria
+Esagono|sei lati|alveare|forma|geometria
+Ottagono|otto lati|stop|forma|geometria
+Circonferenza|cerchio|bordo|raggio|geometria
+Raggio|cerchio|centro|distanza|geometria
+Diametro|cerchio|doppio|centro|geometria
+Pi greco|3,14|cerchio|numero|matematica
+Perimetro|bordo|lunghezza|figura|geometria
+Volume|spazio|litri|solido|geometria
+Parallelepipedo|solido|scatola|sei facce|geometria
+Tetraedro|solido|quattro facce|triangoli|geometria
+Simmetria|specchio|metà|asse|geometria
+Asimmetria|non uguale|sbilanciato|metà|forma
+Teorema di Talete|rette parallele|proporzioni|geometria|scuola
+Numero primo|divisibile|due|tre|cinque
+Numero pari|due|divisibile|metà|numeri
+Numero dispari|uno|tre|non divisibile|numeri
+Numero negativo|meno|sotto zero|segno|numeri
+Numero decimale|virgola|punto|frazione|numeri
+Numero romano|lettere|x|colosseo|antico
+Cifra|numero|zero|nove|scrittura
+Infinito|senza fine|simbolo|otto sdraiato|sempre
+Insieme|elementi|matematica|gruppo|diagramma
+Probabilità|caso|percentuale|dado|rischio
+Statistica|dati|grafici|media|percentuali
+Mediana|valore centrale|statistica|dati|metà
+Algoritmo|passi|istruzioni|computer|ricetta
+Abaco|palline|contare|antico|asta
+Metro a nastro|misurare|avvolgibile|sarta|cantiere
+Millimetro|piccolo|righello|misura|trattino
+Centimetro|righello|misura|dieci millimetri|sarta
+Chilometro|distanza|mille metri|strada|cartello
+Pollice misura|inglese|centimetri|schermo|tv
+Piede misura|inglese|scarpa|lunghezza|trenta
+Yard|misura|inglese|football|lunghezza
+Grammo|peso|piccolo|bilancia|mille
+Etto|peso|cento grammi|salumeria|prosciutto
+Chilogrammo|peso|mille grammi|bilancia|chili
+Quintale|peso|cento chili|fieno|grande
+Tonnellata|peso|mille chili|camion|enorme
+Litro|capacità|acqua|bottiglia|latte
+Millilitro|capacità|piccolo|medicina|siringa
+Ettolitro|capacità|vino|cento litri|botte
+Gallone|capacità|america|benzina|grande
+Pinta|capacità|birra|inglese|boccale
+Oncia|peso|oro|inglese|piccola
+Lustro|cinque anni|tempo|periodo|storia
+Decennio|dieci anni|periodo|anni ottanta|tempo
+Gradi Celsius|temperatura|acqua|termometro|zero
+Gradi Fahrenheit|temperatura|america|termometro|cento
+Kelvin|temperatura|scienza|zero assoluto|fisica
+Joule|energia|fisica|lavoro|unità
+Caloria|energia|cibo|dieta|dolci
+Kilowattora|energia|bolletta|luce|consumo
+Cavallo vapore|potenza|motore|auto|unità
+Byte|informatica|otto bit|dati|memoria
+Megabyte|informatica|file|memoria|dati
+Gigabyte|informatica|memoria|telefono|dati
+Pixel|schermo|puntino|immagine|quadratino
+Hertz|frequenza|onde|suono|secondo
+Decibel|rumore|volume|suono|orecchie
+Lumen|luce|lampadina|potenza|luminosità
+Newton|forza|fisica|unità|mela
+Ohm|resistenza|elettricità|fisica|unità
