@@ -20,6 +20,8 @@ export type RatedMatch = {
   created_at: string;
   players: string[];
   winners: string[];
+  /** posizione d'arrivo per giocatore (giochi a punteggio); assente = si sa solo chi ha vinto */
+  positions?: Record<string, number>;
   /** quanto pesa la partita sul punteggio (1 = normale, 0.5 = metà); assente = 1 */
   weight?: number;
 };
@@ -118,6 +120,8 @@ export const winnerOnly: Model = (teams) => {
  *   squadra dei perdenti.
  * - hanno vinto tutti (cooperativo): la partita conta tra le giocate ma il
  *   punteggio non cambia.
+ * - classifica completa (giochi a punteggio): ognuno è confrontato con tutti
+ *   secondo il piazzamento, quindi arrivare secondi vale più che arrivare ultimi.
  */
 export function applyMatch(table: Map<string, PlayerRating>, match: RatedMatch) {
   const players = [...new Set(match.players)];
@@ -132,12 +136,25 @@ export function applyMatch(table: Map<string, PlayerRating>, match: RatedMatch) 
   if (winners.length === 0 || losers.length === 0) return;
 
   const current = (id: string) => rating({ mu: get(table, id).mu, sigma: get(table, id).sigma });
-  const groups = winners.length === 1 ? [winners, ...losers.map((id) => [id])] : [winners, losers];
+  const pos = match.positions;
+  const ranked = !!pos && players.every((id) => pos[id] !== undefined);
 
-  const updated = rate(
-    groups.map((ids) => ids.map(current)),
-    { rank: groups.map((_, i) => i + 1), model: winnerOnly },
-  );
+  let groups: string[][];
+  let updated: Rating[][];
+  if (ranked) {
+    // classifica completa: ognuno per conto suo, col suo piazzamento (pari merito ammessi)
+    groups = players.map((id) => [id]);
+    updated = rate(
+      groups.map((ids) => ids.map(current)),
+      { rank: players.map((id) => pos[id]) },
+    );
+  } else {
+    groups = winners.length === 1 ? [winners, ...losers.map((id) => [id])] : [winners, losers];
+    updated = rate(
+      groups.map((ids) => ids.map(current)),
+      { rank: groups.map((_, i) => i + 1), model: winnerOnly },
+    );
+  }
   const w = match.weight ?? 1;
   groups.forEach((ids, g) =>
     ids.forEach((id, k) => {

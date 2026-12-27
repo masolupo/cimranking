@@ -38,12 +38,16 @@ export function MatchForm({
   const [playedAt, setPlayedAt] = useState(today);
   const [selected, setSelected] = useState<string[]>([currentUserId]);
   const [winnerIds, setWinnerIds] = useState<string[]>([]);
+  // "ranked": classifica completa (giochi a punteggio), altrimenti solo chi ha vinto
+  const [mode, setMode] = useState<"winners" | "ranked">("winners");
+  const [positions, setPositions] = useState<Record<string, number>>({});
   const [notes, setNotes] = useState("");
 
   function togglePlayer(id: string) {
     const next = selected.includes(id) ? selected.filter((p) => p !== id) : [...selected, id];
     setSelected(next);
     setWinnerIds((prev) => prev.filter((w) => next.includes(w)));
+    setPositions((prev) => Object.fromEntries(Object.entries(prev).filter(([id, pos]) => next.includes(id) && pos <= next.length)));
   }
 
   function toggleWinner(id: string) {
@@ -51,13 +55,27 @@ export function MatchForm({
   }
 
   const selectedPlayers = players.filter((p) => selected.includes(p.id));
-  const canSubmit = gameId && selected.length >= 2 && winnerIds.length > 0 && !pending;
+  const rankedComplete = selected.every((id) => positions[id] !== undefined);
+  const canSubmit =
+    gameId &&
+    selected.length >= 2 &&
+    (mode === "ranked" ? rankedComplete : winnerIds.length > 0) &&
+    !pending;
 
   function submit(e: React.FormEvent) {
     e.preventDefault();
-    if (winnerIds.length === 0) return;
+    if (!canSubmit) return;
+    const ranked = mode === "ranked";
+    const best = ranked ? Math.min(...selected.map((id) => positions[id])) : 0;
     startTransition(async () => {
-      const res = await recordMatch({ gameId, playedAt, playerIds: selected, winnerIds, notes });
+      const res = await recordMatch({
+        gameId,
+        playedAt,
+        playerIds: selected,
+        winnerIds: ranked ? selected.filter((id) => positions[id] === best) : winnerIds,
+        positions: ranked ? selected.map((id) => positions[id]) : undefined,
+        notes,
+      });
       if (res.error) {
         toast.error(res.error);
         return;
@@ -130,12 +148,62 @@ export function MatchForm({
       </fieldset>
 
       <fieldset className="grid gap-3" disabled={selected.length < 2}>
-        <legend className="mb-3 text-sm font-medium">
-          2. Chi ha vinto?{" "}
-          <span className="text-muted-foreground">(anche più di uno, es. Avalon o giochi a squadre)</span>
-        </legend>
+        <legend className="mb-3 text-sm font-medium">2. Com&apos;è finita?</legend>
+        <div role="radiogroup" aria-label="Risultato" className="grid grid-cols-2 gap-1 rounded-xl border bg-muted p-1">
+          {(
+            [
+              ["winners", "Chi ha vinto"],
+              ["ranked", "Classifica"],
+            ] as const
+          ).map(([value, label]) => (
+            <button
+              key={value}
+              type="button"
+              role="radio"
+              aria-checked={mode === value}
+              onClick={() => setMode(value)}
+              className={cn(
+                "min-h-10 rounded-lg text-sm font-medium transition-colors",
+                "focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none",
+                mode === value ? "bg-background shadow-sm" : "text-muted-foreground hover:text-foreground",
+              )}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
         {selected.length < 2 ? (
           <p className="text-sm text-muted-foreground">Seleziona almeno 2 giocatori.</p>
+        ) : mode === "ranked" ? (
+          <ul className="grid gap-2">
+            {selectedPlayers.map((p) => (
+              <li key={p.id} className="flex items-center gap-3 rounded-xl border bg-card px-3 py-2">
+                <PlayerAvatar player={p} size="sm" />
+                <span className="min-w-0 flex-1 truncate text-sm font-medium">{p.display_name}</span>
+                {positions[p.id] === 1 && <Trophy className="size-4 text-amber-500" aria-hidden="true" />}
+                <select
+                  aria-label={`Posizione di ${p.display_name}`}
+                  value={positions[p.id] ?? ""}
+                  onChange={(e) =>
+                    setPositions((prev) => {
+                      const next = { ...prev };
+                      if (e.target.value) next[p.id] = Number(e.target.value);
+                      else delete next[p.id];
+                      return next;
+                    })
+                  }
+                  className="h-10 w-20 rounded-lg border border-input bg-background px-2 text-base tabular-nums outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 dark:bg-input/30"
+                >
+                  <option value="">–</option>
+                  {selectedPlayers.map((_, i) => (
+                    <option key={i} value={i + 1}>
+                      {i + 1}°
+                    </option>
+                  ))}
+                </select>
+              </li>
+            ))}
+          </ul>
         ) : (
           <div role="group" aria-label="Vincitori" className="flex flex-wrap gap-2">
             {selectedPlayers.map((p) => {

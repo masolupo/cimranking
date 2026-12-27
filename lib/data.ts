@@ -5,7 +5,7 @@ import { computeRatings, standings, type PlayerRating, type RatedMatch } from "@
 import type { LeaderboardRow, MatchRow, PlayerCard } from "@/lib/types";
 
 const MATCH_SELECT =
-  "id, played_at, created_at, created_by, notes, game:games(name, slug, cover_path), match_players(player_id), match_winners(player_id)";
+  "id, played_at, created_at, created_by, notes, game:games(name, slug, cover_path), match_players(player_id, position), match_winners(player_id)";
 
 /** Supabase restituisce al massimo 1000 righe per richiesta: si legge a pagine. */
 const PAGE = 1000;
@@ -15,7 +15,7 @@ type MatchResultRow = {
   game_id: string;
   played_at: string;
   created_at: string;
-  match_players: { player_id: string }[];
+  match_players: { player_id: string; position: number | null }[];
   match_winners: { player_id: string }[];
 };
 
@@ -31,7 +31,7 @@ const getRatings = cache(async (supabase: SupabaseClient) => {
   for (let from = 0; ; from += PAGE) {
     const { data, error } = await supabase
       .from("matches")
-      .select("id, game_id, played_at, created_at, match_players(player_id), match_winners(player_id)")
+      .select("id, game_id, played_at, created_at, match_players(player_id, position), match_winners(player_id)")
       .order("played_at")
       .order("created_at")
       .order("id")
@@ -46,6 +46,9 @@ const getRatings = cache(async (supabase: SupabaseClient) => {
         created_at: m.created_at,
         players: m.match_players.map((p) => p.player_id),
         winners: m.match_winners.map((p) => p.player_id),
+        positions: m.match_players.every((p) => p.position !== null)
+          ? Object.fromEntries(m.match_players.map((p) => [p.player_id, p.position as number]))
+          : undefined,
         weight: halfWeight.has(m.game_id) ? 0.5 : 1,
       });
     }

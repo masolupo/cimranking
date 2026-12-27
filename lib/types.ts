@@ -66,7 +66,7 @@ export type MatchRow = {
   created_by: string;
   notes: string | null;
   game: { name: string; slug: string; cover_path: string | null } | null;
-  match_players: { player_id: string }[];
+  match_players: { player_id: string; position: number | null }[];
   match_winners: { player_id: string }[];
 };
 

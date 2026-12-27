@@ -55,9 +55,11 @@ export function MatchList({
       {matches.map((m) => {
         const winnerIds = new Set(m.match_winners.map((w) => w.player_id));
         const winners = [...winnerIds].map((id) => players.get(id)).filter((p): p is PlayerCard => !!p);
+        const position = new Map(m.match_players.map((mp) => [mp.player_id, mp.position]));
         const others = m.match_players
           .map((mp) => players.get(mp.player_id))
-          .filter((p): p is PlayerCard => !!p && !winnerIds.has(p.id));
+          .filter((p): p is PlayerCard => !!p && !winnerIds.has(p.id))
+          .sort((a, b) => (position.get(a.id) ?? 99) - (position.get(b.id) ?? 99));
         const delta = (id: string) => deltas?.get(m.id)?.get(id)?.[eloScope];
 
         return (
@@ -99,6 +101,7 @@ export function MatchList({
                   contro
                   {others.map((p, i) => (
                     <span key={p.id}>
+                      {position.get(p.id) != null && <span className="tabular-nums">{position.get(p.id)}° </span>}
                       <Link href={`/profilo/${p.id}`} className="hover:underline">
                         {p.display_name}
                       </Link>{" "}

@@ -23,16 +23,26 @@ export async function recordMatch(input: {
   playedAt: string;
   playerIds: string[];
   winnerIds: string[];
+  /** posizione d'arrivo per giocatore, nello stesso ordine di playerIds (classifica completa) */
+  positions?: number[];
   notes: string;
 }): Promise<Result> {
   const { supabase } = await authed();
-  const { error } = await supabase.rpc("record_match", {
-    p_game_id: input.gameId,
-    p_played_at: input.playedAt,
-    p_player_ids: input.playerIds,
-    p_winner_ids: input.winnerIds,
-    p_notes: input.notes,
-  });
+  const { error } = input.positions
+    ? await supabase.rpc("record_match_ranked", {
+        p_game_id: input.gameId,
+        p_played_at: input.playedAt,
+        p_player_ids: input.playerIds,
+        p_positions: input.positions,
+        p_notes: input.notes,
+      })
+    : await supabase.rpc("record_match", {
+        p_game_id: input.gameId,
+        p_played_at: input.playedAt,
+        p_player_ids: input.playerIds,
+        p_winner_ids: input.winnerIds,
+        p_notes: input.notes,
+      });
   if (error) return { error: error.message };
   revalidatePath("/", "layout");
   return { success: "Partita registrata!" };
