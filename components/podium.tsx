@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PlayerAvatar } from "@/components/player-avatar";
+import { PlayerName } from "@/components/player-name";
 import { TitlePlate } from "@/components/title-plate";
 import type { LeaderboardRow } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -32,13 +33,6 @@ const STEPS = {
   },
 };
 
-/** Versione compatta (home): gradini più bassi e avatar più piccoli. */
-const SMALL = {
-  1: { height: "h-20", avatar: "md" as AvatarSize },
-  2: { height: "h-14", avatar: "sm" as AvatarSize },
-  3: { height: "h-10", avatar: "sm" as AvatarSize },
-};
-
 /** Avatar un po' più piccoli quando più giocatori condividono lo stesso gradino. */
 const SHRINK: Record<AvatarSize, AvatarSize> = { lg: "mdl", mdl: "md", md: "sm", sm: "sm" };
 
@@ -47,8 +41,7 @@ const SHRINK: Record<AvatarSize, AvatarSize> = { lg: "mdl", mdl: "md", md: "sm",
  * Chi è a pari merito (stessi punti) sta sullo stesso gradino, uno accanto all'altro;
  * il gradino si allarga in proporzione.
  */
-export function Podium({ rows, size = "default" }: { rows: LeaderboardRow[]; size?: "default" | "sm" }) {
-  const small = size === "sm";
+export function Podium({ rows }: { rows: LeaderboardRow[] }) {
   // sul podio solo chi è in classifica (non chi è ancora in valutazione)
   if (rows.filter((r) => r.rank !== null).length < 2) return null;
 
@@ -57,18 +50,18 @@ export function Podium({ rows, size = "default" }: { rows: LeaderboardRow[]; siz
     .filter((p) => p.group.length > 0);
 
   return (
-    <section aria-label="Podio" className={small ? "mb-4 pt-6" : "mb-8 pt-10"}>
-      <ol className={cn("mx-auto flex items-end", small ? "max-w-sm gap-2" : "max-w-xl gap-2 sm:gap-4")}>
+    <section aria-label="Podio" className="-mx-2 mb-8 pt-10 sm:mx-0">
+      <ol className="mx-auto flex max-w-xl items-end gap-1.5 sm:gap-4">
         {places.map(({ place, group }) => (
-          <Step key={place} place={place} group={group} small={small} />
+          <Step key={place} place={place} group={group} />
         ))}
       </ol>
     </section>
   );
 }
 
-function Step({ place, group, small }: { place: Place; group: LeaderboardRow[]; small: boolean }) {
-  const s = small ? { ...STEPS[place], ...SMALL[place] } : STEPS[place];
+function Step({ place, group }: { place: Place; group: LeaderboardRow[] }) {
+  const s = STEPS[place];
   const shared = group.length > 1;
   const avatar = group.length > 2 ? SHRINK[SHRINK[s.avatar]] : shared ? SHRINK[s.avatar] : s.avatar;
 
@@ -79,50 +72,41 @@ function Step({ place, group, small }: { place: Place; group: LeaderboardRow[]; 
       style={{ flex: `${Math.min(group.length, 3)} 1 0%` }}
       aria-label={`${place}° posto${shared ? " a pari merito" : ""}`}
     >
-      <div className={cn("flex w-full min-w-0 flex-col items-center", small ? "mb-2 gap-1" : "mb-3 gap-1.5")}>
-        <div className={cn("flex w-full min-w-0 flex-wrap items-end justify-center", small ? "gap-x-1.5 gap-y-2" : "gap-x-2 gap-y-3")}>
+      <div className="mb-3 flex w-full min-w-0 flex-col items-center gap-1.5">
+        <div className="flex w-full min-w-0 flex-wrap items-end justify-center gap-x-1.5 gap-y-3 sm:gap-x-2">
           {group.map((row) => (
             <Link
               key={row.player_id}
               href={`/profilo/${row.player_id}`}
               className={cn(
-                "podium-player group flex min-w-0 flex-col items-center text-center",
-                shared ? "max-w-[6.5rem] flex-1 basis-0" : "max-w-full",
-                small ? "gap-1" : "gap-2",
+                "podium-player group flex min-w-0 flex-col items-center gap-2 text-center",
+                shared ? "max-w-[6.5rem] flex-1 sm:max-w-[9rem] basis-0" : "w-full",
                 place === 1 && "podium-winner",
               )}
             >
               <PlayerAvatar player={row} size={avatar} />
               <span className="w-full min-w-0">
-                <span
+                <PlayerName
+                  name={row.display_name}
                   className={cn(
-                    "block truncate font-heading font-semibold group-hover:underline",
-                    small || shared ? "text-xs sm:text-sm" : place === 1 ? "text-base sm:text-lg" : "text-sm sm:text-base",
+                    "font-heading font-semibold group-hover:underline",
+                    shared ? "text-xs sm:text-sm" : place === 1 ? "text-base sm:text-lg" : "text-sm sm:text-base",
                   )}
-                >
-                  {row.display_name}
-                </span>
+                />
                 {row.title && (
                   <TitlePlate
                     title={row.title}
                     variant={row.title_style}
-                    className={cn(
-                      "mt-1",
-                      shared
-                        ? "px-[0.7em] text-[0.5rem] tracking-normal sm:text-[0.55rem]"
-                        : small
-                          ? "text-[0.55rem]"
-                          : "text-[0.55rem] sm:text-[0.68rem]",
-                    )}
+                    className="mt-1 text-[0.62rem] sm:text-[0.68rem]"
                   />
                 )}
               </span>
             </Link>
           ))}
         </div>
-        <span className={cn("podium-player tabular-nums text-muted-foreground", small ? "text-xs" : "text-sm")}>
+        <span className="podium-player text-sm tabular-nums text-muted-foreground">
           <span className="font-bold text-foreground">{group[0].points}</span> Elo
-          {shared && !small && <span className="ml-1">· pari merito</span>}
+          {shared && <span className="ml-1 hidden sm:inline">· pari merito</span>}
         </span>
       </div>
       <div
@@ -134,7 +118,7 @@ function Step({ place, group, small }: { place: Place; group: LeaderboardRow[]; 
         )}
         style={{ animationDelay: place === 1 ? "0.25s" : place === 2 ? "0.1s" : "0s" }}
       >
-        <span className={cn("font-heading font-black drop-shadow-sm", small ? "text-lg" : "text-3xl sm:text-4xl")}>
+        <span className="font-heading text-3xl font-black drop-shadow-sm sm:text-4xl">
           {s.label}
         </span>
         {place === 1 && <span aria-hidden="true" className="podium-shine" />}

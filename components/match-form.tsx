@@ -6,6 +6,7 @@ import { Check, Trophy } from "lucide-react";
 import { toast } from "sonner";
 import { recordMatch } from "@/app/actions";
 import { PlayerAvatar } from "@/components/player-avatar";
+import { PlayerName } from "@/components/player-name";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -139,7 +140,7 @@ export function MatchForm({
                 )}
               >
                 <PlayerAvatar player={p} size="sm" />
-                <span className="truncate">{p.display_name}</span>
+                <PlayerName name={p.display_name} className="flex-1" />
                 {on && <Check className="absolute top-1.5 right-1.5 size-4 text-primary" aria-hidden="true" />}
               </button>
             );
@@ -179,7 +180,7 @@ export function MatchForm({
             {selectedPlayers.map((p) => (
               <li key={p.id} className="flex items-center gap-3 rounded-xl border bg-card px-3 py-2">
                 <PlayerAvatar player={p} size="sm" />
-                <span className="min-w-0 flex-1 truncate text-sm font-medium">{p.display_name}</span>
+                <PlayerName name={p.display_name} className="flex-1 text-sm font-medium" />
                 {positions[p.id] === 1 && <Trophy className="size-4 text-amber-500" aria-hidden="true" />}
                 <select
                   aria-label={`Posizione di ${p.display_name}`}

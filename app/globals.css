@@ -476,10 +476,9 @@
     background: linear-gradient(180deg, #fff1b8 0%, #f6c445 38%, #d99a1e 62%, #f3c14a 100%);
     color: #3d2600;
     font-weight: 800;
-    font-size: 0.68rem;
-    line-height: 1.2;
+    line-height: 1.3;
     letter-spacing: 0.04em;
-    text-align: center;
+    white-space: nowrap;
     text-transform: uppercase;
     text-shadow: 0 1px 0 rgb(255 255 255 / 0.5);
     box-shadow:
@@ -501,12 +500,6 @@
   }
   .title-plate::before { left: 0.38em; }
   .title-plate::after { right: 0.38em; }
-  /* se lo spazio non basta il titolo va su più righe bilanciate, mai tagliato */
-  .title-plate-text {
-    min-width: 0;
-    overflow-wrap: anywhere;
-    text-wrap: balance;
-  }
   .title-plate-shine {
     position: absolute;
     inset: 0;

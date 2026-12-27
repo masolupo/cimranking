@@ -24,7 +24,8 @@ function initials(name: string) {
     .split(/\s+/)
     .filter(Boolean)
     .slice(0, 2)
-    .map((w) => w[0]?.toUpperCase())
+    // prima lettera o cifra; un nome di sole emoji usa la prima emoji intera
+    .map((w) => (w.match(/[\p{L}\p{N}]/u)?.[0] ?? [...w][0]).toUpperCase())
     .join("");
 }
 

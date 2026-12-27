@@ -7,6 +7,7 @@ import { CoinBadge } from "@/components/coin-badge";
 import { MatchList } from "@/components/match-list";
 import { SectionTitle } from "@/components/page-header";
 import { PlayerAvatar } from "@/components/player-avatar";
+import { PlayerName } from "@/components/player-name";
 import { ProfileForm } from "@/components/profile-form";
 import { TitlePlate } from "@/components/title-plate";
 import { requireProfile } from "@/lib/auth";
@@ -62,8 +63,8 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
         <AvatarLightbox src={publicImageUrl("avatars", player.avatar_url)} name={player.display_name} className="mt-6">
           <PlayerAvatar player={player} size="lg" />
         </AvatarLightbox>
-        <div className="min-w-0 flex-1">
-          <h1 className="font-heading text-3xl font-bold tracking-tight">{player.display_name}</h1>
+        <div className="w-full min-w-0 sm:w-auto sm:flex-1">
+          <h1 className="font-heading text-3xl font-bold tracking-tight"><PlayerName name={player.display_name} /></h1>
           {player.title && <TitlePlate title={player.title} variant={player.title_style} className="mt-2 text-xs" />}
         </div>
         <CoinBadge amount={player.coins} className="px-4 py-2 text-base" />

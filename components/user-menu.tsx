@@ -4,6 +4,7 @@ import Link from "next/link";
 import { LogOut, Palette, User } from "lucide-react";
 import { InstallAppItem } from "@/components/install-app-item";
 import { PlayerAvatar } from "@/components/player-avatar";
+import { PlayerName } from "@/components/player-name";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -28,7 +29,7 @@ export function UserMenu({ me }: { me: PlayerCard }) {
       <DropdownMenuContent align="end" className="w-52">
         <DropdownMenuGroup>
           <DropdownMenuLabel>
-            <span className="block truncate font-semibold text-foreground">{me.display_name}</span>
+            <PlayerName name={me.display_name} className="font-semibold text-foreground" />
           </DropdownMenuLabel>
         </DropdownMenuGroup>
         <DropdownMenuSeparator />

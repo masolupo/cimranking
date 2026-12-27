@@ -1,11 +1,10 @@
 import Link from "next/link";
-import { ArrowRight, Plus } from "lucide-react";
+import { Plus } from "lucide-react";
 import { CoinBadge, CoinIcon } from "@/components/coin-badge";
-import { LeaderboardTable } from "@/components/leaderboard-table";
 import { MatchList } from "@/components/match-list";
 import { SectionTitle } from "@/components/page-header";
 import { PlayerAvatar } from "@/components/player-avatar";
-import { Podium } from "@/components/podium";
+import { PlayerName } from "@/components/player-name";
 import { TitlePlate } from "@/components/title-plate";
 import { buttonVariants } from "@/components/ui/button";
 import { requireProfile } from "@/lib/auth";
@@ -34,18 +33,18 @@ export default async function HomePage() {
           <PlayerAvatar player={me} size="mdl" />
         </Link>
         <div className="min-w-0 flex-1">
-          <h1 className="truncate font-heading text-3xl font-bold tracking-tight">
-            {me.display_name}
+          <h1 className="font-heading text-3xl font-bold tracking-tight">
+            <PlayerName name={me.display_name} />
           </h1>
           {me.title && <TitlePlate title={me.title} variant={me.title_style} className="mt-1" />}
           <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-muted-foreground">
             {myRow ? (
               <>
                 {myRow.rank ? (
-                  <span>
+                  <Link href="/classifica" className="hover:underline">
                     <strong className="text-foreground">{myRow.rank}°</strong> in classifica
                     {tiedWith > 0 && " (pari merito)"}
-                  </span>
+                  </Link>
                 ) : (
                   <span>
                     In valutazione ({myRow.played}/{RATING.minMatches} partite)
@@ -85,25 +84,10 @@ export default async function HomePage() {
         </Link>
       </div>
 
-      <div className="grid gap-8 lg:grid-cols-2">
-        <section>
-          <SectionTitle
-            action={
-              <Link href="/classifica" className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
-                Tutta la classifica <ArrowRight className="size-4" />
-              </Link>
-            }
-          >
-            Classifica generale
-          </SectionTitle>
-          <Podium rows={leaderboard} size="sm" />
-          <LeaderboardTable rows={leaderboard.slice(0, 5)} />
-        </section>
-        <section>
-          <SectionTitle>Ultime partite</SectionTitle>
-          <MatchList matches={matches} players={playersById(players)} canDelete={profile.is_admin} deltas={deltas} />
-        </section>
-      </div>
+      <section>
+        <SectionTitle>Ultime partite</SectionTitle>
+        <MatchList matches={matches} players={playersById(players)} canDelete={profile.is_admin} deltas={deltas} />
+      </section>
     </>
   );
 }

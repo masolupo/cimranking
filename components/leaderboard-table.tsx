@@ -9,7 +9,7 @@ const MEDALS = [
   "bg-amber-700 text-amber-50",
 ];
 
-const GRID = "grid grid-cols-[2rem_1fr_3.5rem] sm:grid-cols-[2.5rem_1fr_4rem_4rem_4rem_4rem]";
+const GRID = "grid grid-cols-[1.75rem_1fr_3rem] sm:grid-cols-[2.5rem_1fr_4rem_4rem_4rem_4rem]";
 
 export function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
   if (rows.length === 0) {
@@ -68,7 +68,7 @@ export function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
                 <span className="hidden text-right tabular-nums text-muted-foreground sm:block">
                   {row.win_rate}%
                 </span>
-                <span className="col-span-2 col-start-2 pl-12 text-xs text-muted-foreground sm:hidden">
+                <span className="col-span-2 col-start-2 pt-1 pl-11 text-xs text-muted-foreground sm:hidden">
                   {row.wins} vittorie · {pending ? `${row.played}/${RATING.minMatches}` : row.played} partite ·{" "}
                   {row.win_rate}%
                 </span>

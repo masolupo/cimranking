@@ -5,6 +5,7 @@ import { ArrowDown, ArrowUp, Check, Eye, EyeOff, Minus, Plus } from "lucide-reac
 import { toast } from "sonner";
 import { finishImpostorRound, startImpostorRound } from "@/app/actions";
 import { PlayerAvatar } from "@/components/player-avatar";
+import { PlayerName } from "@/components/player-name";
 import { Button } from "@/components/ui/button";
 import { defaultImpostors, maxImpostors, pickImpostors } from "@/lib/impostor";
 import type { PlayerCard } from "@/lib/types";
@@ -162,7 +163,7 @@ export function ImpostorGame({ players, currentUserId }: { players: PlayerCard[]
         <div className="grid gap-6 text-center">
           <div className="flex flex-col items-center gap-3">
             {p && <PlayerAvatar player={p} size="lg" />}
-            <p className="font-heading text-2xl font-semibold">{p?.display_name}</p>
+            <PlayerName name={p?.display_name ?? ""} className="w-full font-heading text-2xl font-semibold" />
           </div>
           {shown ? (
             <div className="grid gap-2 rounded-2xl border bg-card px-4 py-8">
@@ -216,7 +217,7 @@ export function ImpostorGame({ players, currentUserId }: { players: PlayerCard[]
                 <li key={id} className="flex items-center gap-3 rounded-xl border bg-card px-3 py-2">
                   <span className="w-5 text-center text-sm font-semibold text-muted-foreground">{i + 1}</span>
                   {p && <PlayerAvatar player={p} size="sm" />}
-                  <span className="min-w-0 flex-1 truncate text-sm font-medium">{p?.display_name}</span>
+                  <PlayerName name={p?.display_name ?? ""} className="flex-1 text-sm font-medium" />
                 </li>
               );
             })}
@@ -288,7 +289,7 @@ export function ImpostorGame({ players, currentUserId }: { players: PlayerCard[]
                 )}
               >
                 <PlayerAvatar player={p} size="sm" />
-                <span className="truncate">{p.display_name}</span>
+                <PlayerName name={p.display_name} className="flex-1" />
                 {on && <Check className="absolute top-1.5 right-1.5 size-4 text-primary" aria-hidden="true" />}
               </button>
             );
@@ -309,7 +310,7 @@ export function ImpostorGame({ players, currentUserId }: { players: PlayerCard[]
                 <li key={id} className="flex items-center gap-3 rounded-xl border bg-card px-3 py-2">
                   <span className="w-5 text-center text-sm font-semibold text-muted-foreground">{i + 1}</span>
                   <PlayerAvatar player={p} size="sm" />
-                  <span className="min-w-0 flex-1 truncate text-sm font-medium">{p.display_name}</span>
+                  <PlayerName name={p.display_name} className="flex-1 text-sm font-medium" />
                   <Button
                     type="button"
                     variant="ghost"
