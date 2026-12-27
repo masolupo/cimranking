@@ -120,8 +120,9 @@ export const winnerOnly: Model = (teams) => {
  *   squadra dei perdenti.
  * - hanno vinto tutti (cooperativo): la partita conta tra le giocate ma il
  *   punteggio non cambia.
- * - classifica completa (giochi a punteggio): ognuno è confrontato con tutti
- *   secondo il piazzamento, quindi arrivare secondi vale più che arrivare ultimi.
+ * - classifica completa (giochi a punteggio): duelli 1 contro 1 fra tutte le
+ *   coppie secondo il piazzamento, in media: il secondo prende meno del primo
+ *   ma più del terzo, e così via.
  */
 export function applyMatch(table: Map<string, PlayerRating>, match: RatedMatch) {
   const players = [...new Set(match.players)];
@@ -142,12 +143,26 @@ export function applyMatch(table: Map<string, PlayerRating>, match: RatedMatch) 
   let groups: string[][];
   let updated: Rating[][];
   if (ranked) {
-    // classifica completa: ognuno per conto suo, col suo piazzamento (pari merito ammessi)
+    // classifica completa ("Elo a più giocatori"): ogni coppia è un duello 1 contro 1
+    // (chi è arrivato davanti vince, stessa posizione = pareggio) e ognuno prende la
+    // media dei suoi duelli. Così il distacco fra un posto e l'altro è regolare e una
+    // partita in tanti non pesa più di una normale.
     groups = players.map((id) => [id]);
-    updated = rate(
-      groups.map((ids) => ids.map(current)),
-      { rank: players.map((id) => pos[id]) },
-    );
+    const start = players.map(current);
+    const sum = players.map(() => ({ mu: 0, sigma: 0 }));
+    for (let i = 0; i < players.length; i++) {
+      for (let j = i + 1; j < players.length; j++) {
+        const [[a], [b]] = rate([[start[i]], [start[j]]], { rank: [pos[players[i]], pos[players[j]]] });
+        sum[i].mu += a.mu - start[i].mu;
+        sum[i].sigma += a.sigma - start[i].sigma;
+        sum[j].mu += b.mu - start[j].mu;
+        sum[j].sigma += b.sigma - start[j].sigma;
+      }
+    }
+    const duels = players.length - 1;
+    updated = start.map((r, i) => [
+      rating({ mu: r.mu + sum[i].mu / duels, sigma: r.sigma + sum[i].sigma / duels }),
+    ]);
   } else {
     groups = winners.length === 1 ? [winners, ...losers.map((id) => [id])] : [winners, losers];
     updated = rate(
