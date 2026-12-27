@@ -1,0 +1,959 @@
+Cane|migliore amico|abbaia|guinzaglio|pelo
+Gatto|fa le fusa|miagola|graffia|baffi
+Criceto|ruota|roditore piccolo|guance piene|gabbietta
+Coniglio|orecchie lunghe|carota|salta|coda corta
+Pappagallo|ripete le parole|colorato|becco curvo|tropici
+Cavallo|galoppa|scuderia|criniera|sella
+Asino|testardo|orecchie lunghe|grigio|fattoria
+Mucca|latte|prato|macchie|fattoria
+Toro|corna|arena|rosso|forte
+Pecora|lana|bianca|contare|gregge
+Capra|formaggio|corna|montagna|barba
+Maiale|fango|rosa|salame|fattoria
+Gallina|uova|pollaio|piume|fattoria
+Gallo|mattina|cresta|sveglia|fattoria
+Pulcino|giallo|piccolo|uovo|pasqua
+Anatra|lago|becco|nuota|piume
+Tacchino|ringraziamento|arrosto|america|panino
+Pavone|coda|colori|piume|vanitoso
+Piccione|città|piazza|briciole|sporca
+Cuccia|casa del cane|riposo|piccola|cortile
+Guinzaglio|passeggiata|cane|corda|collare
+Osso|cane|scheletro|bianco|duro
+Fattoria|animali|campagna|contadino|stalla
+Contadino|campi|raccolto|zappa|terra
+Trattore|campi|ruote grandi|contadino|motore
+Spaventapasseri|campo|paglia|cappello|uccelli
+Latte|mucca|bianco|colazione|bottiglia
+Uovo|guscio|tuorlo|gallina|frittata
+Miele|api|dolce|vasetto|orso
+Lana|pecora|maglione|gomitolo|tosatura
+Piuma|leggera|uccello|cuscino|penna
+Coda|dietro|animale|fila|muovere
+Baffi|gatto|viso|uomo|latte
+Veterinario|cura animali|clinica|vaccino|dottore
+Acquario|pesci|vetro|acqua|zodiaco
+Prosciutto|panino|maiale|melone|fette
+Salsiccia|maiale|carne|griglia|insaccato
+Girasole|giallo|campo|semi|alto
+Orto|verdure|zappa|giardino|contadino
+Mulino|farina|grano|ruota|vento
+Cowboy|cavallo|lazo|far west|cappello
+Carrozza|cavalli|principessa|ruote|nobile
+Slitta|neve|renne|natale|cani
+Renna|natale|corna|slitta|nord
+Cammello|gobba|deserto|sete|egitto
+Cinghiale|bosco|ragù|zanne|selvatico
+Leone|re della savana|criniera|ruggito|felino
+Tigre|strisce|felino|giungla|arancione
+Lupo|ulula|branco|bosco|luna
+Volpe|furba|coda|rossa|bosco
+Orso|miele|bosco|letargo|peluche
+Panda|bambù|bianco e nero|cina|goloso
+Koala|australia|albero|dorme|abbraccio
+Canguro|salta|marsupiale|tasca|australia
+Elefante|proboscide|zanne|grande|africa
+Rinoceronte|corno|africa|grigio|grosso
+Ippopotamo|fiume|bocca enorme|africa|grosso
+Giraffa|collo lungo|macchie|alta|foglie
+Zebra|strisce|savana|cavallo|bianco e nero
+Cervo|corna|bosco|bambi|natale
+Scimmia|banana|albero|salta|coda
+Gorilla|forte|africa|foresta|petto
+Bradipo|lento|albero|dorme|sudamerica
+Riccio|spine|palla|giardino|piccolo
+Scoiattolo|ghiande|coda folta|albero|salta
+Topo|formaggio|gatto|piccolo|coda
+Pipistrello|notturno|ali|grotta|vampiro
+Talpa|sotto terra|scava|cieca|tunnel
+Puzzola|odore|strisce|bianco e nero|scappare
+Fenicottero|rosa|una zampa|acqua|gonfiabile
+Balena|mare|enorme|spruzzo|pinocchio
+Delfino|intelligente|salta|mare|fischia
+Squalo|pinne|denti|mare|predatore
+Foca|mare|ghiaccio|baffi|pinne
+Tonno|scatoletta|mare|grosso|sushi
+Salmone|risale il fiume|rosa|affumicato|nord
+Medusa|mare|bruciore|trasparente|spiaggia
+Polpo|otto|tentacoli|mare|patate
+Granchio|spiaggia|di lato|pinze|scogli
+Aragosta|pinze|rossa|costosa|ristorante
+Gambero|rosa|mare|indietro|sushi
+Conchiglia|spiaggia|orecchio|mare|rumore
+Lumaca|guscio|bava|lenta|giardino
+Verme|terra|pesca|striscia|lungo
+Coccodrillo|denti|fiume|borsetta|verde
+Camaleonte|cambia colore|lingua lunga|occhi|lucertola
+Lucertola|muro|sole|coda|rettile
+Serpente|striscia|veleno|lingua|squame
+Tartaruga|guscio|lenta|longeva|rettile
+Rana|salta|stagno|gracida|verde
+Aquila|vola alto|artigli|montagna|america
+Gufo|notturno|occhi grandi|uh uh|saggezza
+Cigno|elegante|bianco|lago|collo
+Cicogna|neonati|nido|becco lungo|camino
+Gabbiano|mare|porto|pane|urla
+Pinguino|antartide|smoking|ghiaccio|non vola
+Struzzo|non vola|testa sotto terra|veloce|grande
+Rondine|primavera|nido|migrazione|coda a forbice
+Corvo|nero|sfortuna|vola|halloween
+Zanzara|punge|estate|ronza|sangue
+Mosca|fastidiosa|ali|estate|zuppa
+Farfalla|colorata|ali|bruco|fiori
+Ape|miele|pungiglione|fiori|regina
+Vespa|punge|giallo|nido|estate
+Formica|piccola|fila|briciole|lavoratrice
+Ragno|ragnatela|otto zampe|tessitore|paura
+Scorpione|pungiglione|deserto|coda|veleno
+Coccinella|puntini|rossa|portafortuna|giardino
+Grillo|canta|notte|saltello|estate
+Scarafaggio|cucina|nero|schifo|insetto
+Pulce|cane|salta|morso|piccola
+Pidocchio|testa|scuola|capelli|grattarsi
+Dinosauro|preistoria|giurassico|estinto
+Mela|albero|rossa|newton|torta
+Pera|giallo verde|succosa|albero|forma a goccia
+Banana|giallo|scimmia|buccia|tropicale
+Arancia|spremuta|vitamina C|agrume|spicchi
+Limone|acido|giallo|agrume|limonata
+Fragola|rossa|panna|semini|primavera
+Ciliegia|picciolo|rossa|nocciolo|primavera
+Pesca|estate|morbida|frutta|succo
+Uva|vino|grappolo|vendemmia|acini
+Anguria|estate|semi neri|rossa dentro|fetta
+Melone|prosciutto|estate|arancione dentro|dolce
+Kiwi|peloso|verde|vitamine|frutta
+Ananas|tropicale|ciuffo|pizza|spinoso
+Cocco|noce|latte|tropicale|spiaggia
+Avocado|toast|verde|messico|nocciolo
+Castagna|autunno|riccio|arrosto|bosco
+Noce|guscio|cervello|natale|schiaccianoci
+Pistacchio|verde|gelato|sicilia|guscio
+Carota|arancione|coniglio|radice|vista
+Patata|fritta|terra|forno|purè
+Pomodoro|rosso|sugo|salsa|insalata
+Cetriolo|verde|insalata|fresco|sott'aceto
+Melanzana|viola|parmigiana|ortaggio|spugnosa
+Peperoncino|piccante|rosso|fuoco|calabria
+Cipolla|piangere|strati|cucina|alito
+Aglio|alito|vampiri|cucina|spicchio
+Insalata|verde|ciotola|condire|contorno
+Zucca|halloween|arancione|autunno|risotto
+Fagiolo|zuppa|piccolo|messico|aria
+Pisello|verde|piccolo|zuppa|principessa
+Mais|pannocchia|pop corn|giallo|polenta
+Riso|chicchi|risaia|sushi|bianco
+Funghi|bosco|cappello|pizza|velenosi
+Tartufo|costoso|cane|bosco|odore
+Basilico|pesto|foglie|verde|aroma
+Menta|fresca|foglie|mojito|caramella
+Sale|bianco|mare|condimento|salino
+Pepe|macinare|nero|spezia|starnuto
+Zucchero|dolce|cubetto|canna|bianco
+Farina|polvere|pane|bianca|grano
+Olio|extravergine|oliva|condimento|bottiglia
+Burro|grasso|panetto|panna|spalmare
+Pane|forno|crosta|mollica|tavola
+Piadina|romagna|rotonda|prosciutto|ripiena
+Pasta|spaghetti|acqua bollente|italia|forno
+Spaghetti|lunghi|sottili|pomodoro|forchetta
+Lasagne|strati|besciamella|forno|ragù
+Gnocchi|patate|palline|sugo|morbidi
+Carbonara|uovo|guanciale|romana|spaghetti
+Pesto|genovese|basilico|pinoli|verde
+Risotto|riso|brodo|mantecato|milano
+Polenta|giallo|nord|montagna|cucchiaio
+Minestrone|verdure|zuppa|caldo|brodo
+Frittata|uova|padella|cipolle|girata
+Cotoletta|panata|milanese|fritta|carne
+Bistecca|carne|griglia|fiorentina|sangue
+Hamburger|panino|carne|fast food|macinato
+Polpette|palline|sugo|carne|nonna
+Pollo|arrosto|ali|coscia|pennuto
+Salame|affettato|stagionato|piccante|insaccato
+Toast|prosciutto|formaggio|piastra|bar
+Panino|pane|ripieno|pranzo|merenda
+Pizza|forno|napoli|fetta|sabato sera
+Tiramisù|mascarpone|caffè|savoiardi|cacao
+Cannolo|sicilia|ricotta|dolce|pasticceria
+Panettone|natale|milano|uvetta|canditi
+Biscotti|colazione|latte|croccanti|forno
+Ciambella|buco|colazione|soffice|dolce
+Cheesecake|formaggio|biscotto|americana|fragole
+Cornetto|colazione|bar|marmellata|sfoglia
+Brioche|colazione|sicilia|gelato|soffice
+Pancake|sciroppo d'acero|americano|colazione|pila
+Nutella|nocciole|cioccolato|vasetto|spalmabile
+Marmellata|frutta|vasetto|colazione|zucchero
+Cioccolato|cacao|tavoletta|dolce|fondente
+Caramella|zucchero|incarto|dolce|bambini
+Liquirizia|nera|calabria|dolce|radice
+Popcorn|cinema|mais|burro|scoppia
+Patatine|sacchetto|fritte|sale|croccanti
+Cereali|colazione|latte|ciotola|scatola
+Yogurt|latte|vasetto|fermentato|cucchiaino
+Gelato|cono|coppetta|estate|gusti
+Ghiacciolo|stecco|freddo|estate|limone
+Acqua|liquido|trasparente|sete|bottiglia
+Aranciata|bibita|bollicine|merenda|fresca
+Tè|tazza|foglie|inglese|infuso
+Camomilla|sera|rilassa|calda|dormire
+Caffè|espresso|tazzina|mattina|moka
+Cappuccino|schiuma|latte|colazione|bar
+Birra|schiuma|bionda|bar|germania
+Vino|uva|bottiglia|calice|cantina
+Champagne|bollicine|festa|tappo|lusso
+Spritz|aperitivo|arancione|estate|patatine
+Mojito|menta|cuba|spiaggia|ghiaccio
+Whisky|ghiaccio|scozia|forte|bicchiere
+Vodka|russia|trasparente|forte|discoteca
+Ghiaccio|freddo|cubetto|bicchiere|congelato
+Cannuccia|bicchiere|bere|bibita|plastica
+Tazza|colazione|manico|caffè|ceramica
+Bicchiere|vetro|acqua|brindisi|tavola
+Bottiglia|vetro|collo|tappo|liquido
+Brindisi|cin cin|bicchieri|festa|alzare
+Bar|caffè|bancone|mattina|amici
+Gelateria|coni|estate|gusti|fila
+Pizzeria|forno|tavoli|sabato sera|cartone
+Ristorante|menù|cameriere|cena|tavolo
+Mensa|pranzo|vassoio|scuola|fila
+McDonald's|panino|patatine|m gialla|fast food
+Grigliata|carne|brace|estate|amici
+Aperitivo|spritz|stuzzichini|sera|bar
+Colazione|mattina|latte|cornetto|inizio giornata
+Pranzo|mezzogiorno|primo|famiglia|pausa
+Merenda|pomeriggio|bambini|scuola|pane e nutella
+Cena|sera|tavola|famiglia|ultimo pasto
+Dieta|calorie|bilancia|peso|alimentazione
+Sushi|giappone|riso|pesce crudo|bacchette
+Kebab|panino|carne|notte|cipolla
+Paella|spagna|riso|padella|gamberi
+Taco|messico|piccante|croccante|mani
+Maionese|uova|salsa|bianca|patatine
+Ketchup|pomodoro|salsa|patatine|bottiglia
+Olive|verdi|nere|aperitivo|olio
+Parmigiano|formaggio|grana|stagionato|grattugia
+Mozzarella|latte|bufala|pizza|filante
+Gorgonzola|puzza|blu|formaggio|cremoso
+Pentola|cucina|acqua|coperchio|fornello
+Padella|cucina|manico|frittata|antiaderente
+Coltello|lama|affilato|cucina|tagliare
+Forchetta|tavola|spaghetti|punte|mano
+Cucchiaio|zuppa|ovale|minestra|posata
+Forno|cucina|cuocere|sportello|caldo
+Microonde|riscalda|piatto girevole|veloce|bip
+Tostapane|fette|pane|salta su|colazione
+Lavastoviglie|piatti|lavaggio|cucina|cestello
+Frigorifero|freddo|cibo|sportello|cucina
+Divano|salotto|cuscini|seduta|televisione
+Sedia|quattro gambe|tavolo|seduta|schienale
+Tavolo|pranzo|piano|quattro gambe|sedie
+Scrivania|studio|computer|cassetti|lavoro
+Libreria|libri|scaffali|mobile|studio
+Armadio|vestiti|ante|camera|appendiabiti
+Letto|dormire|materasso|cuscino|camera
+Materasso|dormire|molle|letto|morbido
+Cuscino|testa|piume|letto|divano
+Coperta|caldo|inverno|lana|divano
+Tappeto|pavimento|persiano|morbido|calpestare
+Tenda|finestra|tessuto|sipario|luce
+Finestra|vetro|aria|luce|casa
+Porta|entrare|maniglia|serratura|casa
+Chiave|serratura|porta|apri|mazzo
+Campanello|ingresso|suona|din don|citofono
+Citofono|ingresso|risponde|pulsanti|palazzo
+Ascensore|piani|bottoni|palazzo|su e giù
+Scala|gradini|piani|salire|ringhiera
+Balcone|fuori|piante|fiori|panni
+Giardino|prato|piante|fuori|casa
+Garage|auto|box|portone|attrezzi
+Cantina|vino|botti|sotterranea|fresca
+Soffitta|sopra|vecchie cose|polvere|tetto
+Tetto|tegole|sopra|pioggia|casa
+Camino|fuoco|legna|inverno|salotto
+Termosifone|caldo|inverno|tubo|calore
+Condizionatore|fresco|estate|telecomando|aria
+Ventilatore|estate|pale|aria|rumore
+Lampada|luce|comodino|lampadina|abat-jour
+Lampadina|luce|idea|vetro|avvitare
+Candela|cera|fiamma|romantica|torta
+Interruttore|luce|accendere|muro|click
+Presa|corrente|spina|muro|elettricità
+Bolletta|luce|gas|pagare|mensile
+Affitto|casa|mese|inquilino|pagare
+Condominio|palazzo|spese|assemblea|vicini
+Trasloco|scatoloni|casa nuova|furgone|spostare
+Scatola|cartone|coperchio|contenitore|regalo
+Specchio|riflesso|bagno|cornice|vetro
+Quadro|parete|cornice|dipinto|chiodo
+Fotografia|ricordo|stampata|cornice|scatto
+Sveglia|mattina|suona|comodino|ore
+Calendario|giorni|mese|parete|appuntare
+Pianta|verde|vaso|innaffiare|casa
+Cactus|spine|deserto|pianta grassa|poca acqua
+Pattumiera|rifiuti|cucina|sacchetto|pedale
+Scopa|pavimento|setole|pulire|manico
+Aspirapolvere|polvere|rumore|tubo|pulire
+Spugna|lavare|piatti|assorbe|giallo
+Sapone|lavare|mani|schiuma|barretta
+Lavatrice|bucato|oblò|detersivo|centrifuga
+Rubinetto|acqua|gira|goccia|lavandino
+Doccia|acqua|bagno|sapone|soffione
+Water|bagno|sciacquone|sedile|ceramica
+Bidet|bagno|italia|seduti|acqua
+Asciugamano|bagno|spugna|dopo la doccia|cotone
+Spazzolino|denti|setole|mattina|bagno
+Dentifricio|denti|tubetto|menta|schiuma
+Pettine|capelli|denti|pettinare|tasca
+Phon|capelli|aria calda|rumore|bagno
+Rasoio|barba|lama|schiuma|bagno
+Shampoo|capelli|schiuma|doccia|flacone
+Deodorante|ascelle|profumo|spray|sudore
+Profumo|odore|flacone|spruzzo|fragranza
+Termometro|febbre|temperatura|ascella|gradi
+Cerotto|ferita|pelle|medicazione|bambini
+Amaca|giardino|dondola|sonno|estate
+Ombrellone|spiaggia|ombra|estate|palo
+Piscina|nuoto|acqua|estate|tuffo
+Fontana|acqua|piazza|zampillo|monete
+Statua|marmo|piazza|scultura|immobile
+Igloo|ghiaccio|neve|casa|pinguini
+Camper|vacanza|ruote|viaggio|casa mobile
+Castello|torre|re|mura|antico
+Torre|alta|castello|campanile|piano
+Faro|mare|luce|costa|navi
+Ponte|fiume|attraversare|arco|strada
+Grattacielo|alto|città|vetro|piani
+Maglietta|estate|cotone|maniche corte|stampa
+Camicia|colletto|bottoni|stiro|ufficio
+Maglione|lana|inverno|collo|caldo
+Felpa|cappuccio|comoda|sportiva|tasca
+Giacca|cappotto leggero|tasche|cerniera|elegante
+Cappotto|inverno|lungo|caldo|bottoni
+Gonna|donna|gambe|corta|vento
+Pantaloni|gambe|cintura|tasche|vestito
+Jeans|denim|blu|tasche|cinque tasche
+Pigiama|notte|letto|comodo|divano
+Costume|mare|spiaggia|estate|bagno
+Bikini|due pezzi|spiaggia|estate|donna
+Mutande|sotto|elastico|cassetto|intimo
+Reggiseno|intimo|donna|coppe|spalline
+Calzini|piedi|scarpe|paio|cotone
+Sciarpa|collo|inverno|lana|lunga
+Cappello|testa|sole|falda|moda
+Guanti|mani|inverno|dita|lana
+Cravatta|collo|nodo|uomo|elegante
+Cintura|pantaloni|fibbia|cuoio|fianchi
+Grembiule|cucina|sporco|scuola|davanti
+Corona|re|oro|testa|gioielli
+Maschera|volto|carnevale|nascondere|occhi
+Parrucca|capelli finti|travestimento|testa|clown
+Scarpe|piedi|suola|lacci|paio
+Tacchi|donna|alti|dolore|festa
+Infradito|spiaggia|estate|mare|ciabatta
+Pantofole|casa|morbide|inverno|piedi
+Stivali|inverno|alti|pioggia|cuoio
+Pattini|ghiaccio|rotelle|lama|ruote
+Zaino|spalle|scuola|viaggio|cerniere
+Valigia|viaggio|ruote|vestiti|partenza
+Portafoglio|soldi|carte|tasca|banconote
+Ombrello|pioggia|manico|aperto|bastone
+Occhiali|vista|lenti|naso|montatura
+Orologio|polso|ore|lancette|cinturino
+Bracciale|polso|gioiello|oro|catenina
+Collana|collo|gioiello|perle|catena
+Anello|dito|gioiello|oro|fede
+Orecchini|orecchie|gioiello|pendenti|buchi
+Oro|prezioso|giallo|gioiello|lingotto
+Diamante|anello|costoso|brillante|ladro
+Rossetto|labbra|trucco|rosso|colore
+Smalto|unghie|colore|pennellino|manicure
+Ceretta|peli|cera|estetista|dolore
+Parrucchiere|capelli|taglio|forbici|salone
+Barba|peli|viso|uomo|rasare
+Tatuaggio|pelle|inchiostro|disegno|ago
+Trucco|viso|colore|donna|pennello
+Massaggio|muscoli|relax|mani|olio
+Sauna|caldo|sudore|legno|asciugamano
+Modella|moda|sfilata|belle|foto
+Saldi|sconti|negozi|stagione|cartelli
+Bottone|camicia|filo|asola|chiudere
+Ago|cucire|filo|pungere|cruna
+Computer|schermo|lavoro|internet|scrivania
+Tastiera|tasti|digitare|computer
+Mouse|clic|scrivania|cursore
+Stampante|carta|inchiostro|ufficio
+Cuffie|musica|orecchie|cavo
+Microfono|voce|registrare|karaoke
+Telefono|chiamare|squilla|numero
+Tablet|schermo|touch|cartoni|divano
+Caricabatterie|cavo|presa|batteria
+Batteria|telefono|scarica|energia|pila
+Wifi|internet|senza fili|password
+Internet|rete|navigare|mondo
+Password|accesso|segreta|dimenticata
+Email|posta|messaggio|allegato
+Messaggio|testo|inviare|chat
+Emoji|faccina|messaggi|giallo
+Videochiamata|vedersi|schermo|camera
+Virus|computer|malattia|contagio|piccolo
+Hacker|computer|sistemi|codici
+Robot|macchina|metallo|automatico
+Drone|vola|telecomando|elica
+Telecomando|televisione|pulsanti|pile
+Televisore|schermo|programmi|salotto
+Radio|musica|frequenza|notizie
+Selfie|autoscatto|telefono|braccio
+Instagram|foto|storie|like
+Facebook|amici|bacheca|social
+TikTok|video brevi|balletti|social
+YouTube|video|canale|iscritti
+WhatsApp|chat|verde|messaggi
+Netflix|serie|streaming|abbonamento
+Spotify|musica|playlist|streaming
+Amazon|acquisti|pacco|online
+Google|ricerca|motore|mappe
+Influencer|social|sponsor|seguaci
+Meme|immagine divertente|virale|internet
+Podcast|audio|puntate|ascoltare
+Pubblicità|annuncio|sponsor|spot
+Calcolatrice|numeri|tasti|conti
+Navigatore|strada|gps|voce
+Bancomat|prelievo|carta|pin
+Telecamera|sorveglianza|registra|sicurezza
+Allarme|suona|ladri|sirena
+Laser|luce|raggio|puntatore
+Telescopio|stelle|lontano|lente|notte
+Microscopio|piccolo|laboratorio|lente|scienza
+Videogioco|console|schermo|joystick
+PlayStation|sony|console|joystick
+Nintendo|mario|console|giapponese
+Pokémon|mostriciattoli|palle|allenatore
+Tetris|blocchi|incastro|righe|anni 80
+Minecraft|cubi|costruire|creeper
+Fortnite|battle royale|ballo|costruzioni
+Flipper|palline|sala giochi|luci
+Biliardino|calcio balilla|omini|manopole
+Freccette|bersaglio|pub|punteggio
+Bowling|birilli|palla|pista
+Biliardo|stecca|palline|panno
+Casinò|roulette|fiches|gioco d'azzardo
+Roulette|numeri|pallina|casinò
+Poker|carte|texas|fiches
+Dadi|numeri|lancio|sei facce
+Briscola|carte|semi|bar
+Uno|carte|colori|più quattro|amici
+Tombola|numeri|cartelle|natale
+Monopoly|banca|proprietà|dadi
+Risiko|carte|carri armati|conquista
+Dama|pedine|scacchiera|saltare
+Scacchi|re|regina|cavallo|bianco e nero
+Cruciverba|definizioni|caselle|parole
+Sudoku|numeri|griglia|nove
+Puzzle|pezzi|incastro|immagine
+Lego|mattoncini|costruire|danese
+Aquilone|vento|filo|volare
+Trottola|gira|filo|bambini
+Scivolo|parco giochi|discesa|bambini
+Altalena|parco giochi|dondola|catene
+Giostra|luna park|gira|cavalli
+Bambola|bambina|vestiti|giocattolo
+Barbie|bambola|bionda|rosa
+Orsacchiotto|peluche|bambino|abbraccio
+Palloncino|aria|festa|gonfiare
+Coriandoli|carnevale|colorati|lancio
+Regalo|pacco|fiocco|sorpresa
+Karaoke|microfono|cantare|testi
+Discoteca|musica|ballare|notte
+Dj|consolle|musica|dischi
+Teatro|palco|spettacolo|attori
+Cinema|film|sala|schermo
+Biglietto|ingresso|carta|cinema
+Regista|film|set|azione
+Attore|film|set|ruolo
+Oscar|statuetta|film|premio
+Pinocchio|naso|bugia|burattino
+Mago|bacchetta|trucchi|cappello
+Clown|naso rosso|circo|scarpe grandi
+Circo|tendone|clown|acrobati
+Calcio|pallone|porta|undici
+Pallavolo|rete|schiacciata|sei giocatori
+Rugby|ovale|mischia|meta
+Tennis|racchetta|rete|sinner|pallina
+Padel|racchetta|pareti|coppia
+Golf|buca|mazza|green
+Nuoto|piscina|bracciate|stile
+Tuffi|trampolino|salto|piscina
+Surf|onda|tavola|mare
+Sci|neve|montagna|piste
+Snowboard|tavola|neve|salti
+Maratona|42 chilometri|corsa|resistenza
+Ciclismo|bici|pedali|strada
+Caccia|fucile|bosco|selvaggina
+Karate|giapponese|cintura|calci
+Boxe|guantoni|ring|pugni
+Yoga|posizioni|respiro|tappetino
+Basket|canestro|palleggio|squadra
+Olimpiadi|cinque cerchi|medaglie|ogni quattro anni
+Mondiali|campionato|nazionali|calcio
+Scudetto|calcio|maglia|festa|campionato
+Gol|rete|pallone|esultanza
+Rigore|dischetto|portiere|penalty
+Fuorigioco|calcio|linea|arbitro|discussione
+Arbitro|fischietto|giudice|partita
+Fischietto|arbitro|soffio|suono
+Portiere|guanti|porta|parata
+Allenatore|panchina|squadra|tattica
+Panchina|riserve|campo|calcio
+Stadio|tifosi|campo|gradinate
+Tifoso|squadra|sciarpa|stadio
+Racchetta|tennis|corde|manico
+Salvagente|galleggia|mare|ciambella
+Bagnino|spiaggia|salvataggio|torretta
+Medaglia|premio|oro|podio
+Podio|primo secondo terzo|gradini|premiazione
+Palestra|pesi|allenamento|macchinari
+Casco|testa|protezione|moto
+Paracadute|lancio|cielo|telo|aereo
+Mongolfiera|palloncino gigante|fuoco|volo
+Skateboard|tavola|ruote|trick
+Monopattino|due ruote|manubrio|bambino
+Montagna|vetta|alpinista|neve
+Collina|dolce|vigneti|rilievo
+Grotta|buio|stalattiti|caverna
+Vulcano|lava|etna|montagna|esplosione
+Terremoto|tremare|paura|casa|scossa
+Fiume|acqua|corrente|foce
+Cascata|salto|acqua|rumore
+Lago|acqua|barche|montagna
+Mare|onde|sale|sabbia
+Onda|mare|surf|schiuma
+Spiaggia|sabbia|ombrellone|sole
+Scoglio|mare|roccia|pesca
+Isola|mare|circondata|naufrago
+Deserto|sabbia|caldo|cammello
+Giungla|fitta|liane|tropicale
+Bosco|alberi|funghi|sentiero
+Mappa|strade|territorio|orientarsi
+Bussola|nord|ago|orientarsi
+Sole|giorno|caldo|luce
+Luna|notte|crateri|fasi
+Stella|notte|brilla|cielo
+Nuvola|bianca|cielo|pioggia
+Pioggia|gocce|ombrello|nuvole
+Temporale|tuoni|lampi|pioggia
+Fulmine|lampo|cielo|elettricità
+Neve|bianca|inverno|fiocchi
+Nebbia|poca visibilità|pianura|mattina
+Vento|capelli|forte|aria|ombrello
+Tornado|vortice|america|distruzione
+Arcobaleno|colori|pioggia|sole
+Alba|mattina|sole|presto|cielo
+Tramonto|sera|sole|rosso
+Notte|buio|dormire|stelle
+Estate|caldo|vacanze|giugno
+Inverno|freddo|neve|dicembre
+Autunno|foglie|vendemmia|settembre
+Primavera|fiori|marzo|risveglio
+Petrolio|benzina|nero|pozzo
+Miniera|oro|carbone|buio|nani
+Pozzo|acqua|profondo|secchio
+Sabbia|spiaggia|granelli|clessidra
+Fango|sporco|pioggia|stivali
+Erba|verde|prato|calcio|tagliare
+Foglia|albero|verde|autunno
+Ramo|albero|foglie|spezzare
+Seme|pianta|terra|piccolo
+Nido|uccelli|uova|ramo
+Ragnatela|ragno|angolo|fili
+Impronta|piede|orme|sabbia
+Eco|montagna|voce|ripetere|vuoto
+Rosa|spine|profumo|san valentino|rosso
+Margherita|petali|m'ama non m'ama|prato
+Tulipano|olanda|fiore|colori|primavera
+Mimosa|festa della donna|giallo|marzo|ramo
+Lavanda|viola|profumo|campo|armadio
+Bambù|panda|canna|verde|cina
+Palma|spiaggia|vacanza|cocco|tropici
+Quercia|albero|grande|ghiande|bosco
+Albero|foglie|tronco|ombra|natale
+Presepe|natale|capanna|pastori
+Giardiniere|piante|giardino|forbici
+Parco|alberi|panchine|passeggiata
+Quadrifoglio|fortuna|irlanda|quattro foglie
+Ortica|punge|prato|bruciore
+Medico|camice|ospedale|visita
+Infermiere|ospedale|siringa|turni
+Dentista|denti|trapano|poltrona
+Psicologo|terapia|divano|parlare
+Maestra|elementari|bambini|aula
+Bidello|scuola|campanella|pulizie
+Scienziato|laboratorio|esperimenti|camice
+Avvocato|processo|toga|difesa
+Giudice|sentenza|martelletto|tribunale
+Poliziotto|divisa|manette|pattuglia
+Carabiniere|divisa|caserma|arma
+Pompiere|sirena|idrante|fuoco
+Soldato|esercito|divisa|arma
+Hostess|aereo|cabina|annunci
+Tassista|taxi|corsa|tassametro
+Camionista|camion|strada|lunghe distanze
+Postino|lettere|bicicletta|cassetta
+Meccanico|officina|motore|chiave
+Elettricista|fili|corrente|cacciavite
+Idraulico|tubi|perdita|rubinetti
+Muratore|mattoni|cemento|cantiere
+Falegname|legno|sega|mobili
+Imbianchino|pittura|pennello|pareti
+Pescatore|rete|barca|mare
+Architetto|progetti|disegni|case
+Fotografo|scatti|luce|matrimonio|sorridere
+Giornalista|articoli|notizie|intervista
+Scrittore|libri|romanzi|penna
+Ballerina|danza|punte|palco
+Pittore|tela|pennelli|colori
+Tatuatore|aghi|inchiostro|pelle
+Cuoco|cucina|pentole|menu
+Pizzaiolo|forno|impasto|pala
+Barista|caffè|bancone|cappuccino
+Cameriere|tavoli|vassoio|ordine
+Macellaio|carne|coltelli|banco
+Cassiere|cassa|scontrino|supermercato
+Calciatore|campo|gol|squadra
+Segretaria|ufficio|telefono|agenda
+Politico|elezioni|parlamento|voti
+Sindaco|comune|fascia tricolore|città
+Presidente|capo|elezioni|palazzo|discorso
+Prete|chiesa|messa|abito
+Suora|convento|velo|preghiera
+Papa|roma|bianco|chiesa|finestra
+Babysitter|bambini|sera|giochi
+Buttafuori|discoteca|ingresso|muscoli
+Spia|segreti|007|infiltrato
+Gladiatore|arena|spada|roma
+Samurai|spada|giappone|onore|guerriero
+Ninja|nero|silenzio|giapponese
+Sceriffo|stella|cowboy|pistola|film
+Torero|toro|arena|spagna
+Vichingo|elmo|nave|nord|barba
+Scuola|aula|banchi|lezioni
+Banco|studente|sedia|aula
+Lavagna|gesso|aula|cancellino
+Ricreazione|pausa|cortile|merenda
+Astuccio|penne|matite|zip
+Penna|inchiostro|scrivere|biro
+Matita|grafite|gomma|disegnare
+Gomma|cancellare|matita|errori
+Righello|misure|centimetri|linea
+Colla|stick|carta|scuola|attaccare
+Forbici|tagliare|carta|lame
+Quaderno|pagine|righe|scrivere
+Diario|compiti|pagine|date
+Compito|scritto|voto|verifica
+Interrogazione|orale|voto|professore
+Esame|voto|ansia|commissione
+Laurea|corona|discorso|università
+Pagella|voti|fine quadrimestre|genitori
+Voto|numero|dieci|scuola
+Supplente|sostituisce|professore|ora
+Secchione|studia|bravo|voti
+Asilo|bambini|giochi|maestra
+Università|laurea|aule|studenti
+Colloquio|lavoro|domande|assunzione
+Matematica|numeri|formule|calcoli
+Triangolo|tre|geometria|lati|piramide
+Cubo|sei facce|dado|solido
+Piramide|base|punta|egitto
+Poesia|versi|rime|memoria
+Inglese|lingua|londra|grammatica
+Latino|roma|liceo|lingua|antico
+Storia|date|guerre|passato|scuola
+Geografia|mappa|capitali|scuola|mondo
+Cuore|battito|amore|petto|rosso
+Cervello|pensare|testa|intelligenza|zombie
+Stomaco|fame|pancia|mangiare|farfalle
+Pelle|corpo|sole|abbronzatura|crema
+Muscolo|forza|palestra|bicipite
+Scheletro|ossa|halloween|corpo
+Ginocchio|gamba|piegare|caduta|proposta
+Gomito|braccio|piegare|tavola|spigolo
+Spalla|braccio|zaino|articolazione
+Piede|scarpe|dita|camminare
+Mano|dita|stringere|palmo
+Pollice|mano|su|stop
+Unghia|dito|smalto|taglio
+Pugno|mano|boxe|rissa|chiusa
+Schiena|dietro|spina dorsale|dolore
+Pancia|addome|ombelico|fame
+Ombelico|pancia|cordone|buco
+Collo|sciarpa|giraffa|vampiro|testa
+Occhio|vista|palpebra|ciglia
+Naso|faccia|odore|raffreddore|pinocchio
+Bocca|labbra|mangiare|parlare
+Lingua|assaggio|parlare|bocca
+Dente|bocca|morde|dentista
+Orecchio|sentire|testa|musica|cotton fioc
+Sangue|rosso|vena|donazione
+Sudore|caldo|sport|goccia
+Lacrima|occhio|pianto|salata
+Starnuto|naso|salute|fazzoletto|polvere
+Singhiozzo|spavento|acqua|respiro|fastidio
+Sbadiglio|bocca|stanchezza|sonno
+Risata|ridere|allegria|ahah
+Raffreddore|naso|fazzoletti|starnuti
+Febbre|termometro|caldo|malattia
+Allergia|starnuti|polline|pelle
+Stampelle|gamba|camminare|infortunio
+Vaccino|puntura|protezione|virus
+Siringa|ago|medico|puntura
+Pillola|farmaco|piccola|acqua
+Supposta|farmaco|bambini|febbre
+Ambulanza|sirena|emergenza|ospedale
+Ospedale|malati|reparti|medici
+Farmacia|medicine|croce verde|banco
+Sogno|notte|dormire|immagini
+Incubo|paura|notte|sveglia
+Sonnambulo|cammina|notte|dormendo
+Vomito|stomaco|nausea|malessere
+Diarrea|intestino|bagno|malessere
+Sbornia|alcol|mal di testa|mattina
+Sigaretta|fumo|accendino|pacchetto
+Accendino|fiamma|sigaretta|tasca
+Neonato|bambino|piange|culla
+Culla|neonato|dormire|dondola
+Ciuccio|neonato|bocca|silenzio
+Pannolino|neonato|cambio|bagnato
+Passeggino|neonato|ruote|spinta
+Nonno|anziano|racconti|cantiere|pensione
+Nonna|cucina|domenica|lasagne|anziana
+Suocera|moglie|pranzo|consigli|temuta
+Gemelli|uguali|due|fratelli|confondere
+Famiglia|genitori|figli|casa
+Divorzio|separazione|coppia|avvocati
+Fidanzata|coppia|amore|ragazza
+Ex|passato|coppia|finita
+Amante|segreto|relazione|tradimento
+Bacio|labbra|amore|romantico
+Abbraccio|braccia|affetto|stretta
+Automobile|quattro ruote|motore|volante
+Furgone|carico|traslochi|grande
+Camion|carico|autostrada|rimorchio
+Autobus|linea|fermata|passeggeri
+Tram|binari|città|campanello
+Metropolitana|sottoterra|treni|città
+Treno|binari|stazione|vagoni
+Stazione|treni|biglietti|binari
+Aereo|ali|volare|aeroporto
+Elicottero|pale|volare|atterra
+Razzo|spazio|lancio|fiamme
+Nave|mare|porto|ponte
+Traghetto|isole|auto|mare
+Crociera|nave|vacanza|cabina
+Sottomarino|mare|periscopio|profondità
+Gondola|venezia|remo|canale|romantica
+Pedalò|mare|pedali|spiaggia
+Bicicletta|pedali|due ruote|catena|casco
+Motocicletta|casco|due ruote|motore
+Volante|auto|girare|mani|clacson
+Freno|fermare|pedale|auto
+Parcheggio|sosta|auto|posto
+Benzina|carburante|pompa|auto
+Clacson|suono|auto|beep
+Airbag|auto|incidente|sicurezza
+Targa|auto|numero|lettere
+Patente|guida|documento|esame
+Multa|vigile|pagare|infrazione
+Autovelox|velocità|strada|foto
+Semaforo|rosso|verde|incrocio
+Rotonda|strade|giro|auto|precedenza
+Autostrada|pedaggio|veloce|corsie
+Casello|autostrada|pagare|sbarra
+Traffico|code|auto|ore di punta
+Autostop|pollice|strada|passaggio
+Taxi|tassametro|chiamare|giallo
+Aeroporto|aerei|gate|check-in
+Finestrino|vista|aereo|treno
+Ritardo|aspettare|aereo|treno
+Hotel|camera|reception|notte
+Cartolina|saluti|viaggio|francobollo
+Souvenir|ricordo|viaggio|negozio
+Turista|visita|macchina fotografica|cappello
+Campeggio|tenda|notte|natura
+Torcia|buio|luce|campeggio|pile
+Porto|barche|mare|navi|pescatori
+Ancora|nave|ferma|catena
+Naufragio|nave|affondare|isola
+Tesoro|oro|mappa|forziere
+Natale|albero|regali|25 dicembre
+Capodanno|brindisi|mezzanotte|botti
+Befana|calza|carbone|scopa
+Carnevale|maschere|coriandoli|febbraio
+Pasqua|uovo|colomba|primavera
+Ferragosto|15 agosto|vacanza|estate
+Matrimonio|sposi|chiesa|festa
+Battesimo|bambino|acqua|chiesa
+Funerale|bara|lutto|chiesa
+Messa|chiesa|domenica|prete
+Confessione|peccati|prete|chiesa
+Preghiera|pregare|dio|mani giunte
+Campana|suono|chiesa|rintocco
+Chiesa|domenica|panche|silenzio|matrimonio
+Mummia|bende|egitto|sarcofago
+Faraone|egitto|re|piramide
+Medioevo|castelli|cavalieri|spade|passato
+Armatura|metallo|cavaliere|elmo
+Scudo|difesa|cavaliere|stemma
+Spada|lama|cavaliere|duello
+Re|corona|regno|trono
+Regina|corona|regno|trono
+Principe|figlio del re|castello|corona
+Principessa|castello|corona|fiaba
+Trono|re|seggio|sala
+Fata|ali|bacchetta|fiaba
+Strega|scopa|calderone|cappello
+Pozione|magica|calderone|bottiglia
+Oroscopo|stelle|futuro|segno|giornale
+Moneta|metallo|soldi|testa o croce
+Lotteria|biglietto|estrazione|premio
+Scommessa|puntare|soldi|sport
+Spazio|stelle|vuoto|astronauti
+Marte|rosso|pianeta|alieni|spazio
+Saturno|anelli|pianeta|spazio|lontano
+Astronauta|luna|casco|tuta|galleggiare
+Alieno|verde|spazio|astronave|film
+Fuoco|fiamme|caldo|legna
+Ruota|rotonda|assi|invenzione
+Calamita|frigo|attaccare|ricordo|metallo
+Ufficio|scrivania|computer|impiegati
+Riunione|colleghi|tavolo|decisioni
+Capo|ufficio|comanda|riunione|stipendio
+Stipendio|soldi|mese|busta paga
+Licenziamento|perdere il lavoro|ufficio|lettera
+Ferie|vacanza|lavoro|giorni
+Tasse|stato|pagare|fisco
+Scontrino|negozio|prova|cassa
+Banca|soldi|conto|sportello
+Salvadanaio|maialino|monete|risparmio
+Euro|moneta|soldi|banconote|spesa
+Sconto|prezzo|meno|saldi
+Supermercato|spesa|carrello|corsie
+Carrello|supermercato|spesa|ruote
+Mercato|bancarelle|frutta|mattina
+Edicola|giornali|riviste|mattina
+Giornale|notizie|carta|edicola
+Fumetto|supereroi|disegni|leggere|topolino
+Figurine|calciatori|scambio|album
+Museo|opere|visite|storia
+Pennello|colore|pittore|setole
+Graffiti|spray|muri|città
+Martello|colpire|attrezzo|thor|dita
+Cacciavite|vite|girare|attrezzo
+Trapano|buco|rumore|muro|vicini
+Metro|misurare|centimetri|attrezzo
+Chiodo|martello|metallo|parete
+Mattone|muro|rosso|casa
+Vampiro|sangue|bara|denti
+Zombie|morto vivente|cervelli|cammina
+Fantasma|spirito|lenzuolo|casa infestata
+Bara|morto|legno|funerale
+Cimitero|tombe|croci|silenzio
+Unicorno|corno|cavallo|magico
+Drago|fuoco|castello|ali|leggenda
+Sirena|mare|coda|canto|ariel
+Diavolo|corna|forcone|inferno
+Inferno|fuoco|dannati|dante
+Paradiso|cielo|angeli|nuvole
+Angelo|ali|cielo|aureola
+Labirinto|perdersi|pareti|uscita
+Ladro|notte|maschera|polizia|sacco
+Nano|piccolo|giardino|sette|barba
+Miracolo|santo|impossibile|chiesa|acqua
+Ercole|forza|disney|muscoli|grecia
+Imbuto|travasare|cono|liquidi|cucina
+Tappo|bottiglia|sughero|chiusura|vino
+Corda|nodo|saltare|legare|lunga
+Catena|anelli|metallo|bici|lucchetto
+Lucchetto|chiave|chiusura|catena|bici
+Cassaforte|soldi|combinazione|metallo|banca
+Pozzanghera|pioggia|acqua|strada|saltare
+Pacco|spedizione|nastro|corriere|scatola
+Tovagliolo|bocca|tavola|carta|stoffa
+Stuzzicadenti|dopo pasto|legno|denti|piccolo
+Ventaglio|caldo|spagna|aria|mano
+Tasca|pantaloni|mani|monete|stoffa
+Rabbia|urlare|rosso|furioso|sbattere
+Paura|brividi|buio|tremare|spavento
+Gelosia|invidia|coppia|verde|possesso
+Vergogna|rosso in viso|nascondersi|imbarazzo|colpa
+Noia|sbadiglio|niente da fare|pomeriggio|lunga
+Amore|cuore|rose|coppia|bacio
+Amicizia|amici|fiducia|compagnia|legame
+Guerra|battaglia|soldati|armi|conflitto
+Silenzio|zitto|niente rumore|biblioteca|pace
+Puzza|cattivo odore|naso|fogna|schifo
+Rosso|fuoco|sangue|semaforo|passione
+Blu|cielo|mare|freddo|jeans
+Verde|prato|foglie|natura|semaforo
+Giallo|sole|limone|banana|girasole
+Nero|buio|lutto|notte|corvo
+Bianco|neve|latte|sposa|pulito
+Ombra|sole|nero|sagoma|riposo
+Buio|notte|lampadina|paura|torcia
+Ubriaco|alcol|barcolla|vino|sbronza
+Assassino|uccide|omicidio|killer|coltello
+Eroe|salva|coraggio|mantello|vittoria
+Dormire|letto|sogni|notte|riposo
+Ballare|musica|passi|festa|coppia
+Cantare|voce|note|doccia|karaoke
+Correre|gambe|veloce|maratona|scarpe
+Piangere|lacrime|tristezza|occhi|fazzoletto
+Russare|notte|rumore|dormire
+Cucinare|fornelli|ricetta|chef|pentola
+Leggere|libro|occhi|pagine|silenzio
+Guidare|volante|auto|strada|patente
+Volare|ali|aereo|cielo|uccelli
+Rubare|ladro|furto|nascosto|via
+Cucina|fornelli|frigo|pentole|pranzo
+Bagno|doccia|lavandino|specchio|water
+Bandiera|colori|vento|nazione|stadio
+Zoo|animali|gabbie|visitatori
+Prigione|sbarre|ladro|guardie|cella
+Terme|acqua calda|relax|vapore|benessere
+Chitarra|corde|plettro|rock
+Pianoforte|tasti|bianchi e neri|pedali
+Violino|archetto|corde|spalla
+Tamburo|pelle|bacchette|ritmo
+Concerto|palco|pubblico|orchestra
+Roma|colosseo|capitale|fontana di trevi
+Milano|duomo|moda|navigli
+Napoli|pizza|vesuvio|golfo
+Venezia|canali|gondole|laguna
+Parigi|torre eiffel|francia|louvre
+Londra|big ben|tamigi|inghilterra
+Egitto|piramidi|faraoni|nilo
+Cina|muraglia|panda|draghi
+Giappone|samurai|sushi|ciliegi
+America|hamburger|new york|grande|oceano
+Colosseo|anfiteatro|gladiatori|roma
+Ferrari|auto|rossa|cavallino
+Juventus|bianconera|torino|zebre|serie a
+Batman|pipistrello|notte|joker|nero
+Superman|mantello|kryptonite|volare
+Spiderman|ragnatela|maschera|palazzi|supereroe
+Titanic|nave|ghiaccio|film|affondare
+Shrek|verde|palude|asino|film
+Topolino|topo|disney|orecchie tonde
+Cenerentola|scarpetta|fata|principe
+Biancaneve|mela|sette nani|specchio
+Manette|polizia|polsi|arresto|ferro
+Lampione|strada|luce|notte|palo
+Estintore|fuoco|rosso|schiuma|parete
+Clessidra|sabbia|tempo|vetro|ore
+Plastica|materiale|bottiglie|riciclo|leggera
+Vetro|materiale|trasparente|bottiglia|finestra
+Safari|africa|jeep|animali|savana
+Pirata|nave|bandiera|tesoro|uncino
+Binocolo|vedere lontano|lenti|birdwatching
+Bomba|esplosione|guerra|miccia|terrore
+Pistola|sparo|polizia|sceriffo|west
