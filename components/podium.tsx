@@ -106,7 +106,14 @@ function Step({ place, group, small }: { place: Place; group: LeaderboardRow[]; 
                   <TitlePlate
                     title={row.title}
                     variant={row.title_style}
-                    className={cn("mt-1", small || shared ? "text-[0.55rem]" : "text-[0.62rem] sm:text-[0.68rem]")}
+                    className={cn(
+                      "mt-1",
+                      shared
+                        ? "px-[0.7em] text-[0.5rem] tracking-normal sm:text-[0.55rem]"
+                        : small
+                          ? "text-[0.55rem]"
+                          : "text-[0.55rem] sm:text-[0.68rem]",
+                    )}
                   />
                 )}
               </span>
