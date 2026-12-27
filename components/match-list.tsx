@@ -1,9 +1,12 @@
+import Image from "next/image";
 import Link from "next/link";
-import { Trophy } from "lucide-react";
+import { Dices, Trophy } from "lucide-react";
 import { ActionButton } from "@/components/action-button";
 import { PlayerAvatar } from "@/components/player-avatar";
+import { PlayerName } from "@/components/player-name";
 import { deleteMatch } from "@/app/actions";
 import type { EloDelta } from "@/lib/rating";
+import { publicImageUrl } from "@/lib/storage";
 import type { MatchRow, PlayerCard } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { formatDate } from "@/lib/utils-app";
@@ -31,6 +34,7 @@ export function MatchList({
   showGame = true,
   deltas,
   eloScope = "overall",
+  className,
 }: {
   matches: MatchRow[];
   players: Map<string, PlayerCard>;
@@ -41,6 +45,7 @@ export function MatchList({
   deltas?: Map<string, Map<string, EloDelta>>;
   /** quale Elo mostrare: classifica generale o del gioco */
   eloScope?: keyof EloDelta;
+  className?: string;
 }) {
   if (matches.length === 0) {
     return (
@@ -51,31 +56,40 @@ export function MatchList({
   }
 
   return (
-    <ul className="divide-y rounded-xl border bg-card">
+    <ul className={cn("grid items-start gap-3", className)}>
       {matches.map((m) => {
         const winnerIds = new Set(m.match_winners.map((w) => w.player_id));
-        const winners = [...winnerIds].map((id) => players.get(id)).filter((p): p is PlayerCard => !!p);
         const position = new Map(m.match_players.map((mp) => [mp.player_id, mp.position]));
-        const others = m.match_players
+        const present = m.match_players
           .map((mp) => players.get(mp.player_id))
-          .filter((p): p is PlayerCard => !!p && !winnerIds.has(p.id))
+          .filter((p): p is PlayerCard => !!p)
           .sort((a, b) => (position.get(a.id) ?? 99) - (position.get(b.id) ?? 99));
+        const winners = present.filter((p) => winnerIds.has(p.id));
+        const others = present.filter((p) => !winnerIds.has(p.id));
         const delta = (id: string) => deltas?.get(m.id)?.get(id)?.[eloScope];
+        const cover = publicImageUrl("game-covers", m.game?.cover_path ?? null);
 
         return (
-          <li key={m.id} className="flex flex-col gap-2 px-4 py-3">
-            <div className="flex items-center justify-between gap-2 text-sm text-muted-foreground">
-              <span>
-                {showGame && m.game && (
-                  <>
-                    <Link href={`/giochi/${m.game.slug}`} className="font-medium text-foreground hover:underline">
-                      {m.game.name}
-                    </Link>
-                    {" · "}
-                  </>
-                )}
-                {formatDate(m.played_at)}
-              </span>
+          <li key={m.id} className="overflow-hidden rounded-xl border bg-card">
+            <div className="flex min-h-12 items-center gap-3 border-b px-3 py-2">
+              {showGame && m.game && (
+                <Link href={`/giochi/${m.game.slug}`} className="flex min-w-0 flex-1 items-center gap-2.5 hover:[&_.font-heading]:underline">
+                  {cover ? (
+                    <Image src={cover} alt="" width={32} height={32} className="size-8 shrink-0 rounded-md object-cover" />
+                  ) : (
+                    <span className="grid size-8 shrink-0 place-content-center rounded-md bg-secondary">
+                      <Dices className="size-4 text-muted-foreground" aria-hidden="true" />
+                    </span>
+                  )}
+                  <span className="min-w-0">
+                    <span className="block font-heading leading-tight font-semibold wrap-anywhere">{m.game.name}</span>
+                    <span className="block text-xs text-muted-foreground">{formatDate(m.played_at)}</span>
+                  </span>
+                </Link>
+              )}
+              {!(showGame && m.game) && (
+                <span className="flex-1 text-sm text-muted-foreground">{formatDate(m.played_at)}</span>
+              )}
               {canDelete && (
                 <ActionButton
                   variant="ghost"
@@ -87,32 +101,36 @@ export function MatchList({
                 </ActionButton>
               )}
             </div>
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-              {winners.map((winner) => (
-                <Link key={winner.id} href={`/profilo/${winner.id}`} className="flex items-center gap-2 pt-2">
-                  <PlayerAvatar player={winner} size="sm" />
-                  <span className="font-semibold">{winner.display_name}</span>
-                  <Trophy className="size-4 text-amber-500" aria-label="vincitore" />
-                  <Delta value={delta(winner.id)} />
-                </Link>
+
+            <ul className="grid gap-1 bg-gold/10 px-3 pt-1 pb-3">
+              {winners.map((p) => (
+                <li key={p.id} className="flex items-center gap-2.5 pt-2">
+                  <Trophy className="size-4 shrink-0 text-amber-500" aria-label="Vincitore" />
+                  <Link href={`/profilo/${p.id}`} className="flex min-w-0 flex-1 items-center gap-2.5 hover:underline">
+                    <PlayerAvatar player={p} size="sm" />
+                    <PlayerName name={p.display_name} className="flex-1 font-semibold" />
+                  </Link>
+                  <Delta value={delta(p.id)} />
+                </li>
               ))}
-              {others.length > 0 && (
-                <span className="flex flex-wrap items-center gap-x-1 text-sm text-muted-foreground">
-                  contro
-                  {others.map((p, i) => (
-                    <span key={p.id}>
-                      {position.get(p.id) != null && <span className="tabular-nums">{position.get(p.id)}° </span>}
-                      <Link href={`/profilo/${p.id}`} className="hover:underline">
-                        {p.display_name}
-                      </Link>{" "}
-                      <Delta value={delta(p.id)} />
-                      {i < others.length - 1 && ","}
+            </ul>
+
+            {others.length > 0 && (
+              <ul className="grid gap-x-6 px-3 py-2">
+                {others.map((p) => (
+                  <li key={p.id} className="flex min-h-7 items-center gap-2.5 text-sm">
+                    <span className="w-4 shrink-0 text-center text-xs text-muted-foreground tabular-nums">
+                      {position.get(p.id) != null ? `${position.get(p.id)}°` : ""}
                     </span>
-                  ))}
-                </span>
-              )}
-            </div>
-            {m.notes && <p className="text-sm italic text-muted-foreground">“{m.notes}”</p>}
+                    <Link href={`/profilo/${p.id}`} className="min-w-0 flex-1 text-muted-foreground hover:underline">
+                      <PlayerName name={p.display_name} />
+                    </Link>
+                    <Delta value={delta(p.id)} />
+                  </li>
+                ))}
+              </ul>
+            )}
+            {m.notes && <p className="border-t px-3 py-2 text-sm italic text-muted-foreground">“{m.notes}”</p>}
           </li>
         );
       })}

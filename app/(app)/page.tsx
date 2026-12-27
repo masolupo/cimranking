@@ -78,7 +78,13 @@ export default async function HomePage() {
 
       <section>
         <SectionTitle>Ultime partite</SectionTitle>
-        <MatchList matches={matches} players={playersById(players)} canDelete={profile.is_admin} deltas={deltas} />
+        <MatchList
+          matches={matches}
+          players={playersById(players)}
+          canDelete={profile.is_admin}
+          deltas={deltas}
+          className="md:grid-cols-2"
+        />
       </section>
     </>
   );
