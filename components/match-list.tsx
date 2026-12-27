@@ -56,7 +56,7 @@ export function MatchList({
   }
 
   return (
-    <ul className={cn("grid items-start gap-3", className)}>
+    <ul className={cn("grid gap-3", className)}>
       {matches.map((m) => {
         const winnerIds = new Set(m.match_winners.map((w) => w.player_id));
         const position = new Map(m.match_players.map((mp) => [mp.player_id, mp.position]));
@@ -70,7 +70,7 @@ export function MatchList({
         const cover = publicImageUrl("game-covers", m.game?.cover_path ?? null);
 
         return (
-          <li key={m.id} className="overflow-hidden rounded-xl border bg-card">
+          <li key={m.id} className="flex flex-col overflow-hidden rounded-xl border bg-card">
             <div className="flex min-h-12 items-center gap-3 border-b px-3 py-2">
               {showGame && m.game && (
                 <Link href={`/giochi/${m.game.slug}`} className="flex min-w-0 flex-1 items-center gap-2.5 hover:[&_.font-heading]:underline">
@@ -130,7 +130,7 @@ export function MatchList({
                 ))}
               </ul>
             )}
-            {m.notes && <p className="border-t px-3 py-2 text-sm italic text-muted-foreground">“{m.notes}”</p>}
+            {m.notes && <p className="mt-auto border-t px-3 py-2 text-sm italic text-muted-foreground">“{m.notes}”</p>}
           </li>
         );
       })}

@@ -79,7 +79,7 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
         ))}
       </dl>
 
-      <div className="grid gap-8 lg:grid-cols-2">
+      <div className="grid gap-8 lg:grid-cols-[20rem_minmax(0,1fr)] lg:items-start">
         <section>
           <SectionTitle>Per gioco</SectionTitle>
           {perGame.length === 0 ? (
@@ -91,7 +91,7 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
               {perGame.map((g) => {
                 const game = gameById.get(g.game_id);
                 return (
-                <li key={g.game_id} className="flex items-center justify-between gap-3 px-4 py-3">
+                <li key={g.game_id} className="flex items-center justify-between gap-3 px-4 py-3 lg:flex-col lg:items-start lg:gap-0.5">
                   <Link href={`/giochi/${game?.slug}`} className="min-w-0 truncate font-medium hover:underline">
                     {game?.name}
                   </Link>
@@ -107,7 +107,13 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
         </section>
         <section>
           <SectionTitle>Ultime partite</SectionTitle>
-          <MatchList matches={matches} players={playersById(players)} canDelete={profile.is_admin} deltas={deltas} />
+          <MatchList
+            matches={matches}
+            players={playersById(players)}
+            canDelete={profile.is_admin}
+            deltas={deltas}
+            className="xl:grid-cols-2"
+          />
         </section>
       </div>
 

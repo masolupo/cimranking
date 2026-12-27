@@ -28,9 +28,10 @@ export default async function GiochiPage() {
   return (
     <>
       <PageHeader title="Giochi" action={<AddGameDialog />} />
+      <div className="lg:grid lg:grid-cols-5 lg:gap-x-4">
       <section className="mb-10">
         <SectionTitle>Giochi virtuali</SectionTitle>
-        <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+        <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-1">
           <li>
             <Link
               href="/impostore"
@@ -50,6 +51,7 @@ export default async function GiochiPage() {
         </ul>
       </section>
 
+      <section className="lg:col-span-4">
       <SectionTitle>Altri giochi</SectionTitle>
       {!games || games.length === 0 ? (
         <div className="flex flex-col items-center gap-3 rounded-xl border border-dashed p-10 text-center text-muted-foreground">
@@ -93,6 +95,8 @@ export default async function GiochiPage() {
           })}
         </ul>
       )}
+      </section>
+      </div>
     </>
   );
 }

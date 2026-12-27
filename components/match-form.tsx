@@ -88,7 +88,8 @@ export function MatchForm({
   }
 
   return (
-    <form onSubmit={submit} className="grid gap-8">
+    <form onSubmit={submit} className="grid gap-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-start">
+      <div className="contents lg:grid lg:gap-8">
       <div className="grid gap-4 sm:grid-cols-[1fr_auto]">
         <div className="grid gap-2">
           <Label htmlFor="game">Gioco</Label>
@@ -148,6 +149,9 @@ export function MatchForm({
         </div>
       </fieldset>
 
+      </div>
+
+      <div className="contents lg:sticky lg:top-24 lg:grid lg:gap-6 lg:rounded-xl lg:border lg:bg-card lg:p-5">
       <fieldset className="grid gap-3" disabled={selected.length < 2}>
         <legend className="mb-3 text-sm font-medium">2. Com&apos;è finita?</legend>
         <div role="radiogroup" aria-label="Risultato" className="grid grid-cols-2 gap-1 rounded-xl border bg-muted p-1">
@@ -247,6 +251,7 @@ export function MatchForm({
         <Button type="submit" size="lg" className="h-12 text-base" disabled={!canSubmit}>
           {pending ? "Salvataggio…" : "Registra partita"}
         </Button>
+      </div>
       </div>
     </form>
   );

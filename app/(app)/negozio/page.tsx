@@ -58,9 +58,10 @@ export default async function NegozioPage() {
         action={<CoinBadge amount={profile.coins} className="px-4 py-2 text-base" />}
       />
 
+      <div className="mb-10 grid gap-4 lg:grid-cols-2">
       <Link
         href="/personalizza"
-        className="mb-10 flex items-center gap-4 rounded-xl border bg-card p-4 transition-colors hover:bg-muted"
+        className="flex items-center gap-4 rounded-xl border bg-card p-4 transition-colors hover:bg-muted"
       >
         <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-[conic-gradient(var(--lava-1),var(--lava-2),var(--lava-3),var(--lava-1))]">
           <Palette className="size-6" aria-hidden="true" />
@@ -76,7 +77,7 @@ export default async function NegozioPage() {
 
       <Link
         href="/offerte"
-        className="mb-10 flex items-center gap-4 rounded-xl border bg-card p-4 transition-colors hover:bg-muted"
+        className="flex items-center gap-4 rounded-xl border bg-card p-4 transition-colors hover:bg-muted"
       >
         <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-secondary">
           <Handshake className="size-6" aria-hidden="true" />
@@ -97,6 +98,7 @@ export default async function NegozioPage() {
         </span>
         <ArrowRight className="size-5 text-muted-foreground" aria-hidden="true" />
       </Link>
+      </div>
 
       {SECTIONS.map((section) => {
         const list = (items ?? []).filter((i) => i.type === section.type);

@@ -7,7 +7,7 @@ import type { PlayerCard } from "@/lib/types";
 export function SiteHeader({ me }: { me: PlayerCard }) {
   return (
     <header className="sticky top-0 z-40 border-b bg-background/85 backdrop-blur supports-backdrop-filter:bg-background/70">
-      <div className="mx-auto flex h-16 max-w-5xl items-center gap-4 px-4">
+      <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4">
         <Link
           href="/"
           className="flex shrink-0 items-center gap-2 whitespace-nowrap font-heading text-base tracking-wide sm:text-lg"

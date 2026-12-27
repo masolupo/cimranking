@@ -77,7 +77,7 @@ export default async function GamePage({ params }: PageProps<"/giochi/[slug]">) 
         </div>
       </div>
 
-      <div className="grid gap-8 lg:grid-cols-2">
+      <div className="grid gap-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
         <section>
           <SectionTitle>Classifica</SectionTitle>
           <Podium rows={rows} />

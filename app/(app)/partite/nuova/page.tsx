@@ -17,7 +17,7 @@ export default async function NuovaPartitaPage({ searchParams }: PageProps<"/par
   ]);
 
   return (
-    <div className="mx-auto max-w-xl">
+    <div className="mx-auto max-w-xl lg:max-w-none">
       <PageHeader title="Registra partita" />
       {!games || games.length === 0 ? (
         <p className="rounded-xl border border-dashed p-6 text-center text-muted-foreground">

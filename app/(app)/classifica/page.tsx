@@ -21,8 +21,14 @@ export default async function ClassificaPage() {
   return (
     <>
       <PageHeader title="Classifica generale" />
-      <Podium rows={rows} />
-      <LeaderboardTable rows={rows} />
+      <div className="lg:flex lg:items-start lg:gap-8">
+        <div className="lg:sticky lg:top-24 lg:w-[26rem] lg:shrink-0 lg:empty:hidden">
+          <Podium rows={rows} />
+        </div>
+        <div className="min-w-0 lg:flex-1">
+          <LeaderboardTable rows={rows} />
+        </div>
+      </div>
 
       {games && games.length > 0 && (
         <section className="mt-10">

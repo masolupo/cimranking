@@ -26,13 +26,13 @@ export default async function HomePage() {
   const tiedWith = myRow?.rank ? leaderboard.filter((r) => r.rank === myRow.rank).length - 1 : 0;
 
   return (
-    <>
-      <section className="mt-4 mb-8 flex flex-wrap items-center gap-x-4 gap-y-4">
+    <div className="lg:grid lg:grid-cols-[20rem_minmax(0,1fr)] lg:items-start lg:gap-8">
+      <section className="mt-4 mb-8 flex flex-wrap items-center gap-x-4 gap-y-4 lg:sticky lg:top-24 lg:mt-0 lg:mb-0 lg:gap-y-5 lg:rounded-xl lg:border lg:bg-card lg:p-5 lg:pt-8">
         <Link href={`/profilo/${me.id}`} className="shrink-0" aria-label="Il mio profilo">
           <PlayerAvatar player={me} size="mdl" />
         </Link>
         <div className="min-w-0 flex-1">
-          <h1 className="font-heading text-3xl font-bold tracking-tight">
+          <h1 className="font-heading text-3xl font-bold tracking-tight lg:text-2xl">
             <PlayerName name={me.display_name} />
           </h1>
           {me.title && <TitlePlate title={me.title} variant={me.title_style} className="mt-1" />}
@@ -57,13 +57,16 @@ export default async function HomePage() {
             ) : (
               <span>Ancora nessuna partita</span>
             )}
-            <span aria-hidden="true">·</span>
-            <Link href="/negozio" aria-label={`${profile.coins} monete, vai al negozio`}>
+            {/* su computer le monete sono già nella barra in alto */}
+            <span aria-hidden="true" className="lg:hidden">
+              ·
+            </span>
+            <Link href="/negozio" className="lg:hidden" aria-label={`${profile.coins} monete, vai al negozio`}>
               <CoinBadge amount={profile.coins} />
             </Link>
           </p>
         </div>
-        <div className="grid w-full grid-cols-2 gap-2 sm:w-auto">
+        <div className="grid w-full grid-cols-2 gap-2 sm:w-auto lg:w-full">
           <Link href="/partite/nuova" className={cn(buttonVariants({ size: "lg" }), "col-span-2 h-11 px-4")}>
             <Plus /> Registra partita
           </Link>
@@ -86,6 +89,6 @@ export default async function HomePage() {
           className="md:grid-cols-2"
         />
       </section>
-    </>
+    </div>
   );
 }
