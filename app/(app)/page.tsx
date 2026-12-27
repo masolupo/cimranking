@@ -16,7 +16,7 @@ export default async function HomePage() {
   const { supabase, profile } = await requireProfile();
   const [leaderboard, matches, players, deltas] = await Promise.all([
     getOverallLeaderboard(supabase),
-    getMatches(supabase, { limit: 8 }),
+    getMatches(supabase, { limit: 9 }),
     getPlayerCards(supabase),
     getEloDeltas(supabase),
   ]);
@@ -26,13 +26,13 @@ export default async function HomePage() {
   const tiedWith = myRow?.rank ? leaderboard.filter((r) => r.rank === myRow.rank).length - 1 : 0;
 
   return (
-    <div className="lg:grid lg:grid-cols-[20rem_minmax(0,1fr)] lg:items-start lg:gap-8">
-      <section className="mt-4 mb-8 flex flex-wrap items-center gap-x-4 gap-y-4 lg:sticky lg:top-24 lg:mt-0 lg:mb-0 lg:gap-y-5 lg:rounded-xl lg:border lg:bg-card lg:p-5 lg:pt-8">
+    <>
+      <section className="mt-4 mb-8 flex flex-wrap items-center gap-x-4 gap-y-4 lg:mt-0 lg:gap-x-5 lg:rounded-xl lg:border lg:bg-card lg:px-6 lg:pt-8 lg:pb-6">
         <Link href={`/profilo/${me.id}`} className="shrink-0" aria-label="Il mio profilo">
           <PlayerAvatar player={me} size="mdl" />
         </Link>
         <div className="min-w-0 flex-1">
-          <h1 className="font-heading text-3xl font-bold tracking-tight lg:text-2xl">
+          <h1 className="font-heading text-3xl font-bold tracking-tight">
             <PlayerName name={me.display_name} />
           </h1>
           {me.title && <TitlePlate title={me.title} variant={me.title_style} className="mt-1" />}
@@ -66,7 +66,7 @@ export default async function HomePage() {
             </Link>
           </p>
         </div>
-        <div className="grid w-full grid-cols-2 gap-2 sm:w-auto lg:w-full">
+        <div className="grid w-full grid-cols-2 gap-2 sm:w-auto lg:flex lg:flex-row-reverse">
           <Link href="/partite/nuova" className={cn(buttonVariants({ size: "lg" }), "col-span-2 h-11 px-4")}>
             <Plus /> Registra partita
           </Link>
@@ -86,9 +86,9 @@ export default async function HomePage() {
           players={playersById(players)}
           canDelete={profile.is_admin}
           deltas={deltas}
-          className="md:grid-cols-2"
+          className="md:grid-cols-2 lg:grid-cols-3"
         />
       </section>
-    </div>
+    </>
   );
 }

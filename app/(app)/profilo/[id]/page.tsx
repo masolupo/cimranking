@@ -79,7 +79,7 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
         ))}
       </dl>
 
-      <div className="grid gap-8 lg:grid-cols-[20rem_minmax(0,1fr)] lg:items-start">
+      <div className="grid gap-8">
         <section>
           <SectionTitle>Per gioco</SectionTitle>
           {perGame.length === 0 ? (
@@ -87,11 +87,11 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
               Nessuna partita ancora.
             </p>
           ) : (
-            <ul className="divide-y rounded-xl border bg-card">
+            <ul className="divide-y rounded-xl border bg-card lg:grid lg:grid-cols-4 lg:gap-3 lg:divide-y-0 lg:rounded-none lg:border-0 lg:bg-transparent">
               {perGame.map((g) => {
                 const game = gameById.get(g.game_id);
                 return (
-                <li key={g.game_id} className="flex items-center justify-between gap-3 px-4 py-3 lg:flex-col lg:items-start lg:gap-0.5">
+                <li key={g.game_id} className="flex items-center justify-between gap-3 px-4 py-3 lg:flex-col lg:items-start lg:justify-start lg:gap-0.5 lg:rounded-xl lg:border lg:bg-card">
                   <Link href={`/giochi/${game?.slug}`} className="min-w-0 truncate font-medium hover:underline">
                     {game?.name}
                   </Link>
@@ -112,7 +112,7 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
             players={playersById(players)}
             canDelete={profile.is_admin}
             deltas={deltas}
-            className="xl:grid-cols-2"
+            className="md:grid-cols-2 lg:grid-cols-3"
           />
         </section>
       </div>
