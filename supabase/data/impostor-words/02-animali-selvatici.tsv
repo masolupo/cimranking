@@ -9,7 +9,6 @@ Pantera|nera|felina|agile|giungla
 Lupo|ulula|branco|bosco|luna
 Volpe|astuta|coda folta|rossa|tana
 Orso|miele|inverno|grizzly|letargo
-Orso polare|ghiaccio|bianco|artico|foca
 Panda|bambù|bianco e nero|cina|goloso
 Koala|eucalipto|australia|dorme|marsupiale
 Canguro|salta|marsupiale|tasca|australia
@@ -61,13 +60,11 @@ Sciacallo|carogna|deserto|canide|africa
 Coyote|prateria|ulula|america|canide
 Dingo|australia|selvatico|cane|deserto
 Fenicottero|rosa|una zampa|palude|trampoliere
-Cammello bactriano|due gobbe|asia|deserto|freddo
 Dugongo|mare|sirena|erbivoro|lento
 Tapiro|proboscide corta|giungla|erbivoro|bicolore
 Ornitorinco|becco|uova|australia|bizzarro
 Echidna|aculei|uova|australia|formichiere
 Wombat|australia|marsupiale|tana|cubi
-Diavolo della Tasmania|tasmania|marsupiale|feroce|nero
 Opossum|finge di essere morto|marsupiale|america|notturno
 Pangolino|squame|formiche|africa|palla
 Okapi|giraffa|strisce sulle zampe|congo|foresta
@@ -80,19 +77,13 @@ Lama|ande|sputa|perù|pelo
 Vigogna|ande|lana pregiata|perù|camelide
 Tricheco|zanne|artico|ghiaccio|baffi
 Foca|mare|ghiaccio|baffi|pinne
-Leone marino|pinne|circo|mare|fischia
-Elefante marino|proboscide|mare|enorme|pinne
 Balena|mare|enorme|spruzzo|cetaceo
 Orca|bianco e nero|mare|predatore|delfino grande
 Delfino|intelligente|salta|mare|fischia
 Narvalo|corno|artico|unicorno del mare|cetaceo
 Capodoglio|moby dick|balena|dentata|profondità
 Manta|mare|ali|piatta|grande
-Squalo bianco|predatore|denti|mare|pinna
-Pesce martello|testa strana|squalo|mare|oceano
-Squalo balena|enorme|pacifico|plancton|mare
 Barracuda|predatore|denti|mare|veloce
-Pesce spada|spada|mare|veloce|mediterraneo
 Tonno|scatoletta|mare|grosso|sushi
 Salmone|risale il fiume|rosa|affumicato|nord
 Trota|fiume|pesca|montagna|macchie
@@ -106,9 +97,6 @@ Sogliola|piatta|sabbia|pesce|filetti
 Sardina|piccola|argentata|scatola|branco
 Acciuga|sotto sale|pizza|piccola|alici
 Aringa|affumicata|nord|pesce|barile
-Pesce palla|si gonfia|velenoso|giappone|tondo
-Pesce pagliaccio|nemo|anemone|arancione|corallo
-Cavalluccio marino|mare|coda arricciata|maschio incinta|piccolo
 Medusa|urticante|trasparente|mare|ombrello
 Polpo|otto tentacoli|inchiostro|mare|intelligente
 Calamaro|tentacoli|fritto|inchiostro|mare
@@ -116,8 +104,6 @@ Seppia|nero|inchiostro|mare|risotto
 Granchio|chele|di lato|spiaggia|crostaceo
 Aragosta|chele|rossa|costosa|crostaceo
 Gambero|rosa|cotto|crostaceo|cocktail
-Riccio di mare|aculei|spiaggia|mare|spaghetti
-Stella marina|cinque braccia|mare|sabbia|echinoderma
 Corallo|barriera|mare|colorato|scogliera
 Cozza|guscio|nero|spaghetti|mare
 Vongola|spaghetti|sabbia|guscio|mare
@@ -133,7 +119,6 @@ Iguana|verde|lucertola|tropici|cresta
 Camaleonte|cambia colore|lingua lunga|occhi|lucertola
 Gecko|pareti|lucertola|notturno|piccolo
 Varano|lucertola enorme|indonesia|komodo|forcuta
-Drago di Komodo|indonesia|varano|enorme|isola
 Lucertola|muro|sole|coda|rettile
 Serpente|striscia|veleno|lingua|squame
 Cobra|veleno|incantatore|india|cappuccio
@@ -141,14 +126,11 @@ Vipera|veleno|montagna|morso|rettile
 Boa|stritola|grande|serpente|tropici
 Pitone|enorme|stritola|serpente|tropici
 Anaconda|amazzonia|enorme|serpente|acqua
-Serpente a sonagli|sonaglio|deserto|veleno|america
-Tartaruga marina|guscio|oceano|uova|spiaggia
 Testuggine|terra|guscio|lenta|longeva
 Rana|salta|stagno|gracida|verde
 Rospo|bitorzoli|stagno|bacio|principe
 Salamandra|fuoco|anfibio|umida|coda
 Tritone|anfibio|stagno|coda|piccolo
-Rana toro|enorme|america|gracida|stagno
 Aquila|rapace|artigli|vola alto|simbolo
 Falco|rapace|velocissimo|caccia|vista
 Gufo|notturno|occhi grandi|uh uh|saggezza
@@ -170,7 +152,6 @@ Emù|australia|non vola|grande|uccello
 Kiwi|nuova zelanda|non vola|becco lungo|piccolo
 Colibrì|minuscolo|vola fermo|nettare|ali veloci
 Tucano|becco grande|tropici|colorato|foresta
-Pappagallo ara|colorato|tropici|grande|parla
 Cacatua|ciuffo|bianco|pappagallo|australia
 Fagiano|bosco|coda lunga|caccia|colorato
 Picchio|tronco|becca|bosco|ritmo

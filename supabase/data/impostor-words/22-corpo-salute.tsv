@@ -10,7 +10,6 @@ Muscolo|forza|palestra|bicipite
 Osso|scheletro|duro|frattura
 Scheletro|ossa|halloween|corpo
 Cranio|testa|osso|teschio
-Colonna vertebrale|schiena|vertebre|dolore
 Costola|petto|gabbia|osso
 Femore|gamba|osso|lungo
 Rotula|ginocchio|osso|piccola
@@ -69,11 +68,9 @@ Callo|piede|pelle|duro
 Verruca|pelle|virus|piede
 Brufolo|pelle|adolescenza|rosso
 Capello|testa|pettine|parrucchiere
-Barba uomo|peli|viso|rasoio
 Sangue|rosso|vena|donazione
 Vena|sangue|polso|blu
 Arteria|sangue|cuore|pulsa
-Battito cardiaco|cuore|stetoscopio|ritmo
 Respiro|aria|polmoni|fiato
 Sudore|caldo|sport|goccia
 Lacrima|occhio|pianto|salata
@@ -86,11 +83,6 @@ Risata|ridere|allegria|ahah
 Sorriso|bocca|felicità|denti
 Pianto|lacrime|tristezza|fazzoletto
 Brivido|freddo|paura|pelle
-Pelle d'oca|freddo|brividi|peli
-Mal di testa|dolore|pastiglia|emicrania
-Mal di pancia|stomaco|dolore|bambini
-Mal di denti|dentista|dolore|carie
-Mal di schiena|colpo della strega|dolore|età
 Raffreddore|naso|fazzoletti|starnuti
 Influenza|febbre|inverno|letto
 Febbre|termometro|caldo|malattia
@@ -105,11 +97,7 @@ Frattura|osso|gesso|rottura
 Distorsione|caviglia|gonfiore|caduta
 Gesso|frattura|braccio|firme
 Stampelle|gamba|camminare|infortunio
-Sedia a rotelle|ruote|disabilità|spinta
 Bastone|anziano|appoggio|camminare
-Occhiali da vista|lenti|miopia|montatura
-Apparecchio acustico|orecchio|udito|piccolo
-Apparecchio per i denti|ortodonzia|ferri|denti
 Dentiera|nonni|denti finti|bicchiere
 Protesi|artificiale|sostituzione|arto
 Pacemaker|cuore|ritmo|batteria
@@ -124,45 +112,30 @@ Supposta|farmaco|bambini|febbre
 Collirio|occhi|gocce|farmaco
 Gocce|farmaco|contagocce|liquido
 Benda|ferita|fasciatura|bianca
-Cerotto grande|ferita|pelle|adesivo
-Fascia elastica|distorsione|supporto|sport
 Tampone|test|naso|esame
-Esame del sangue|prelievo|analisi|digiuno
 Radiografia|ossa|lastra|raggi
 Ecografia|bambino|gel|schermo
 Risonanza|macchina|tubo|esame
 TAC|macchina|esame|immagini
 Elettrocardiogramma|cuore|fili|esame
-Visita medica|dottore|studio|controllo
 Ambulatorio|medico|visite|sala d'attesa
-Pronto soccorso|emergenza|ambulanza|codice
 Ambulanza|sirena|emergenza|ospedale
 Ospedale|malati|reparti|medici
 Reparto|ospedale|piano|degenza
-Sala operatoria|chirurgo|bisturi|luce
 Barella|trasporto|ferito|ospedale
 Flebo|ago|liquido|ospedale
-Termometro digitale|febbre|ascella|bip
 Stetoscopio|ascoltare|cuore|medico
 Bisturi|lama|chirurgo|taglio
 Mascherina|bocca|virus|chirurgica
-Guanti in lattice|mani|medico|protezione
-Camice bianco|medico|ospedale|laboratorio
 Lettino|visita|medico|sdraiato
-Sala d'attesa|ambulatorio|riviste|fila
-Ricetta medica|farmaco|medico|farmacia
 Farmacia|medicine|croce verde|banco
-Croce verde|farmacia|simbolo|verde
 Parafarmacia|prodotti|salute|negozio
 Erboristeria|erbe|tisane|naturale
-Dieta mediterranea|pasta|olio|salute
 Vitamine|frutta|salute|integratore
-Proteine alimentari|carne|muscoli|nutrienti
 Carboidrati|pasta|energia|pane
 Grassi|olio|burro|nutrienti
 Calorie|energia|cibo|dieta
 Fibre|verdure|intestino|cereali
-Sali minerali|acqua|integratore|corpo
 Sonno|dormire|notte|riposo
 Insonnia|non dormire|notte|stress
 Sogno|notte|dormire|immagini
@@ -170,7 +143,6 @@ Incubo|paura|notte|sveglia
 Russare|notte|rumore|dormire
 Sonnambulo|cammina|notte|dormendo
 Pisolino|riposo|pomeriggio|breve
-Sveglia mattina|presto|suono|alzarsi
 Stanchezza|energia|sonno|riposo
 Stress|tensione|lavoro|ansia
 Ansia|preoccupazione|cuore|nervi
@@ -179,18 +151,14 @@ Panico|paura|cuore|improvviso
 Fobia|paura|irrazionale|ragni
 Claustrofobia|spazi chiusi|paura|ascensore
 Vertigine|altezza|paura|capogiro
-Mal d'auto|nausea|viaggio|curve
-Mal di mare|nausea|barca|onde
 Nausea|stomaco|vomito|malessere
 Vomito|stomaco|nausea|malessere
 Diarrea|intestino|bagno|malessere
 Stitichezza|intestino|bagno|fibre
 Digestione|stomaco|pesante|dopo pranzo
-Bruciore di stomaco|acido|dopo mangiato|pancia
 Indigestione|troppo cibo|stomaco|malessere
 Sbornia|alcol|mal di testa|mattina
 Hangover|dopo sbornia|mal di testa|alcol
-Fumo sigaretta|nicotina|tosse|pacchetto
 Sigaretta|fumo|accendino|pacchetto
 Sigaro|fumo|cuba|grosso
 Pipa|fumo|tabacco|nonno
@@ -202,7 +170,6 @@ Posacenere|sigarette|cenere|tavolo
 Svezzamento|neonati|pappa|cucchiaio
 Neonato|bambino|piange|culla
 Culla|neonato|dormire|dondola
-Biberon neonato|latte|ciuccio|tettarella
 Ciuccio|neonato|bocca|silenzio
 Pannolino|neonato|cambio|bagnato
 Passeggino|neonato|ruote|spinta
@@ -212,7 +179,6 @@ Giochino|neonato|sonaglio|colorato
 Sonaglio|neonato|suono|giocattolo
 Vecchiaia|anziani|nonni|età
 Rughe|età|viso|pelle
-Capelli bianchi|età|nonni|argento
 Pensione|vecchiaia|lavoro finito|soldi
 Nonno|anziano|nipoti|storie
 Nonna|anziana|nipoti|cucina
@@ -227,11 +193,9 @@ Nipote|figlio del figlio|nonni|parente
 Gemelli|identici|fratelli|nascita
 Fratello|famiglia|maschio|cresciuti
 Sorella|famiglia|femmina|cresciute
-Figlio unico|senza fratelli|famiglia|solo
 Padre|papà|famiglia|genitore
 Madre|mamma|famiglia|genitore
 Famiglia|genitori|figli|casa
-Matrimonio famiglia|sposi|chiesa|festa
 Divorzio|separazione|coppia|avvocati
 Fidanzato|coppia|amore|ragazzo
 Fidanzata|coppia|amore|ragazza
@@ -245,15 +209,8 @@ Bacio|labbra|amore|romantico
 Abbraccio|braccia|affetto|stretta
 Carezza|mano|dolce|affetto
 Appuntamento|incontro|romantico|cena
-Proposta di matrimonio|anello|ginocchio|sì
-San Valentino festa|14 febbraio|cioccolatini|rosa
-Luna di miele|viaggio|sposi|dopo il matrimonio
 Fede|anello|matrimonio|dito
-Lista nozze|regali|sposi|negozio
-Testimone di nozze|sposi|firma|amico
 Damigella|sposa|abito|cerimonia
 Bomboniera|ricordo|matrimonio|confetti
 Confetti|bianchi|matrimonio|mandorle
-Torta nuziale|piani|matrimonio|taglio
 Riso|lancio|matrimonio|augurio
-Viaggio di nozze|sposi|esotico|vacanza

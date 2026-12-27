@@ -41,10 +41,6 @@ Pulire|straccio|casa|detersivo|lavare
 Lavare|acqua|sapone|piatti|bucato
 Stirare|ferro|camicie|pieghe|vapore
 Spazzare|scopa|pavimento|polvere|casa
-Passare l'aspirapolvere|rumore|pavimento|casa|tappeto
-Lavare i piatti|spugna|lavandino|cucina|sapone
-Stendere i panni|bucato|filo|sole|mollette
-Rifare il letto|lenzuola|mattina|cuscino|ordine
 Cucire|ago|filo|stoffa|sarta
 Ricamare|filo|ago|tessuto|disegno
 Dipingere|pennello|colore|muro|tela
@@ -83,7 +79,6 @@ Decollare|aereo|pista|su|partenza
 Partire|valigia|viaggio|addio|stazione
 Arrivare|meta|fine viaggio|stazione|ritardo
 Aspettare|attesa|fila|pazienza|orologio
-Fare la fila|attesa|sportello|persone|posta
 Prenotare|tavolo|telefono|posto|data
 Pagare|soldi|cassa|conto|carta
 Risparmiare|soldi|mettere da parte|salvadanaio|spendere meno
@@ -117,7 +112,6 @@ Messaggiare|chat|telefono|pollici|testo
 Fotografare|scatto|macchina|click|ricordo
 Filmare|telecamera|video|registrare|scena
 Registrare|audio|microfono|rec|memoria
-Navigare in internet|sito|schermo|click|rete
 Scaricare|file|download|internet|computer
 Caricare|file|upload|batteria|spinta
 Salvare|file|memoria|disco|conservare
@@ -125,7 +119,6 @@ Cancellare|gomma|elimina|file|tasto
 Stampare|stampante|fogli|inchiostro|copia
 Cliccare|mouse|tasto|schermo|dito
 Scorrere|dito|schermo|social|giù
-Mettere mi piace|social|cuore|pollice|post
 Condividere|post|amici|social|inoltrare
 Seguire|social|account|amici|dietro
 Ignorare|non guardare|silenzio|fingere|trascurare
@@ -165,45 +158,6 @@ Massaggiare|mani|schiena|relax|olio
 Truccarsi|specchio|rossetto|fondotinta|mattina
 Pettinarsi|pettine|capelli|specchio|mattina
 Radersi|rasoio|schiuma|barba|mattina
-Lavarsi i denti|spazzolino|dentifricio|mattina|bagno
-Fare la doccia|acqua|sapone|bagno|shampoo
-Fare il bagno|vasca|schiuma|acqua|caldo
 Vestirsi|abiti|armadio|mattina|scegliere
 Spogliarsi|vestiti|camerino|togliere|letto
-Allacciarsi le scarpe|lacci|nodo|piedi|fiocco
 Abbottonarsi|bottoni|camicia|asole|vestirsi
-Fare i compiti|scuola|quaderno|pomeriggio|penna
-Fare la spesa|supermercato|carrello|lista|sacchetti
-Fare colazione|mattina|latte|cornetto|tavola
-Fare merenda|pomeriggio|bambini|snack|pane e nutella
-Fare un pisolino|pomeriggio|breve|divano|riposo
-Fare un brindisi|calici|salute|festa|cin cin
-Fare una gita|domenica|zaino|natura|giornata
-Fare un picnic|prato|cesto|tovaglia|merenda
-Fare un falò|fuoco|notte|chitarra|amici
-Fare un selfie|telefono|braccio|sorriso|foto
-Fare un tuffo|acqua|salto|piscina|schizzi
-Fare un pupazzo di neve|inverno|carota|palline|bambini
-Fare castelli di sabbia|spiaggia|secchiello|pala|mare
-Fare le bolle di sapone|bambini|soffio|trasparenti|volano
-Fare un puzzle|pezzi|tavolo|incastro|pazienza
-Fare un cruciverba|definizioni|penna|caselle|rivista
-Fare una torta|forno|farina|uova|dolce
-Fare il bucato|lavatrice|detersivo|panni|stendere
-Fare la valigia|vestiti|viaggio|chiudere|partenza
-Fare un trasloco|scatoloni|casa nuova|camion|fatica
-Fare un nodo|corda|stringere|marinaio|scarpe
-Fare un fiocco|nastro|regalo|scarpe|nodo
-Fare un pacco|scatola|nastro|spedizione|carta
-Fare un giro|passeggiata|breve|auto|centro
-Fare un numero|telefono|tasti|chiamata|cornetta
-Fare un fischio|labbra|suono|arbitro|vigile
-Fare un applauso|mani|teatro|battere|bravo
-Fare un sorriso|bocca|felicità|denti|foto
-Fare il solletico|ridere|dita|pancia|bambini
-Fare il muso|offeso|broncio|arrabbiato|labbra
-Fare la spia|riferire|segreto|maestra|tradire
-Fare il filo|corteggiare|amore|ragazza|sguardi
-Fare il tifo|squadra|stadio|urlare|sciarpa
-Fare un pisolino in treno|viaggio|finestrino|stanchezza|riposo
-Fare un cin cin|bicchieri|brindisi|festa|vino

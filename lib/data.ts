@@ -24,6 +24,9 @@ type MatchResultRow = {
  * Calcolati una volta per richiesta anche se più parti della pagina li usano.
  */
 const getRatings = cache(async (supabase: SupabaseClient) => {
+  // Le partite di L'impostore sono veloci: contano la metà sul punteggio.
+  const { data: quick } = await supabase.from("games").select("id").eq("slug", "impostore");
+  const halfWeight = new Set((quick ?? []).map((g: { id: string }) => g.id));
   const matches: RatedMatch[] = [];
   for (let from = 0; ; from += PAGE) {
     const { data, error } = await supabase
@@ -43,6 +46,7 @@ const getRatings = cache(async (supabase: SupabaseClient) => {
         created_at: m.created_at,
         players: m.match_players.map((p) => p.player_id),
         winners: m.match_winners.map((p) => p.player_id),
+        weight: halfWeight.has(m.game_id) ? 0.5 : 1,
       });
     }
     if (data.length < PAGE) break;

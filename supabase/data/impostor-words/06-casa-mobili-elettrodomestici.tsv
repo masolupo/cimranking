@@ -11,7 +11,6 @@ Armadio|vestiti|ante|camera|appendiabiti
 Cassettiera|cassetti|camera|biancheria|mobile
 Comodino|accanto al letto|sveglia|cassetto|camera
 Letto|dormire|materasso|cuscino|camera
-Letto a castello|due piani|fratelli|scala|camera
 Materasso|dormire|molle|letto|morbido
 Cuscino|testa|piume|letto|divano
 Lenzuola|letto|cotone|bianche|coprire
@@ -31,7 +30,6 @@ Serratura|chiave|porta|chiudere|toppa
 Chiave|serratura|porta|apri|mazzo
 Campanello|ingresso|suona|din don|citofono
 Citofono|ingresso|risponde|pulsanti|palazzo
-Zerbino da ingresso|porta|asciugare|piedi|benvenuto
 Ascensore|piani|bottoni|palazzo|su e giù
 Scala|gradini|piani|salire|ringhiera
 Ringhiera|scala|balcone|sicurezza|ferro
@@ -67,15 +65,12 @@ Condominio|palazzo|spese|assemblea|vicini
 Amministratore|condominio|spese|riunione|palazzo
 Vicino|porta accanto|saluta|rumore|palazzo
 Inquilino|affitto|casa|contratto|abita
-Padrone di casa|affitto|proprietario|contratto|chiavi
 Trasloco|scatoloni|casa nuova|furgone|spostare
 Scatolone|trasloco|cartone|imballare|nastro
-Nastro adesivo|scotch|rotolo|chiudere|attaccare
 Specchio|riflesso|bagno|cornice|vetro
 Quadro|parete|cornice|dipinto|chiodo
 Cornice|foto|legno|parete|bordo
 Fotografia|ricordo|stampata|cornice|scatto
-Orologio da parete|ore|lancette|muro|tic tac
 Sveglia|mattina|suona|comodino|ore
 Calendario|giorni|mese|parete|appuntare
 Vaso|fiori|ceramica|tavolo|acqua
@@ -91,7 +86,6 @@ Scarpiera|scarpe|ingresso|mobile|ordine
 Cestino|spazzatura|rifiuti|ufficio|carta
 Pattumiera|rifiuti|cucina|sacchetto|pedale
 Sacchetto|spazzatura|plastica|nero|rifiuti
-Raccolta differenziata|carta|plastica|vetro|bidoni
 Bidone|rifiuti|strada|ruote|coperchio
 Scopa|pavimento|setole|pulire|manico
 Paletta|scopa|spazzatura|raccogliere|plastica
@@ -99,7 +93,6 @@ Straccio|pavimento|lavare|bagnato|pulire
 Secchio|acqua|pulizie|manico|plastica
 Mocho|pavimento|lavare|pulire|spugna
 Aspirapolvere|polvere|rumore|tubo|pulire
-Robot aspirapolvere|rotondo|pulisce da solo|pavimento|elettrico
 Spugna|lavare|piatti|assorbe|giallo
 Detersivo|lavare|piatti|bottiglia|pulire
 Candeggina|bianco|pulire|odore forte|bagno
@@ -109,53 +102,40 @@ Lavatrice|bucato|oblò|detersivo|centrifuga
 Asciugatrice|bucato|calore|asciutto|oblò
 Stendino|bucato|stendere|asciugare|pieghevole
 Molletta|bucato|stendere|legno|filo
-Ferro da stiro|vapore|pieghe|caldo|camicie
-Asse da stiro|ferro|stirare|camicie|pieghevole
 Camicia|colletto|bottoni|stiro|ufficio
 Bucato|lavatrice|panni|stendere|pulito
-Calzino spaiato|lavatrice|sparisce|uno solo|misterioso
 Cesto|biancheria|panni sporchi|vimini|bagno
 Armadietto|medicine|bagno|piccolo|specchio
 Lavandino|rubinetto|acqua|bagno|ceramica
 Rubinetto|acqua|gira|goccia|lavandino
 Doccia|acqua|bagno|sapone|soffione
-Vasca da bagno|schiuma|acqua|rilassarsi|bagno
 Soffione|doccia|acqua|getto|bagno
-Tenda da doccia|bagno|plastica|schizzi|anelli
 Water|bagno|sciacquone|sedile|ceramica
 Bidet|bagno|igiene|ceramica|lavaggio
 Sciacquone|water|acqua|tiro|bagno
-Carta igienica|rotolo|bagno|bianca|morbida
 Fazzoletti|naso|raffreddore|pacchetto|carta
 Asciugamano|bagno|spugna|dopo la doccia|cotone
 Accappatoio|bagno|dopo la doccia|spugna|cintura
 Spazzolino|denti|setole|mattina|bagno
 Dentifricio|denti|tubetto|menta|schiuma
-Filo interdentale|denti|dentista|sottile|pulire
 Collutorio|bocca|sciacquare|menta|alito
 Pettine|capelli|denti|pettinare|tasca
 Spazzola|capelli|setole|districare|bagno
 Phon|capelli|aria calda|asciugare|rumore
 Piastra|capelli|lisciare|calda|parrucchiera
 Rasoio|barba|lama|schiuma|bagno
-Schiuma da barba|rasoio|bomboletta|bianca|uomo
 Shampoo|capelli|schiuma|doccia|flacone
 Balsamo|capelli|morbidi|dopo shampoo|flacone
 Bagnoschiuma|doccia|profumato|schiuma|flacone
 Deodorante|ascelle|profumo|spray|sudore
 Profumo|odore|flacone|spruzzo|fragranza
 Crema|pelle|idratante|vasetto|viso
-Crema solare|spiaggia|protezione|pelle|estate
-Cotton fioc|orecchie|cotone|bastoncino|bagno
-Bilancia pesapersone|peso|bagno|chili|pedana
 Termometro|febbre|temperatura|ascella|gradi
 Cerotto|ferita|pelle|medicazione|bambini
 Garza|medicazione|ferita|bianca|ospedale
 Disinfettante|ferita|alcol|germi|bruciore
 Aspirina|mal di testa|pastiglia|dolore|farmaco
 Tachipirina|febbre|pastiglia|farmaco|dolore
-Sciroppo per la tosse|tosse|cucchiaio|farmaco|dolce
-Termosifone caldo|inverno|tubo|casa|calore
 Cassapanca|baule|seduta|legno|ingresso
 Baule|vecchio|viaggio|legno|soffitta
 Dondolo|giardino|oscilla|veranda|riposo
@@ -163,7 +143,6 @@ Amaca|giardino|dondola|sonno|estate
 Sdraio|spiaggia|piscina|riposo|pieghevole
 Ombrellone|spiaggia|ombra|estate|palo
 Piscina|nuoto|acqua|estate|tuffo
-Barbecue da giardino|carbone|griglia|estate|fumo
 Gazebo|giardino|tettoia|feste|ombra
 Pergola|giardino|vite|ombra|legno
 Cancello|ingresso|ferro|giardino|apri
@@ -185,14 +164,12 @@ Villetta|giardino|piccola|schiera|periferia
 Baita|montagna|legno|neve|rifugio
 Capanna|paglia|piccola|rifugio|legno
 Igloo|ghiaccio|neve|eschimese|cupola
-Tenda da campeggio|campeggio|telo|picchetti|notte
 Roulotte|campeggio|ruote|vacanza|trainata
 Camper|vacanza|ruote|viaggio|casa mobile
 Castello|torre|re|mura|antico
 Fortezza|mura|antica|difesa|pietra
 Torre|alta|castello|campanile|piano
 Faro|mare|luce|costa|navi
-Mulino a vento|vento|pale|olanda|farina
 Tenuta|campagna|proprietà|vigna|villa
 Casolare|campagna|vecchio|pietra|isolato
 Palafitta|acqua|legno|pali|abitazione
@@ -201,6 +178,5 @@ Ponte|fiume|attraversare|arco|strada
 Galleria|tunnel|auto|buio|montagna
 Grattacielo|alto|città|vetro|piani
 Palazzo|appartamenti|condominio|piani|scale
-Cortile interno|palazzo|stendere|bambini|dentro
 Portineria|palazzo|portinaio|posta|ingresso
 Portinaio|palazzo|chiavi|posta|ingresso

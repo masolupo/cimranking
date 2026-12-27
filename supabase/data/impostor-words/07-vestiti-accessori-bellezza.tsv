@@ -26,7 +26,6 @@ Leggings|aderenti|palestra|elastici|sport
 Tuta|sportiva|comoda|divano|felpa
 Salopette|bretelle|jeans|operaio|bambino
 Pigiama|notte|letto|comodo|dormire
-Camicia da notte|donna|letto|notte|lunga
 Vestaglia|casa|mattina|cintura|morbida
 Accappatoio|bagno|spugna|cintura|dopo doccia
 Costume|mare|spiaggia|estate|bagno
@@ -38,7 +37,6 @@ Calze|piedi|cotone|scarpe|paio
 Collant|donna|gambe|nylon|inverno
 Calzini|piedi|scarpe|paio|cotone
 Canottiera|sotto|senza maniche|intimo|estate
-Maglia intima|sotto|inverno|caldo|intimo
 Sciarpa|collo|inverno|lana|lunga
 Cappello|testa|sole|falda|moda
 Berretto|testa|inverno|lana|pon pon
@@ -50,7 +48,6 @@ Cravatta|collo|nodo|uomo|elegante
 Papillon|collo|elegante|smoking|farfalla
 Cintura|pantaloni|fibbia|cuoio|fianchi
 Bretelle|pantaloni|elastiche|spalle|vecchio stile
-Fazzoletto da collo|collo|colorato|seta|foulard
 Foulard|collo|seta|donna|elegante
 Scialle|spalle|donna|lana|serata
 Stola|spalle|elegante|serata|pelliccia
@@ -63,17 +60,13 @@ Tunica|antica|lunga|stoffa|romani
 Grembiule|cucina|sporco|scuola|davanti
 Divisa|lavoro|scuola|stessa|uniforme
 Camice|medico|bianco|ospedale|laboratorio
-Tuta da lavoro|operaio|robusta|blu|officina
-Abito da sposa|bianco|cerimonia|velo|sposa
 Velo|sposa|testa|trasparente|matrimonio
 Corona|re|oro|testa|gioielli
 Mantello|supereroe|spalle|lungo|re
 Mascotte|costume|peluche|evento|squadra
-Costume di carnevale|maschera|festa|travestimento|bambini
 Maschera|volto|carnevale|nascondere|occhi
 Parrucca|capelli finti|travestimento|testa|clown
 Scarpe|piedi|suola|lacci|paio
-Scarpe da ginnastica|sport|suola|lacci|comode
 Sneakers|moda|ginnastica|bianche|giovani
 Mocassini|eleganti|senza lacci|cuoio|uomo
 Stringate|eleganti|lacci|uomo|cerimonia
@@ -90,7 +83,6 @@ Scarponi|montagna|trekking|pesanti|neve
 Zoccoli|legno|olandesi|rumorosi|infermieri
 Pattini|ghiaccio|rotelle|lama|ruote
 Anfibi|militari|pesanti|neri|lacci
-Tacco a spillo|sottile|donna|alto|elegante
 Lacci|scarpe|nodo|stringere|stringhe
 Suola|scarpa|gomma|sotto|consumata
 Plantare|scarpa|piede|dottore|sostegno
@@ -103,17 +95,13 @@ Marsupio|vita|piccolo|turista|cerniera
 Pochette|serata|piccola|donna|elegante
 Portafoglio|soldi|carte|tasca|banconote
 Portamonete|monete|piccolo|borsa|spiccioli
-Borsa frigo|picnic|ghiaccio|cibo|campeggio
 Ombrello|pioggia|manico|aperto|bastone
 Occhiali|vista|lenti|naso|montatura
-Occhiali da sole|sole|estate|lenti scure|spiaggia
-Lenti a contatto|occhi|vista|invisibili|liquido
 Orologio|polso|ore|lancette|cinturino
 Smartwatch|polso|notifiche|digitale|passi
 Bracciale|polso|gioiello|oro|catenina
 Collana|collo|gioiello|perle|catena
 Anello|dito|gioiello|oro|fede
-Fede nuziale|anello|matrimonio|dito|oro
 Orecchini|orecchie|gioiello|pendenti|buchi
 Piercing|buco|corpo|gioiello|moda
 Spilla|giacca|gioiello|ago|appuntare
@@ -121,7 +109,6 @@ Gemelli|polsini|camicia|eleganti|uomo
 Diadema|capelli|corona|principessa|cerchietto
 Cerchietto|capelli|plastica|testa|bambina
 Forcina|capelli|metallo|piccola|raccogliere
-Elastico per capelli|coda|capelli|stringere|banda
 Fermaglio|capelli|clip|decorazione|raccogliere
 Gioielleria|anelli|vetrina|oro|regalo
 Oro|prezioso|giallo|gioiello|lingotto
@@ -146,9 +133,7 @@ Ceretta|peli|cera|estetista|dolore
 Estetista|bellezza|unghie|viso|trattamenti
 Parrucchiere|capelli|taglio|forbici|salone
 Barbiere|barba|rasoio|taglio|uomo
-Taglio di capelli|forbici|parrucchiere|corto|moda
 Tinta|capelli|colore|biondo|parrucchiere
-Messa in piega|capelli|phon|spazzola|parrucchiere
 Permanente|riccioli|capelli|anni ottanta|parrucchiere
 Barba|peli|viso|uomo|rasare
 Baffi|sopra le labbra|uomo|peli|viso
@@ -162,7 +147,6 @@ Cera|capelli|fissare|vasetto|pettinatura
 Spa|benessere|massaggio|relax|piscina
 Massaggio|muscoli|relax|mani|olio
 Sauna|caldo|legno|sudore|benessere
-Bagno turco|vapore|caldo|spa|umido
 Manicure|unghie|smalto|mani|estetista
 Pedicure|piedi|unghie|smalto|estetista
 Moda|sfilata|tendenze|abiti|stile
@@ -179,9 +163,7 @@ Cerniera|zip|giacca|apre e chiude|dentini
 Bottone|camicia|filo|asola|chiudere
 Ago|cucire|filo|pungere|cruna
 Filo|cucire|bobina|ago|colore
-Macchina da cucire|sarta|ago|pedale|cucire
 Sarta|abiti|cucire|metro|aggiustare
-Metro da sarta|misure|nastro|cucire|centimetri
 Tessuto|stoffa|cotone|rotolo|abiti
 Cotone|tessuto|pianta|morbido|maglietta
 Seta|tessuto|bruco|liscio|preziosa
@@ -189,12 +171,6 @@ Lana|pecora|maglione|calda|filato
 Lino|tessuto|estate|stropicciato|fresco
 Pelle|cuoio|giacca|animale|resistente
 Pelliccia|animale|calda|cappotto|lusso
-Jeans strappati|moda|buchi|giovani|denim
 Uniforme|scuola|lavoro|divisa|stessa
 Grembiulino|scuola|bambini|elementari|fiocco
-Cravatta regimental|righe|college|elegante|collo
-Camicia a quadri|boscaiolo|casual|flanella|quadretti
-Camicia hawaiana|fiori|estate|vacanza|colorata
-Maglia a righe|marinaio|bianco e blu|francese|moda
 Polo|colletto|maglietta|sportiva|estate
-Gilet catarifrangente|giallo|sicurezza|auto|strada

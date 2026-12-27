@@ -20,6 +20,8 @@ export type RatedMatch = {
   created_at: string;
   players: string[];
   winners: string[];
+  /** quanto pesa la partita sul punteggio (1 = normale, 0.5 = metà); assente = 1 */
+  weight?: number;
 };
 
 export type PlayerRating = Rating & { played: number; wins: number };
@@ -136,7 +138,17 @@ export function applyMatch(table: Map<string, PlayerRating>, match: RatedMatch) 
     groups.map((ids) => ids.map(current)),
     { rank: groups.map((_, i) => i + 1), model: winnerOnly },
   );
-  groups.forEach((ids, g) => ids.forEach((id, k) => set(table, id, updated[g][k])));
+  const w = match.weight ?? 1;
+  groups.forEach((ids, g) =>
+    ids.forEach((id, k) => {
+      const before = get(table, id);
+      const after = updated[g][k];
+      set(table, id, {
+        mu: before.mu + w * (after.mu - before.mu),
+        sigma: before.sigma + w * (after.sigma - before.sigma),
+      });
+    }),
+  );
 }
 
 /** Rigioca tutte le partite: classifica generale (tutti i giochi insieme) e per gioco. */

@@ -51,7 +51,6 @@ Isola|mare|circondata|naufrago
 Arcipelago|isole|mare|molte
 Istmo|terra|collega|stretto
 Capo|punta|mare|costa
-Faro naturale|costa|punta|mare
 Duna|sabbia|deserto|vento
 Deserto|sabbia|caldo|cammello
 Oasi|acqua|palme|deserto
@@ -64,10 +63,8 @@ Tundra|gelata|nord|muschi
 Taiga|conifere|nord|russia
 Prateria|erba|america|cavalli
 Steppa|erba|asia|vento
-Barriera corallina|mare|coralli|pesci
 Atollo|isola|anello|laguna
 Fiordo|norvegia|mare|montagne
-Altopiano tibetano|himalaya|alto|tibet
 Pole|nord|sud|ghiaccio
 Equatore|caldo|linea|metà
 Meridiano|linea|globo|greenwich
@@ -85,7 +82,6 @@ Asia|continente|più grande|cina
 Africa|continente|savana|caldo
 America|continente|nuovo mondo|due
 Oceania|continente|australia|isole
-Antartide continente|ghiaccio|pinguini|sud
 Sole|giorno|caldo|luce
 Luna|notte|crateri|fasi
 Stella|notte|brilla|cielo
@@ -100,7 +96,6 @@ Lampo|luce|temporale|tuono
 Tuono|rumore|temporale|boato
 Grandine|ghiaccio|palline|tempesta
 Neve|bianca|inverno|fiocchi
-Fiocco di neve|cristallo|inverno|bianco
 Nevicata|inverno|bianco|strada
 Bufera|vento forte|neve|tempesta
 Tormenta|neve|vento|montagna
@@ -123,11 +118,9 @@ Tifone|asia|tempesta|vento
 Monsone|pioggia|asia|stagione
 Alluvione|acqua|piena|danni
 Siccità|senza pioggia|secco|campi
-Ondata di caldo|afa|estate|temperature
 Afa|caldo|umido|estate
 Canicola|caldo|estate|sole
 Arcobaleno|colori|pioggia|sole
-Aurora boreale|luci|nord|cielo
 Eclissi|sole|luna|ombra
 Alba|mattina|sole|orizzonte
 Tramonto|sera|sole|rosso
@@ -146,22 +139,14 @@ Inverno|freddo|neve|dicembre
 Stagione|primavera|autunno|periodo
 Equinozio|giorno e notte uguali|stagione|marzo
 Solstizio|giorno più lungo|estate|giugno
-Anno bisestile|29 febbraio|quattro anni|calendario
 Meteo|previsioni|nuvole|temperatura
-Termometro esterno|gradi|freddo|caldo
 Barometro|pressione|aria|tempo
 Anemometro|vento|velocità|stazione
 Pluviometro|pioggia|millimetri|misura
-Previsioni del tempo|domani|nuvole|sole
 Clima|temperature|stagioni|zona
-Riscaldamento globale|clima|ghiacciai|temperature
-Effetto serra|gas|terra|riscaldamento
 Inquinamento|aria|smog|rifiuti
 Smog|città|aria|grigio
 Riciclo|carta|plastica|ambiente
-Energia solare|sole|pannelli|pulita
-Energia eolica|vento|pale|pulita
-Energia idroelettrica|acqua|diga|pulita
 Petrolio|benzina|nero|pozzo
 Carbone|nero|miniera|fuoco
 Gas|cucina|fiamma|metano
@@ -207,28 +192,18 @@ Spina|rosa|punge|cactus
 Bacca|frutto|piccolo|bosco
 Ghianda|quercia|scoiattolo|seme
 Pigna|pino|conifera|pinoli
-Aghi di pino|conifera|verde|foresta
 Tana|animale|buca|rifugio
 Nido|uccelli|uova|ramo
-Alveare naturale|api|favi|albero
 Formicaio|formiche|terra|collina
 Ragnatela|ragno|angolo|fili
 Bozzolo|bruco|seta|farfalla
-Guscio d'uovo|uovo|fragile|bianco
 Impronta|piede|orme|sabbia
 Orma|piede|animale|traccia
 Eco|montagna|ripete|voce
 Panorama|vista|montagna|bello
 Orizzonte|linea|mare|lontano
-Tramonto sul mare|rosso|sera|romantico
-Luna piena|lupi|chiara|notte
-Luna nuova|buia|invisibile|ciclo
 Mezzaluna|forma|ramadan|luna
-Stella cadente|desiderio|agosto|scia
-Via Lattea|galassia|stelle|notte
 Costellazione|stelle|disegno|cielo
-Orsa Maggiore|costellazione|carro|stelle
-Stella polare|nord|orientarsi|fissa
 Cometa|coda|spazio|natale
 Pianeta|sistema solare|orbita|sfera
 Galassia|stelle|enorme|spirale

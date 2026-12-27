@@ -18,7 +18,6 @@ Cagliari|sardegna|capoluogo|poetto
 Sassari|sardegna|nord|capoluogo
 Olbia|sardegna|porto|costa smeralda
 Alghero|sardegna|catalana|bastioni
-Reggio Calabria|stretto|bronzi|calabria
 Cosenza|calabria|città|bruzi
 Tropea|calabria|cipolla rossa|mare
 Pescara|abruzzo|mare|adriatico
@@ -40,7 +39,6 @@ Pisa|torre pendente|toscana|piazza dei miracoli
 Lucca|mura|toscana|puccini
 Livorno|toscana|porto|cacciucco
 Arezzo|toscana|giostra|fiera antiquaria
-San Gimignano|torri|toscana|medievale
 Viareggio|carnevale|versilia|mare
 Prato|toscana|tessile|distretto
 Pistoia|toscana|città|montagna
@@ -70,7 +68,6 @@ Varese|lago|lombardia|prealpi
 Bellagio|lago di como|villa|perla
 Parma|prosciutto|parmigiano|verdi
 Modena|aceto balsamico|ferrari|pavarotti
-Reggio Emilia|tricolore|emilia|parmigiano
 Ferrara|estense|biciclette|emilia
 Ravenna|mosaici|bizantina|romagna
 Rimini|riviera|spiaggia|fellini
@@ -88,9 +85,7 @@ Alessandria|piemonte|cittadella|capoluogo
 Novara|piemonte|riso|capoluogo
 Vercelli|riso|piemonte|risaie
 Sanremo|festival|riviera|fiori
-La Spezia|liguria|golfo|cinque terre
 Portofino|liguria|lusso|borgo
-Cinque Terre|liguria|borghi|colorati
 Savona|liguria|porto|città
 Imperia|liguria|olio|riviera
 Pompei|scavi|vesuvio|romana
@@ -135,55 +130,18 @@ Tuscia|lazio|etruschi|viterbo
 Cassino|monastero|montecassino|guerra
 Gaeta|lazio|golfo|mare
 Colosseo|anfiteatro|gladiatori|roma
-Fori Imperiali|romani|rovine|roma
 Pantheon|tempio|oculo|roma
-Fontana di Trevi|monete|roma|barocca
-Piazza di Spagna|scalinata|roma|fiori
-Piazza Navona|roma|fontane|barocca
-Castel Sant'Angelo|roma|angelo|mausoleo
-Basilica di San Pietro|vaticano|cupola|roma
-Cappella Sistina|affreschi|vaticano|conclave
-Musei Vaticani|vaticano|collezione|arte
 Vaticano|papa|stato|piccolo
-Piazza San Marco|venezia|piccioni|campanile
-Ponte di Rialto|venezia|canale|mercato
-Ponte dei Sospiri|venezia|prigione|canale
-Canal Grande|venezia|gondole|palazzi
 Murano|vetro|venezia|isola
 Burano|merletti|case colorate|isola
-Lido di Venezia|mare|film|festival
-Duomo di Milano|guglie|madonnina|piazza
-Galleria Vittorio Emanuele|milano|shopping|toro
-Castello Sforzesco|milano|fossato|torre
-Teatro alla Scala milano|opera|prima|sette dicembre
 Navigli|canali|milano|aperitivo
-Ultima Cena|leonardo|milano|refettorio
-San Siro|stadio|milano|derby
-Allianz Stadium|juventus|torino|stadio
-Mole Antonelliana|torino|cinema|cupola
-Museo Egizio|torino|mummie|faraoni
-Palazzo Reale|torino|savoia|reggia
 Superga|basilica|torino|collina
-Duomo di Firenze|cupola|brunelleschi|campanile
-Ponte Vecchio|firenze|orafi|arno
 Uffizi|firenze|galleria|quadri
-Palazzo Vecchio|firenze|torre|piazza
-Piazzale Michelangelo|firenze|panorama|david
 David|michelangelo|firenze|statua
-Torre di Pisa|pendente|inclinata|toscana
-Piazza del Campo|siena|conchiglia|palio
-Basilica di San Francesco|assisi|affreschi|giotto
-Reggia di Caserta|caserta|giardino|vanvitelli
 Vesuvio|vulcano|napoli|pompei
 Etna|vulcano|sicilia|fuma
-Stromboli vulcano|eolie|eruzioni|isola
-Campi Flegrei|vulcano|napoli|bradisismo
 Dolomiti|montagne|rosa|unesco
-Monte Bianco|montagna|alpi|più alto
 Cervino|montagna|piramide|alpi
-Monte Rosa|montagna|alpi|ghiacciai
-Gran Paradiso|parco|alpi|stambecco
-Gran Sasso|montagna|abruzzo|appennini
 Appennini|montagne|dorsale|italia
 Alpi|montagne|nord|neve
 Po|fiume|pianura|lungo
@@ -191,13 +149,6 @@ Tevere|fiume|roma|ponti
 Arno|fiume|firenze|ponte
 Adige|fiume|verona|nord
 Piave|fiume|veneto|guerra
-Lago di Garda|lago|più grande|vento
-Lago Maggiore|lago|isole borromee|piemonte
-Lago di Como|lago|villa|clooney
-Lago d'Iseo|lago|passerelle|floating piers
-Lago Trasimeno|lago|umbria|isole
-Lago di Bolsena|lago|lazio|vulcanico
-Lago di Braies|lago|dolomiti|barche
 Sardegna|isola|mare|costa smeralda
 Sicilia|isola|etna|più grande
 Toscana|chianti|firenze|colline
@@ -217,27 +168,14 @@ Friuli|trieste|montagna|confine
 Trentino|montagne|mele|dolomiti
 Emilia-Romagna|bologna|motori|cucina
 Molise|piccola|campobasso|regione
-Valle d'Aosta|montagne|piccola|bilingue
 Stivale|italia|forma|penisola
-Pianura Padana|piatta|po|nebbia
 Maremma|toscana|buttero|palude
 Salento|puglia|tacco|mare
 Gargano|puglia|sperone|foresta
 Langhe|piemonte|vigne|barolo
-Chianti regione|toscana|vino|colline
-Costa Smeralda|sardegna|lusso|yacht
-Costiera Amalfitana|campania|strada|limoni
-Riviera Romagnola|rimini|spiaggia|discoteche
-Riviera Ligure|liguria|mare|palme
-Delta del Po|palude|uccelli|veneto
 Valpolicella|veneto|vino|amarone
 Franciacorta|lombardia|spumante|vigne
-Val Gardena|dolomiti|sci|alto adige
-Val di Fassa|dolomiti|sci|trentino
-Alpe di Siusi|dolomiti|prati|alto adige
 Cervinia|sci|cervino|valle d'aosta
 Sestriere|sci|piemonte|olimpiadi
-Madonna di Campiglio|sci|trentino|vip
 Bormio|sci|lombardia|terme
 Livigno|sci|lombardia|duty free
-Cortina d'Ampezzo|sci|olimpiadi|dolomiti

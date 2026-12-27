@@ -12,10 +12,9 @@ export const metadata: Metadata = { title: "Giochi" };
 
 export default async function GiochiPage() {
   const { supabase } = await requireProfile();
-  const [{ data: allGames }, { data: counts }, { count: openImpostor }] = await Promise.all([
+  const [{ data: allGames }, { data: counts }] = await Promise.all([
     supabase.from("games").select("*").order("name").returns<Game[]>(),
     supabase.from("matches").select("game_id"),
-    supabase.from("impostor_rooms").select("id", { count: "exact", head: true }).neq("status", "done"),
   ]);
 
   const matchCount = new Map<string, number>();
@@ -39,11 +38,6 @@ export default async function GiochiPage() {
             >
               <div className="relative grid aspect-[4/3] place-content-center bg-secondary">
                 <Ghost className="size-12 text-muted-foreground transition-transform duration-300 group-hover:scale-110 motion-reduce:transition-none" aria-hidden="true" />
-                {!!openImpostor && (
-                  <span className="absolute top-2 right-2 rounded-full bg-primary px-2 py-0.5 text-xs font-semibold text-primary-foreground">
-                    In corso
-                  </span>
-                )}
               </div>
               <div className="p-3">
                 <p className="truncate font-heading font-semibold">L&apos;impostore</p>

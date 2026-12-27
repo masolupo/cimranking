@@ -1,9 +1,7 @@
 Cane|migliore amico|abbaia|guinzaglio|pelo
 Gatto|fa le fusa|miagola|graffia|baffi
 Criceto|ruota|roditore piccolo|guance piene|gabbietta
-Porcellino d'India|roditore domestico|cavia|pelo corto|fieno
 Coniglio|orecchie lunghe|carota|salta|coda corta
-Pesce rosso|acquario|vasca|bolle|squame
 Canarino|canta|gabbia|giallo|uccellino
 Pappagallo|ripete le parole|colorato|becco curvo|tropici
 Cavallo|galoppa|scuderia|criniera|sella
@@ -23,7 +21,6 @@ Papera|stagno|pulcino giallo|nuota|qua qua
 Mulo|incrocio|robusto|soma|testardo
 Pony|piccolo cavallo|cavalcare|bambini|criniera
 Furetto|lungo e sottile|domestico|pelo morbido|dispettoso
-Tartaruga domestica|guscio|lenta|terrario|testuggine
 Pettirosso|petto rosso|uccellino|giardino|inverno
 Cardellino|colorato|canta|testa rossa|piccolo
 Cocorita|piccolo pappagallo|gabbietta|verde e giallo|domestico
@@ -38,18 +35,15 @@ Maialino|piccolo|rosa|porchetta|coda arricciata
 Puledro|giovane|cavallino|zampe lunghe|appena nato
 Gattino|piccolo|miagola|palla di pelo|gomitolo
 Cucciolo|piccolo|giocoso|latte|abbaia piano
-Pastore tedesco|poliziotto|razza|grande|fedele
 Labrador|razza|pelo chiaro|buono|riporta
 Barboncino|riccioli|piccolo|toelettatura|razza
 Bulldog|muso schiacciato|tozzo|razza|pieghe
 Chihuahua|minuscolo|messico|trema|razza
 Husky|slitta|occhi azzurri|nord|razza
-Golden retriever|pelo dorato|razza|buono|cane famiglia
 Dalmata|macchie|pompieri|bianco e nero|razza
 Bassotto|lungo|zampe corte|salsiccia|razza
 Siamese|gatto|occhi azzurri|razza|thailandese
 Persiano|gatto|pelo lungo|muso piatto|razza
-Maine Coon|gatto gigante|razza|pelo lungo|america
 Sphynx|senza pelo|gatto|razza|rugoso
 Gabbietta|casa|piccola|sbarre|uccellino
 Cuccia|casa del cane|riposo|piccola|cortile
@@ -108,7 +102,6 @@ Voliera|uccelli|grande|rete|volare
 Cavalcata|cavallo|passeggiata|sella|campagna
 Maneggio|cavalli|equitazione|sella|scuderia
 Sella|cavallo|cavalcare|cuoio|staffa
-Ferro di cavallo|fortuna|zoccolo|portafortuna|chiodi
 Staffa|cavallo|piede|sella|cavaliere
 Redini|cavallo|guidare|cuoio|briglia
 Fieno|cavalli|erba secca|balla|stalla
@@ -118,8 +111,6 @@ Salsiccia|maiale|carne|griglia|insaccato
 Prosciutto|maiale|stagionato|panino|San Daniele
 Lardo|grasso|maiale|colonnata|bianco
 Pancetta|carbonara|maiale|affumicata|striscioline
-Uovo di Pasqua|cioccolato|sorpresa|pasqua|regalo
-Paperella di gomma|bagnetto|gialla|giocattolo|galleggia
 Peluche|morbido|bambini|orsetto|abbraccio
 Girasole|giallo|campo|semi|alto
 Cortile|fuori|casa|polli|ghiaia
@@ -150,7 +141,6 @@ Fiera|bestiame|mercato|paese|bancarelle
 Rodeo|cavallo|toro|texas|cowboy
 Cowboy|cavallo|lazo|far west|cappello
 Lazo|corda|cowboy|cappio|bestiame
-Pony express|posta|cavallo|west|corriere
 Carretto|cavallo|ruote|siciliano|trasporto
 Carrozza|cavalli|principessa|ruote|nobile
 Slitta|neve|renne|natale|cani
@@ -164,5 +154,3 @@ Dromedario|una gobba|deserto|arabia|cammello
 Bufala|mozzarella|campania|acqua|bovino
 Bisonte|prateria|america|selvaggio|massiccio
 Cinghiale|bosco|ragù|zanne|selvatico
-Oca del Nilo|africa|fiume|uccello|marrone
-Mulo da soma|montagna|carico|resistente|passo lento

@@ -17,7 +17,6 @@ Uva|vino|grappolo|vendemmia|acini
 Anguria|estate|semi neri|rossa dentro|fetta
 Melone|prosciutto|estate|arancione dentro|dolce
 Fico|dolce|autunno|semini|albero
-Fico d'India|spine|sicilia|pala|frutto
 Melograno|chicchi rossi|ricco di semi|autunno|frutto
 Kiwi|verde dentro|peloso|vitamina C|neozelandese
 Ananas|tropicale|ciuffo|pizza|spinoso
@@ -36,14 +35,11 @@ Anacardo|noce|curva|salato|aperitivo
 Pinolo|pesto|piccolo|pigna|bianco
 Dattero|palma|dolce|deserto|secco
 Uvetta|panettone|uva secca|piccola|dolce
-Mela cotogna|cotognata|profumata|autunno|frutto
-Limone verde|lime|acido|cocktail|agrume
 Lime|verde|mojito|acido|agrume
 Cedro|agrume|grande|profumo|canditi
 Bergamotto|tè|agrume|calabria|profumo
 Carota|arancione|coniglio|radice|vista
 Patata|tubero|fritta|terra|purè
-Patata dolce|arancione|americana|forno|tubero
 Pomodoro|rosso|sugo|salsa|insalata
 Cetriolo|verde|insalata|fresco|sott'aceto
 Zucchina|verde|fiori|allungata|grigliata
@@ -66,8 +62,6 @@ Radicchio|rosso|amarognolo|treviso|insalata
 Cavolo|verde|foglie|bollito|ortaggio
 Cavolfiore|bianco|bollito|infiorescenza|ortaggio
 Broccoli|verde|alberelli|bambini|ortaggio
-Cavolo cappuccio|rotondo|crauti|viola|ortaggio
-Cavolini di Bruxelles|piccoli|palline verdi|odore|ortaggio
 Zucca|halloween|arancione|autunno|risotto
 Rapa|radice|bianca e viola|orto|inverno
 Ravanello|rosso|piccante|piccolo|radice
@@ -87,7 +81,6 @@ Avena|fiocchi|colazione|cereale|porridge
 Segale|cereale|pane scuro|nord|campo
 Farro|cereale|zuppa|antico|insalata
 Quinoa|cereale|perù|senza glutine|chicchi
-Cous cous|semola|granelli|africa|nord africa
 Funghi|bosco|cappello|porcini|pioggia
 Porcino|fungo|bosco|pregiato|risotto
 Champignon|fungo|coltivato|bianco|piatto
@@ -103,7 +96,6 @@ Alloro|foglia|aroma|ragù|corona
 Maggiorana|erba|aroma|profumata|pizza
 Zafferano|rosso|risotto|costoso|stigma
 Cannella|bastoncino|dolci|marrone|aroma
-Noce moscata|grattugiata|besciamella|spezia|aroma
 Pepe|macinare|nero|spezia|starnuto
 Sale|bianco|mare|condimento|salino
 Zucchero|dolce|cubetto|canna|bianco
@@ -115,12 +107,10 @@ Burro|grasso|panetto|panna|spalmare
 Margarina|grasso|vegetale|spalmabile|cucina
 Strutto|grasso|maiale|cucina|tradizionale
 Pane|forno|crosta|mollica|tavola
-Pane carasau|sardegna|sottile|croccante|pastore
 Focaccia|olio|genova|forno|sale
 Piadina|romagna|rotonda|prosciutto|ripiena
 Grissini|torino|sottili|croccanti|stick
 Crackers|salati|croccanti|snack|quadrati
-Fette biscottate|colazione|croccanti|marmellata|tostate
 Pasta|spaghetti|acqua bollente|italia|forno
 Spaghetti|lunghi|sottili|pomodoro|forchetta
 Penne|rigate|sugo|corte|arrabbiata
@@ -138,25 +128,18 @@ Bucatini|buco|amatriciana|lunghi|romano
 Paccheri|grandi|napoli|ripieni|pasta
 Cannelloni|ripieni|forno|tubi|besciamella
 Vermicelli|sottilissimi|pasta|brodo|capelli
-Pasta al forno|domenica|besciamella|pasticciata|pasta
 Carbonara|uovo|guanciale|romana|spaghetti
 Amatriciana|guanciale|pomodoro|pecorino|bucatini
-Cacio e pepe|romana|pecorino|pepe nero|spaghetti
 Pesto|genovese|basilico|pinoli|verde
 Ragù|bolognese|carne|pomodoro|lungo
-Aglio olio e peperoncino|semplice|spaghetti|mezzanotte|piccante
 Risotto|riso|brodo|mantecato|milano
-Risotto alla milanese|zafferano|giallo|milano|riso
 Polenta|mais|giallo|nord|taglierino
 Minestrone|verdure|zuppa|caldo|brodo
 Zuppa|calda|cucchiaio|brodo|inverno
 Brodo|caldo|tortellini|pollo|cucchiaio
 Ribollita|toscana|pane|cavolo nero|zuppa
-Pasta e fagioli|zuppa|legumi|rustica|piatto unico
 Frittata|uova|padella|cipolle|girata
 Omelette|uova|francese|ripiegata|padella
-Uova strapazzate|colazione|padella|cremose|inglese
-Uova sode|sode|guscio|sedici minuti|colazione
 Cotoletta|panata|milanese|fritta|carne
 Scaloppina|carne|limone|sottile|fetta
 Bistecca|carne|griglia|fiorentina|sangue
@@ -169,15 +152,9 @@ Brasato|vino|barolo|cotto lento|carne
 Ossobuco|milanese|osso|midollo|gremolata
 Saltimbocca|romano|prosciutto|salvia|vitello
 Pollo|arrosto|ali|coscia|pennuto
-Pollo fritto|panato|americano|croccante|kfc
-Tacchino arrosto|ringraziamento|forno|festa|pennuto
-Anatra all'arancia|francese|elegante|arancia|carne
-Coniglio alla cacciatora|carne|sugo|campagna|piatto
 Agnello|pasqua|arrosto|scottadito|carne
 Maiale|porchetta|salumi|rosa|carne
 Porchetta|maiale|arrosto|panino|ariccia
-Prosciutto crudo|stagionato|parma|fette|salume
-Prosciutto cotto|panino|rosa|affettato|salume
 Salame|affettato|stagionato|piccante|insaccato
 Mortadella|bologna|pistacchi|rosa|affettato
 Speck|alto adige|affumicato|fette|salume
@@ -186,16 +163,7 @@ Pancetta|carbonara|bacon|striscioline|maiale
 Guanciale|carbonara|grasso|romano|maiale
 Nduja|calabria|spalmabile|piccante|salume
 Wurstel|salsiccia|hot dog|bollito|tedesco
-Pesce al forno|sale|orata|cartoccio|secondo
-Fritto misto|calamari|gamberi|olio|mare
-Frittura di paranza|fritto|pesce|napoli|mare
 Baccalà|merluzzo|sotto sale|mantecato|venezia
-Sarde in saor|venezia|agrodolce|cipolle|pesce
-Spaghetti allo scoglio|frutti di mare|cozze|vongole|mare
-Risotto alla pescatora|mare|frutti di mare|riso|pesce
-Insalata di mare|polpo|fredda|gamberi|antipasto
-Insalata caprese|mozzarella|pomodoro|basilico|bianca rossa verde
-Insalata russa|maionese|patate|natale|piselli
 Panzanella|pane raffermo|toscana|pomodoro|estate
 Parmigiana|melanzane|forno|mozzarella|sud
 Caponata|siciliana|melanzane|agrodolce|antipasto
@@ -203,15 +171,8 @@ Bruschetta|pane|pomodoro|aglio|antipasto
 Crostini|toscani|fegatini|pane|antipasto
 Supplì|roma|riso|telefono|fritto
 Arancino|sicilia|riso|palla|fritto
-Olive all'ascolana|ascoli|ripiene|fritte|antipasto
-Mozzarella in carrozza|fritta|pane|filante|antipasto
-Pizza margherita|pomodoro|mozzarella|basilico|napoli
-Pizza diavola|salame piccante|rossa|forno|pizza
-Pizza quattro formaggi|bianca|gorgonzola|filante|pizza
 Calzone|pizza chiusa|ripieno|forno|fritto
-Pizza al taglio|romana|rettangolare|trancio|pizzeria
 Tramezzino|triangolare|morbido|bar|maionese
 Toast|prosciutto|formaggio|piastra|bar
 Panino|pane|ripieno|pranzo|merenda
 Sandwich|pane|inglese|ripieno|pranzo
-Club sandwich|tre strati|hotel|pollo|stuzzicadenti

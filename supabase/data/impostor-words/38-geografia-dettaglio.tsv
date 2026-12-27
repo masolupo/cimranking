@@ -10,7 +10,6 @@ Reno|fiume|bologna|germania|emilia
 Volturno|fiume|campania|caserta|sud
 Tamigi|fiume|londra|big ben|inghilterra
 Senna|fiume|parigi|ponti|torre eiffel
-Reno europeo|fiume|germania|castelli|colonia
 Danubio|fiume|vienna|budapest|valzer
 Nilo|fiume|egitto|piramidi|africa
 Amazzoni|fiume|sudamerica|foresta|enorme
@@ -21,35 +20,6 @@ Volga|fiume|russia|lungo|mosca
 Tigri|fiume|iraq|mesopotamia|antico
 Eufrate|fiume|iraq|mesopotamia|antico
 Giordano|fiume|battesimo|israele|bibbia
-Lago di Garda|lago|veneto|windsurf|grande
-Lago Maggiore|lago|isole borromee|piemonte|stresa
-Lago di Como|lago|lombardia|clooney|ramo
-Lago d'Iseo|lago|christo|lombardia|monteisola
-Lago Trasimeno|lago|umbria|perugia|isole
-Lago di Bolsena|lago|lazio|vulcanico|viterbo
-Lago di Bracciano|lago|lazio|roma|vulcanico
-Lago di Como Bellagio|lago|ville|turismo|perla
-Lago di Braies|lago|dolomiti|verde|barchette
-Lago di Resia|lago|campanile|trentino|sommerso
-Lago Ontario|lago|canada|niagara|grande
-Lago Victoria|lago|africa|nilo|enorme
-Lago Lemano|lago|ginevra|svizzera|francia
-Lago di Costanza|lago|germania|svizzera|austria
-Lago Baikal|lago|siberia|profondo|russia
-Mar Mediterraneo|mare|europa|africa|turismo
-Mar Adriatico|mare|romagna|croazia|riviera
-Mar Tirreno|mare|liguria|toscana|isole
-Mar Ionio|mare|puglia|grecia|azzurro
-Mar Ligure|mare|genova|riviera|liguria
-Mar Rosso|mare|egitto|corallo|coralli
-Mar Nero|mare|turchia|russia|odessa
-Mar Baltico|mare|svezia|nord|ghiaccio
-Mare del Nord|mare|olanda|inghilterra|petrolio
-Mar dei Caraibi|mare|turchese|palme|pirati
-Oceano Atlantico|oceano|america|europa|titanic
-Oceano Pacifico|oceano|enorme|isole|hawaii
-Oceano Indiano|oceano|india|africa|maldive
-Oceano Artico|oceano|ghiaccio|polo nord|orsi
 Sicilia|isola|etna|trinacria|mediterraneo
 Sardegna|isola|nuraghi|mare|costa smeralda
 Corsica|isola|francia|napoleone|mediterraneo
@@ -86,7 +56,6 @@ Tenerife|isola|teide|spagna|canarie
 Islanda|isola|ghiaccio|geyser|vulcani
 Groenlandia|isola|ghiaccio|enorme|danese
 Irlanda|isola|verde|trifoglio|birra
-Sri Lanka|isola|tè|elefanti|india
 Bali|isola|indonesia|templi|surf
 Giava|isola|indonesia|vulcani|caffè
 Sumatra|isola|indonesia|orangutan|foresta
@@ -94,13 +63,11 @@ Borneo|isola|giungla|orangutan|asia
 Hokkaido|isola|giappone|neve|nord
 Honshu|isola|giappone|tokyo|grande
 Tasmania|isola|australia|diavolo|sud
-Nuova Zelanda|isole|kiwi|maori|hobbit
 Hawaii|isole|surf|vulcani|ghirlande
 Tahiti|isola|polinesia|lagune|paradiso
 Maldive|isole|atolli|mare cristallino|lusso
 Seychelles|isole|spiagge|granito|tartarughe
 Mauritius|isola|dodo|spiagge|oceano indiano
-Madagascar isola|lemuri|africa|baobab|oceano
 Zanzibar|isola|spezie|africa|spiagge
 Cuba|isola|sigari|havana|caraibi
 Giamaica|isola|reggae|caraibi|bolt
@@ -109,24 +76,17 @@ Bahamas|isole|caraibi|spiagge|paradiso
 Alpi|montagne|catena|neve|europa
 Appennini|montagne|italia|spina dorsale|catena
 Dolomiti|montagne|rosa|tre cime|unesco
-Monte Bianco|montagna|più alta|alpi|francia
 Cervino|montagna|piramide|zermatt|alpi
-Monte Rosa|montagna|alpi|ghiacciai|piemonte
-Gran Paradiso|montagna|parco|stambecchi|alpi
-Tre Cime di Lavaredo|dolomiti|tre|veneto|iconiche
 Marmolada|dolomiti|ghiacciaio|regina|veneto
-Gran Sasso|montagna|abruzzo|appennini|campo imperatore
 Etna|vulcano|sicilia|catania|lava
 Vesuvio|vulcano|napoli|pompei|eruzione
 Everest|montagna|più alta|himalaya|nepal
 K2|montagna|italiani|karakorum|seconda
 Kilimangiaro|montagna|africa|tanzania|neve
 Fuji|montagna|giappone|vulcano|neve
-Monte Olimpo|montagna|grecia|dei|alta
 Ararat|montagna|arca|turchia|noè
 Sinai|montagna|mosè|egitto|dieci comandamenti
 Ande|montagne|sudamerica|lunghe|perù
-Montagne Rocciose|montagne|america|parchi|orsi
 Himalaya|montagne|everest|tibet|alte
 Pirenei|montagne|spagna|francia|confine
 Carpazi|montagne|romania|dracula|europa
@@ -141,8 +101,6 @@ Antartide|continente|ghiaccio|pinguini|polo sud
 Africa|continente|savana|leoni|sahara
 Asia|continente|enorme|cina|india
 Europa|continente|unione|italia|vecchio
-America del Nord|continente|usa|canada|messico
-America del Sud|continente|amazzonia|ande|brasile
 Oceania|continente|australia|isole|pacifico
 Italia|stivale|roma|pasta|mare
 Francia|parigi|vino|torre eiffel|baguette
@@ -162,7 +120,6 @@ Svezia|stoccolma|ikea|abba|nobel
 Norvegia|oslo|fiordi|vichinghi|salmone
 Finlandia|helsinki|saune|laghi|babbo natale
 Polonia|varsavia|chopin|pierogi|europa
-Repubblica Ceca|praga|birra|castelli|boemia
 Ungheria|budapest|goulash|danubio|paprika
 Romania|bucarest|dracula|transilvania|carpazi
 Bulgaria|sofia|yogurt|rose|balcani
@@ -185,11 +142,9 @@ Giappone|tokyo|sushi|samurai|sole nascente
 India|new delhi|curry|taj mahal|mucche
 Thailandia|bangkok|templi|spiagge|elefanti
 Vietnam|hanoi|risaie|motorini|guerra
-Corea del Sud|seul|kpop|kimchi|asia
 Indonesia|giakarta|isole|bali|vulcani
 Australia|canguri|sydney|outback|koala
 Canada|ottawa|acero|neve|hockey
-Stati Uniti|washington|hamburger|statua|stelle e strisce
 Messico|tacos|maya|sombrero|città del messico
 Brasile|rio|samba|calcio|amazzonia
 Argentina|buenos aires|tango|carne|messi
@@ -197,7 +152,6 @@ Cile|santiago|ande|lungo|vino
 Perù|lima|inca|machu picchu|lama
 Colombia|bogotà|caffè|cumbia|esmeraldas
 Venezuela|caracas|petrolio|cascate|angel
-Cuba nazione|havana|sigari|rum|rivoluzione
 Roma|capitale|colosseo|papa|antica
 Milano|moda|duomo|navigli|finanza
 Napoli|vesuvio|pizza|golfo|partenope
@@ -217,9 +171,7 @@ Bolzano|alto adige|mele|tedesco|funivie
 Perugia|cioccolato|umbria|università|etrusca
 Ancona|porto|marche|adriatico|conero
 Pescara|d'annunzio|mare|abruzzo|ponte
-Cagliari città|sardegna|poetto|capoluogo|mare
 Sassari|sardegna|nord|capoluogo|università
-Reggio Calabria|bronzi|stretto|calabria|lungomare
 Lecce|barocco|salento|pasticciotto|puglia
 Taranto|mar piccolo|ilva|puglia|ponte girevole
 Salerno|costiera|luci d'artista|campania|golfo
@@ -234,45 +186,30 @@ Assisi|francesco|basilica|umbria|pellegrini
 Pompei|vesuvio|rovine|romana|eruzione
 Matera|sassi|basilicata|grotte|capitale cultura
 Alberobello|trulli|puglia|coni|unesco
-Cinque Terre|liguria|borghi|colorati|sentieri
 Portofino|liguria|lusso|yacht|baia
-Sanremo città|fiori|festival|riviera|liguria
 Amalfi|costiera|limoni|campania|scale
 Positano|costiera|colori|campania|moda
 Taormina|sicilia|teatro greco|etna|turismo
 Cefalù|sicilia|duomo|spiaggia|normanni
 Ortigia|siracusa|isola|sicilia|barocca
-Valle dei Templi|agrigento|sicilia|dorica|templi
 Selinunte|sicilia|templi|greca|rovine
 Cortina|dolomiti|neve|sci|olimpiadi
 Courmayeur|monte bianco|sci|valle d'aosta|neve
-Madonna di Campiglio|trentino|sci|neve|dolomiti
 Cervinia|cervino|sci|piemonte|neve
-Livigno città|sci|duty free|lombardia|neve
 Bormio|terme|sci|valtellina|neve
 Sestriere|sci|piemonte|neve|olimpiadi
-San Marino|repubblica|titano|monte|piccolo stato
 Vaticano|papa|san pietro|piccolo|stato
 Monaco|principato|grimaldi|formula uno|casinò
 Andorra|principato|pirenei|sci|piccolo
 Liechtenstein|principato|piccolo|alpi|stato
-New York|statua libertà|grattacieli|taxi|manhattan
-Los Angeles|hollywood|cinema|sole|spiaggia
-San Francisco|golden gate|tram|collina|baia
-Las Vegas|casinò|luci|deserto|neon
 Chicago|vento|jazz|grattacieli|lago
 Miami|spiaggia|sole|latino|florida
 Washington|casa bianca|capitale|obelisco|presidente
 Boston|università|harvard|tè|massachusetts
 Toronto|canada|cn tower|lago|grande
 Montréal|canada|francese|hockey|inverno
-Rio de Janeiro|cristo|carnevale|copacabana|samba
-Buenos Aires|tango|obelisco|argentina|capitale
 Lima|perù|capitale|costa|inca
-Santiago del Cile|capitale|ande|vino|smog
-Città del Messico|capitale|enorme|maya|azteca
 L'Avana|cuba|auto d'epoca|sigari|malecón
-Londra Tower Bridge|ponte|fiume|torri|apribile
 Madrid|capitale|prado|real|spagna
 Barcellona|gaudì|sagrada familia|ramblas|mare
 Siviglia|flamenco|plaza|spagna|alcázar
@@ -282,7 +219,6 @@ Porto|vino|portogallo|ponte|fiume
 Amsterdam|canali|biciclette|tulipani|case
 Bruxelles|ue|manneken pis|cioccolato|capitale
 Berlino|muro|porta di brandeburgo|capitale|divisa
-Monaco di Baviera|oktoberfest|birra|baviera|bayern
 Amburgo|porto|germania|nord|beatles
 Francoforte|banche|germania|salsicce|aeroporto
 Vienna|valzer|caffè|sissi|danubio
@@ -291,7 +227,6 @@ Budapest|danubio|terme|parlamento|ponti
 Varsavia|polonia|capitale|chopin|ricostruita
 Cracovia|polonia|castello|auschwitz|università
 Mosca|cremlino|piazza rossa|metro|capitale
-San Pietroburgo|zar|ermitage|neve|canali
 Stoccolma|svezia|isole|nobel|capitale
 Copenaghen|danimarca|sirenetta|tivoli|capitale
 Oslo|norvegia|fiordi|vichinghi|capitale
@@ -302,11 +237,9 @@ Edimburgo|scozia|castello|capitale|festival
 Atene|grecia|acropoli|partenone|capitale
 Istanbul|turchia|bosforo|moschea blu|bazar
 Gerusalemme|santa|mura|religioni|città
-Il Cairo|egitto|piramidi|nilo|caotica
 Marrakech|marocco|souk|medina|rosa
 Dubai|emirati|burj khalifa|lusso|deserto
 Singapore|città stato|marina bay|pulita|asia
-Hong Kong|grattacieli|porto|cina|isola
 Shanghai|cina|skyline|porto|moderna
 Pechino|capitale|città proibita|muraglia|cina
 Tokyo|capitale|neon|sushi|affollata
@@ -316,11 +249,9 @@ Seul|corea|kpop|grattacieli|capitale
 Bangkok|thailandia|templi|tuk tuk|capitale
 Hanoi|vietnam|motorini|capitale|lago
 Mumbai|india|bollywood|caotica|porto
-New Delhi|india|capitale|caos|tempio
 Sydney|australia|opera house|ponte|porto
 Melbourne|australia|tram|caffè|tennis
 Auckland|nuova zelanda|vele|porto|vulcani
-Città del Capo|sudafrica|table mountain|vento|vigneti
 Nairobi|kenya|capitale|safari|parco
 Johannesburg|sudafrica|miniere|oro|grande
 Casablanca|marocco|film|moschea|porto
