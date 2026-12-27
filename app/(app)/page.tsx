@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Plus, Store, Trophy } from "lucide-react";
-import { CoinBadge, CoinIcon } from "@/components/coin-badge";
+import { CoinBadge } from "@/components/coin-badge";
 import { MatchList } from "@/components/match-list";
 import { SectionTitle } from "@/components/page-header";
 import { PlayerAvatar } from "@/components/player-avatar";
@@ -10,7 +10,6 @@ import { buttonVariants } from "@/components/ui/button";
 import { requireProfile } from "@/lib/auth";
 import { getEloDeltas, getMatches, getOverallLeaderboard, getPlayerCards, playersById } from "@/lib/data";
 import { RATING } from "@/lib/rating";
-import { RULES } from "@/lib/rules";
 import { cn } from "@/lib/utils";
 
 export default async function HomePage() {
@@ -28,7 +27,7 @@ export default async function HomePage() {
 
   return (
     <>
-      <section className="mt-4 mb-6 flex flex-wrap items-center gap-x-4 gap-y-4">
+      <section className="mt-4 mb-8 flex flex-wrap items-center gap-x-4 gap-y-4">
         <Link href={`/profilo/${me.id}`} className="shrink-0" aria-label="Il mio profilo">
           <PlayerAvatar player={me} size="mdl" />
         </Link>
@@ -76,18 +75,6 @@ export default async function HomePage() {
           </Link>
         </div>
       </section>
-
-      <div className="mb-8 flex flex-wrap gap-3 rounded-xl border bg-accent/60 p-4 text-sm">
-        <span className="inline-flex items-center gap-1">
-          vittoria = {RULES.win.coins} <CoinIcon />
-        </span>
-        <span className="inline-flex items-center gap-1">
-          partecipazione = {RULES.participation.coins} <CoinIcon />
-        </span>
-        <Link href="/negozio" className="font-medium text-primary underline-offset-4 hover:underline">
-          Spendi le monete nel negozio
-        </Link>
-      </div>
 
       <section>
         <SectionTitle>Ultime partite</SectionTitle>
