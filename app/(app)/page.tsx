@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Plus } from "lucide-react";
+import { Plus, Store, Trophy } from "lucide-react";
 import { CoinBadge, CoinIcon } from "@/components/coin-badge";
 import { MatchList } from "@/components/match-list";
 import { SectionTitle } from "@/components/page-header";
@@ -64,12 +64,17 @@ export default async function HomePage() {
             </Link>
           </p>
         </div>
-        <Link
-          href="/partite/nuova"
-          className={cn(buttonVariants({ size: "lg" }), "h-11 w-full px-4 sm:w-auto")}
-        >
-          <Plus /> Registra partita
-        </Link>
+        <div className="grid w-full grid-cols-2 gap-2 sm:w-auto">
+          <Link href="/partite/nuova" className={cn(buttonVariants({ size: "lg" }), "col-span-2 h-11 px-4")}>
+            <Plus /> Registra partita
+          </Link>
+          <Link href="/negozio" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-11 px-4")}>
+            <Store /> Negozio
+          </Link>
+          <Link href="/classifica" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-11 px-4")}>
+            <Trophy /> Classifica
+          </Link>
+        </div>
       </section>
 
       <div className="mb-8 flex flex-wrap gap-3 rounded-xl border bg-accent/60 p-4 text-sm">
