@@ -12,6 +12,7 @@ export type PlayerCard = Cosmetics & {
   display_name: string;
   avatar_url: string | null;
   coins: number;
+  banned?: boolean;
 };
 
 export type LeaderboardRow = Cosmetics & {
@@ -43,7 +44,7 @@ export type ShopItem = {
   slug: string;
   name: string;
   description: string | null;
-  type: "crown" | "frame" | "title" | "theme" | "aura";
+  type: "crown" | "frame" | "title" | "theme" | "aura" | "background";
   price: number;
   asset_key: string;
   sort: number;
@@ -77,5 +78,6 @@ export type Profile = {
   coins: number;
   onboarded: boolean;
   is_admin: boolean;
+  banned: boolean;
   preferences: Record<string, unknown>;
 };

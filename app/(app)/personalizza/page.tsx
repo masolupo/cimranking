@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Personalizza" };
 
 export default async function PersonalizzaPage() {
   const { supabase, profile } = await requireProfile();
-  const [{ data: themes }, { data: owned }, prefs] = await Promise.all([
+  const [{ data: themes }, { data: owned }, { data: background }, prefs] = await Promise.all([
     supabase
       .from("shop_items")
       .select("*")
@@ -19,8 +19,15 @@ export default async function PersonalizzaPage() {
       .order("sort")
       .returns<ShopItem[]>(),
     supabase.from("user_items").select("item_id").eq("user_id", profile.id).eq("item_type", "theme"),
+    supabase.from("shop_items").select("*").eq("type", "background").eq("active", true).maybeSingle<ShopItem>(),
     getPreferences(supabase, profile),
   ]);
+
+  const { count: backgroundOwned } = await supabase
+    .from("user_items")
+    .select("item_id", { count: "exact", head: true })
+    .eq("user_id", profile.id)
+    .eq("item_type", "background");
 
   return (
     <>
@@ -32,6 +39,8 @@ export default async function PersonalizzaPage() {
         themes={themes ?? []}
         ownedIds={(owned ?? []).map((o) => o.item_id as string)}
         coins={profile.coins}
+        background={background}
+        backgroundOwned={!!backgroundOwned}
         initial={prefs}
       />
     </>

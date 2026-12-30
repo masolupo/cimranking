@@ -3,7 +3,7 @@ import Link from "next/link";
 import { PageHeader } from "@/components/page-header";
 import { MatchForm } from "@/components/match-form";
 import { requireProfile } from "@/lib/auth";
-import { getPlayerCards } from "@/lib/data";
+import { getActivePlayerCards } from "@/lib/data";
 import type { Game } from "@/lib/types";
 
 export const metadata: Metadata = { title: "Registra partita" };
@@ -13,7 +13,7 @@ export default async function NuovaPartitaPage({ searchParams }: PageProps<"/par
   const { supabase, profile } = await requireProfile();
   const [{ data: games }, players] = await Promise.all([
     supabase.from("games").select("*").order("name").returns<Game[]>(),
-    getPlayerCards(supabase),
+    getActivePlayerCards(supabase),
   ]);
 
   return (

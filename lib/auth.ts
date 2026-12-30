@@ -13,11 +13,12 @@ export const requireProfile = cache(async (opts?: { allowNotOnboarded?: boolean 
 
   const { data: profile } = await supabase
     .from("profiles")
-    .select("id, display_name, avatar_url, coins, onboarded, is_admin, preferences")
+    .select("id, display_name, avatar_url, coins, onboarded, is_admin, banned, preferences")
     .eq("id", userId)
     .single<Profile>();
 
   if (!profile) redirect("/login");
+  if (profile.banned) redirect("/sospeso");
   if (!profile.onboarded && !opts?.allowNotOnboarded) redirect("/benvenuto");
 
   return { supabase, profile };

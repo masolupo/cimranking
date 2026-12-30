@@ -30,24 +30,27 @@ export default async function NegozioPage() {
     supabase.from("user_items").select("item_id, equipped").eq("user_id", profile.id),
     supabase.from("player_cards").select("*").eq("id", profile.id).single<PlayerCard>(),
     // proprietari degli oggetti esclusivi (tutto tranne i temi)
-    supabase.from("user_items").select("item_id, user_id").neq("item_type", "theme"),
+    supabase.from("user_items").select("item_id, user_id").not("item_type", "in", "(theme,background)"),
     // offerte in attesa che mi riguardano (le vede solo chi le fa o le riceve)
     supabase
       .from("item_offers")
       .select("id, item_id, buyer_id, seller_id, amount")
       .eq("status", "pending")
       .returns<Pick<ItemOffer, "id" | "item_id" | "buyer_id" | "seller_id" | "amount">[]>(),
-    supabase.from("player_cards").select("id, display_name"),
+    supabase.from("player_cards").select("id, display_name, banned"),
   ]);
 
   const ownedMap = new Map((owned ?? []).map((o) => [o.item_id as string, o.equipped as boolean]));
   const card = me ?? { ...profile, crown: null, frame: null, title: null };
   const ownerByItem = new Map((owners ?? []).map((o) => [o.item_id as string, o.user_id as string]));
+  const bannedIds = new Set((names ?? []).filter((n) => n.banned).map((n) => n.id as string));
   const nameById = new Map((names ?? []).map((n) => [n.id as string, n.display_name as string]));
   const myOfferByItem = new Map(
     (offers ?? []).filter((o) => o.buyer_id === profile.id).map((o) => [o.item_id, o]),
   );
-  const receivedCount = (offers ?? []).filter((o) => o.seller_id === profile.id).length;
+  const receivedCount = (offers ?? []).filter(
+    (o) => o.seller_id === profile.id && !bannedIds.has(o.buyer_id),
+  ).length;
   const sentCount = myOfferByItem.size;
   const themeCount = (items ?? []).filter((i) => i.type === "theme").length;
 
@@ -190,7 +193,7 @@ export default async function NegozioPage() {
                                 {nameById.get(ownerId) ?? "un altro giocatore"}
                               </span>
                             </p>
-                            {myOffer ? (
+                            {bannedIds.has(ownerId) ? null : myOffer ? (
                               <ActionButton
                                 variant="outline"
                                 className="w-full"

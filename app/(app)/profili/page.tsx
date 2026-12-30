@@ -7,13 +7,18 @@ import { PlayerName } from "@/components/player-name";
 import { TitlePlate } from "@/components/title-plate";
 import { requireProfile } from "@/lib/auth";
 import { getOverallLeaderboard, getPlayerCards } from "@/lib/data";
+import { BAN_OWNER_ID } from "@/lib/rules";
 import { publicImageUrl } from "@/lib/storage";
 
 export const metadata: Metadata = { title: "Profili" };
 
 export default async function ProfiliPage() {
-  const { supabase } = await requireProfile();
-  const [players, leaderboard] = await Promise.all([getPlayerCards(supabase), getOverallLeaderboard(supabase)]);
+  const { supabase, profile } = await requireProfile();
+  const [all, leaderboard] = await Promise.all([getPlayerCards(supabase), getOverallLeaderboard(supabase)]);
+  // i bannati li vede solo chi può bannare, in fondo
+  const players = all
+    .filter((p) => profile.id === BAN_OWNER_ID || !p.banned)
+    .sort((a, b) => Number(!!a.banned) - Number(!!b.banned));
   const rowById = new Map(leaderboard.map((r) => [r.player_id, r]));
 
   return (
@@ -32,7 +37,9 @@ export default async function ProfiliPage() {
                 {p.title && <TitlePlate title={p.title} variant={p.title_style} className="text-[0.6rem]" />}
               </Link>
               <span className="text-sm text-muted-foreground tabular-nums">
-                {row ? (
+                {p.banned ? (
+                  "Bannato"
+                ) : row ? (
                   <>
                     <span className="font-semibold text-foreground">{row.points}</span> Elo
                     {row.rank ? ` · ${row.rank}°` : " · in valutazione"}

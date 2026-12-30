@@ -84,11 +84,15 @@ export function PersonalizeForm({
   themes,
   ownedIds,
   coins,
+  background,
+  backgroundOwned,
   initial,
 }: {
   themes: ShopItem[];
   ownedIds: string[];
   coins: number;
+  background: ShopItem | null;
+  backgroundOwned: boolean;
   initial: Preferences;
 }) {
   const [prefs, setPrefs] = useState(initial);
@@ -165,6 +169,32 @@ export function PersonalizeForm({
         setPrefs(next);
         applyPreferences(next);
       }
+      toast.success(res.success);
+    });
+  }
+
+  function buyBackground(item: ShopItem) {
+    if (!window.confirm(`Comprare lo sfondo animato per ${item.price} monete?`)) return;
+    startTransition(async () => {
+      const res = await buyItem(item.id);
+      if (res.error) {
+        toast.error(res.error);
+        return;
+      }
+      update({ lava: true });
+      toast.success("Sfondo animato attivato!");
+    });
+  }
+
+  function sellBackground(item: ShopItem) {
+    if (!window.confirm(`Vendere lo sfondo animato per ${sellPrice(item.price)} monete?`)) return;
+    startTransition(async () => {
+      const res = await sellItem(item.id);
+      if (res.error) {
+        toast.error(res.error);
+        return;
+      }
+      update({ lava: false });
       toast.success(res.success);
     });
   }
@@ -318,41 +348,52 @@ export function PersonalizeForm({
           />
         </Panel>
 
-        <Panel title="Sfondo animato">
-          <div className="grid gap-4">
-            <Segmented
-              label="Sfondo animato"
-              value={prefs.lava ? "on" : "off"}
-              onChange={(v) => update({ lava: v === "on" })}
-              options={[
-                { value: "on", label: "Acceso" },
-                { value: "off", label: "Spento" },
-              ]}
-            />
-            {prefs.lava && (
-              <>
-                <div>
-                  <p className="mb-2 text-sm font-medium">Velocità</p>
-                  <Segmented
-                    label="Velocità bolle"
-                    value={prefs.lavaSpeed}
-                    onChange={(v) => update({ lavaSpeed: v })}
-                    options={LAVA_SPEED_OPTIONS}
-                  />
-                </div>
-                <div>
-                  <p className="mb-2 text-sm font-medium">Intensità</p>
-                  <Segmented
-                    label="Intensità bolle"
-                    value={prefs.lavaIntensity}
-                    onChange={(v) => update({ lavaIntensity: v })}
-                    options={LAVA_INTENSITY_OPTIONS}
-                  />
-                </div>
-              </>
+        {background && (
+          <Panel title="Sfondo animato">
+            {backgroundOwned ? (
+            <div className="grid gap-4">
+              <Segmented
+                label="Sfondo animato"
+                value={prefs.lava ? "on" : "off"}
+                onChange={(v) => update({ lava: v === "on" })}
+                options={[
+                  { value: "on", label: "Acceso" },
+                  { value: "off", label: "Spento" },
+                ]}
+              />
+              {prefs.lava && (
+                <>
+                  <div>
+                    <p className="mb-2 text-sm font-medium">Velocità</p>
+                    <Segmented
+                      label="Velocità bolle"
+                      value={prefs.lavaSpeed}
+                      onChange={(v) => update({ lavaSpeed: v })}
+                      options={LAVA_SPEED_OPTIONS}
+                    />
+                  </div>
+                  <div>
+                    <p className="mb-2 text-sm font-medium">Intensità</p>
+                    <Segmented
+                      label="Intensità bolle"
+                      value={prefs.lavaIntensity}
+                      onChange={(v) => update({ lavaIntensity: v })}
+                      options={LAVA_INTENSITY_OPTIONS}
+                    />
+                  </div>
+                </>
+              )}
+              <Button variant="ghost" size="sm" disabled={pending} onClick={() => sellBackground(background)}>
+                Vendi +{sellPrice(background.price)}
+              </Button>
+            </div>
+            ) : (
+              <Button disabled={pending || coins < background.price} onClick={() => buyBackground(background)}>
+                {coins < background.price ? `Mancano ${background.price - coins} monete` : `Compra per ${background.price}`}
+              </Button>
             )}
-          </div>
-        </Panel>
+          </Panel>
+        )}
 
         <Panel title="Font dei titoli">
           <Segmented

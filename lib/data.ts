@@ -60,7 +60,9 @@ const getRatings = cache(async (supabase: SupabaseClient) => {
 /** Unisce la classifica ai dati dei giocatori (nome, avatar, cosmetici). */
 async function toLeaderboard(supabase: SupabaseClient, table: Map<string, PlayerRating> | undefined) {
   const cards = playersById(await getPlayerCards(supabase));
-  return standings(table).flatMap((row): LeaderboardRow[] => {
+  // i bannati spariscono dalle classifiche; il loro punteggio resta calcolato
+  const visible = new Map([...(table ?? [])].filter(([id]) => !cards.get(id)?.banned));
+  return standings(visible).flatMap((row): LeaderboardRow[] => {
     const card = cards.get(row.player_id);
     if (!card) return [];
     return [
@@ -144,6 +146,11 @@ export const getPlayerCards = cache(async (supabase: SupabaseClient) => {
     .returns<PlayerCard[]>();
   return data ?? [];
 });
+
+/** Giocatori non bannati: quelli che si possono scegliere ed elencare. */
+export async function getActivePlayerCards(supabase: SupabaseClient) {
+  return (await getPlayerCards(supabase)).filter((p) => !p.banned);
+}
 
 export function playersById(players: PlayerCard[]) {
   return new Map(players.map((p) => [p.id, p]));

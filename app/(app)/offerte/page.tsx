@@ -21,12 +21,14 @@ export default async function OffertePage() {
       .order("created_at", { ascending: false })
       .returns<OfferRow[]>(),
     supabase.from("shop_items").select("id, name"),
-    supabase.from("player_cards").select("id, display_name"),
+    supabase.from("player_cards").select("id, display_name, banned"),
   ]);
 
   const itemName = new Map((items ?? []).map((i) => [i.id as string, i.name as string]));
   const playerName = new Map((names ?? []).map((n) => [n.id as string, n.display_name as string]));
-  const received = (offers ?? []).filter((o) => o.seller_id === profile.id);
+  // le offerte di un bannato restano in attesa e ricompaiono se viene sbannato
+  const banned = new Set((names ?? []).filter((n) => n.banned).map((n) => n.id as string));
+  const received = (offers ?? []).filter((o) => o.seller_id === profile.id && !banned.has(o.buyer_id));
   const sent = (offers ?? []).filter((o) => o.buyer_id === profile.id);
 
   return (

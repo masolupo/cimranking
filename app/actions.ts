@@ -56,6 +56,16 @@ export async function deleteMatch(matchId: string): Promise<Result> {
   return { success: "Partita eliminata, monete stornate." };
 }
 
+// ---------- Admin ----------
+
+export async function setBanned(userId: string, banned: boolean): Promise<Result> {
+  const { supabase } = await authed();
+  const { error } = await supabase.rpc("set_banned", { p_user_id: userId, p_banned: banned });
+  if (error) return { error: error.message };
+  revalidatePath("/", "layout");
+  return { success: banned ? "Utente bannato." : "Ban rimosso." };
+}
+
 // ---------- Giochi ----------
 
 export async function createGame(input: { name: string; coverPath: string | null }): Promise<Result & { slug?: string }> {

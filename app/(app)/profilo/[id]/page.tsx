@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { cache } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { setBanned } from "@/app/actions";
+import { ActionButton } from "@/components/action-button";
 import { AvatarLightbox } from "@/components/avatar-lightbox";
 import { CoinBadge } from "@/components/coin-badge";
 import { MatchList } from "@/components/match-list";
@@ -12,6 +14,7 @@ import { ProfileForm } from "@/components/profile-form";
 import { TitlePlate } from "@/components/title-plate";
 import { requireProfile } from "@/lib/auth";
 import { getEloDeltas, getMatches, getPlayerCards, getPlayerStandings, playersById } from "@/lib/data";
+import { BAN_OWNER_ID } from "@/lib/rules";
 import { publicImageUrl } from "@/lib/storage";
 import type { PlayerCard } from "@/lib/types";
 
@@ -35,7 +38,8 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
   const { supabase, profile } = await requireProfile();
 
   const player = await getPlayer(id);
-  if (!player) notFound();
+  const canBan = profile.id === BAN_OWNER_ID;
+  if (!player || (player.banned && !canBan)) notFound();
 
   const [{ overall, perGame }, matches, players, { data: games }, deltas] = await Promise.all([
     getPlayerStandings(supabase, player.id),
@@ -68,6 +72,15 @@ export default async function ProfiloPage({ params }: PageProps<"/profilo/[id]">
           {player.title && <TitlePlate title={player.title} variant={player.title_style} className="mt-2 text-xs" />}
         </div>
         <CoinBadge amount={player.coins} className="px-4 py-2 text-base" />
+        {canBan && !isMe && (
+          <ActionButton
+            variant={player.banned ? "outline" : "destructive"}
+            action={setBanned.bind(null, player.id, !player.banned)}
+            confirmText={player.banned ? undefined : `Bannare ${player.display_name}?`}
+          >
+            {player.banned ? "Sbanna" : "Banna"}
+          </ActionButton>
+        )}
       </div>
 
       <dl className="mb-10 grid grid-cols-2 gap-3 sm:grid-cols-4">

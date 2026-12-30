@@ -49,7 +49,7 @@ export const DEFAULT_PREFERENCES: Preferences = {
   theme: DEFAULT_THEME,
   font: "moderno",
   radius: "morbidi",
-  lava: true,
+  lava: false,
   effects: true,
   lavaSpeed: "veloce",
   lavaIntensity: "forte",
